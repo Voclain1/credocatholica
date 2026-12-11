@@ -3,8 +3,8 @@
   "scope": "Combined source mapping and permission tracking, no rights granted or publication authorized",
   "publicationAuthorized": false,
   "totalDatabaseNovenas": 28,
-  "mappedNovenas": 14,
-  "mappedDays": 126,
+  "mappedNovenas": 21,
+  "mappedDays": 189,
   "approvedNovenas": 0,
   "entries": [
     {
@@ -174,37 +174,93 @@
       "publicationAuthorized": false,
       "days": 9,
       "sourceManifestBlob": "43261c847dc94d2a43a578a9faf8955ec1eb5e72"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-anne",
+      "source": "https://sanctuairesainteanne.org/en/pages/prayer-2026",
+      "edition": "Sainte-Anne-de-Beaupré shrine, 2026 prayer by Archbishop Bertrand Blanchet",
+      "rightsState": "SHRINE_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-catherine-siena",
+      "source": "https://sacredheartlawrence.org/novena-to-st-catherine-of-siena/",
+      "edition": "The Dominican Manual, Dublin: Browne and Nolan, 1913, as transcribed by Sacred Heart parish, Lawrence",
+      "rightsState": "HISTORICAL_PRINT_AND_TERRITORIAL_RIGHTS_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-faustina",
+      "source": "https://www.saint-faustina.org/novenas/",
+      "edition": "Congregation of Sisters of Our Lady of Mercy, Novena to Saint Faustina (1), general intentions",
+      "rightsState": "DIARY_TRANSLATION_AND_NOVENA_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-francis",
+      "source": "https://shrinesf.org/prayer/",
+      "edition": "National Shrine of St. Francis of Assisi, Novena Prayer for the Feast",
+      "rightsState": "SHRINE_PERMISSION_AND_TRANSCRIPTION_CONFIRMATION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-gerard",
+      "source": "https://www.redemptoristslimerick.ie/st-gerard/",
+      "edition": "Redemptorists Limerick, Novena Prayer to St Gerard Majella",
+      "rightsState": "REDEMPTORIST_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-ignatius-loyola",
+      "source": "https://stignatiussf.org/news/novena-for-the-feast-of-st-ignatius-of-loyola",
+      "edition": "St Ignatius parish San Francisco, 2018 feast novena using Suscipe",
+      "rightsState": "ENGLISH_TRANSLATION_RIGHTS_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
+    },
+    {
+      "batch": 4,
+      "slug": "novena-saint-john-paul-ii",
+      "source": "https://www.stjohnpaul.org/novena-saint-john-paul-ii/",
+      "edition": "St John Paul II Society (Dominican Friars), Nine Day Novena",
+      "rightsState": "SOCIETY_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
     }
   ],
   "remaining": [
-    {
-      "slug": "novena-saint-anne",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-catherine-siena",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-faustina",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-francis",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-gerard",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-ignatius-loyola",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
-    {
-      "slug": "novena-saint-john-paul-ii",
-      "status": "SOURCE_RESEARCH_PENDING"
-    },
     {
       "slug": "novena-saint-maximilian-kolbe",
       "status": "SOURCE_RESEARCH_PENDING"
