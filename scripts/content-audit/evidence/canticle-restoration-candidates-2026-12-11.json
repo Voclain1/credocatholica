@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-11",
+  "sourceUrl": "https://www.gutenberg.org/cache/epub/1581/pg1581.txt",
+  "sourceEdition": "Project Gutenberg eBook 1581, Challoner revision",
+  "sourceSha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+  "sourceBlob": "4fee62731bd450963429719c7b08455f121bbb93",
+  "verification": "Gzip source decompressed; SHA-256 verified; all 73 book boundaries detected; unique whole-verse coverage verified for Luke 1 and 2",
+  "publicationAuthorized": false,
+  "rightsReview": "PENDING_TERRITORIAL_CONFIRMATION",
+  "doctrinalReview": "PENDING",
+  "candidates": [
+    {
+      "slug": "magnificat",
+      "verses": [
+        {
+          "ref": "Luke 1:46",
+          "text": "And Mary said: My soul doth magnify the Lord."
+        },
+        {
+          "ref": "Luke 1:47",
+          "text": "And my spirit hath rejoiced in God my Saviour."
+        },
+        {
+          "ref": "Luke 1:48",
+          "text": "Because he hath regarded the humility of his handmaid: for behold from henceforth all generations shall call me blessed."
+        },
+        {
+          "ref": "Luke 1:49",
+          "text": "Because he that is mighty hath done great things to me: and holy is his name."
+        },
+        {
+          "ref": "Luke 1:50",
+          "text": "And his mercy is from generation unto generations, to them that fear him."
+        },
+        {
+          "ref": "Luke 1:51",
+          "text": "He hath shewed might in his arm: he hath scattered the proud in the conceit of their heart."
+        },
+        {
+          "ref": "Luke 1:52",
+          "text": "He hath put down the mighty from their seat and hath exalted the humble."
+        },
+        {
+          "ref": "Luke 1:53",
+          "text": "He hath filled the hungry with good things: and the rich he hath sent empty away."
+        },
+        {
+          "ref": "Luke 1:54",
+          "text": "He hath received Israel his servant, being mindful of his mercy."
+        },
+        {
+          "ref": "Luke 1:55",
+          "text": "As he spoke to our fathers: to Abraham and to his seed for ever."
+        }
+      ],
+      "bodyText": "And Mary said: My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour. Because he hath regarded the humility of his handmaid: for behold from henceforth all generations shall call me blessed. Because he that is mighty hath done great things to me: and holy is his name. And his mercy is from generation unto generations, to them that fear him. He hath shewed might in his arm: he hath scattered the proud in the conceit of their heart. He hath put down the mighty from their seat and hath exalted the humble. He hath filled the hungry with good things: and the rich he hath sent empty away. He hath received Israel his servant, being mindful of his mercy. As he spoke to our fathers: to Abraham and to his seed for ever.",
+      "observedBefore": {
+        "bodyMd5": "23c56ec6d2d18f2e15459177682b6b4c",
+        "latinMd5": null
+      },
+      "disposition": "RESTORATION_CANDIDATE",
+      "note": "Exact biblical passage, not a certified liturgical formula. Narrative introduction in Luke 1:46 retained. Doxology and devotional format separately reviewed.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "benedictus",
+      "verses": [
+        {
+          "ref": "Luke 1:68",
+          "text": "Blessed be the Lord God of Israel: because he hath visited and wrought the redemption of his people."
+        },
+        {
+          "ref": "Luke 1:69",
+          "text": "And hath raised up an horn of salvation to us, in the house of David his servant."
+        },
+        {
+          "ref": "Luke 1:70",
+          "text": "As he spoke by the mouth of his holy prophets, who are from the beginning."
+        },
+        {
+          "ref": "Luke 1:71",
+          "text": "Salvation from our enemies and from the hand of all that hate us."
+        },
+        {
+          "ref": "Luke 1:72",
+          "text": "To perform mercy to our fathers and to remember his holy testament."
+        },
+        {
+          "ref": "Luke 1:73",
+          "text": "The oath, which he swore to Abraham our father, that he would grant to us."
+        },
+        {
+          "ref": "Luke 1:74",
+          "text": "That being delivered from the hand of our enemies, we may serve him without fear:"
+        },
+        {
+          "ref": "Luke 1:75",
+          "text": "In holiness and justice before him, all our days."
+        },
+        {
+          "ref": "Luke 1:76",
+          "text": "And thou, child, shalt be called the prophet of the Highest: for thou shalt, go before the face of the Lord to prepare his ways:"
+        },
+        {
+          "ref": "Luke 1:77",
+          "text": "To give knowledge of salvation to his people, unto the remission of their sins."
+        },
+        {
+          "ref": "Luke 1:78",
+          "text": "Through the bowels of the mercy of our God, in which the Orient from on high hath visited us:"
+        },
+        {
+          "ref": "Luke 1:79",
+          "text": "To enlighten them that sit in darkness and in the shadow of death: to direct our feet into the way of peace."
+        }
+      ],
+      "bodyText": "Blessed be the Lord God of Israel: because he hath visited and wrought the redemption of his people. And hath raised up an horn of salvation to us, in the house of David his servant. As he spoke by the mouth of his holy prophets, who are from the beginning. Salvation from our enemies and from the hand of all that hate us. To perform mercy to our fathers and to remember his holy testament. The oath, which he swore to Abraham our father, that he would grant to us. That being delivered from the hand of our enemies, we may serve him without fear: In holiness and justice before him, all our days. And thou, child, shalt be called the prophet of the Highest: for thou shalt, go before the face of the Lord to prepare his ways: To give knowledge of salvation to his people, unto the remission of their sins. Through the bowels of the mercy of our God, in which the Orient from on high hath visited us: To enlighten them that sit in darkness and in the shadow of death: to direct our feet into the way of peace.",
+      "observedBefore": {
+        "bodyMd5": "3db32629163a9be58f2bf42c6ba9a6f8",
+        "latinMd5": null
+      },
+      "disposition": "RESTORATION_CANDIDATE",
+      "note": "Exact biblical passage, not a certified liturgical formula. Narrative introduction in Luke 1:46 retained. Doxology and devotional format separately reviewed.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "nunc-dimittis",
+      "verses": [
+        {
+          "ref": "Luke 2:29",
+          "text": "Now thou dost dismiss thy servant, O Lord, according to thy word in peace:"
+        },
+        {
+          "ref": "Luke 2:30",
+          "text": "Because my eyes have seen thy salvation,"
+        },
+        {
+          "ref": "Luke 2:31",
+          "text": "Which thou hast prepared before the face of all peoples:"
+        },
+        {
+          "ref": "Luke 2:32",
+          "text": "A light to the revelation of the Gentiles and the glory of thy people Israel."
+        }
+      ],
+      "bodyText": "Now thou dost dismiss thy servant, O Lord, according to thy word in peace: Because my eyes have seen thy salvation, Which thou hast prepared before the face of all peoples: A light to the revelation of the Gentiles and the glory of thy people Israel.",
+      "observedBefore": {
+        "bodyMd5": "9570e854a8e378df7445bd20d73efaef",
+        "latinMd5": null
+      },
+      "disposition": "COMPARISON_ONLY",
+      "note": "Exact biblical passage, not a certified liturgical formula. Narrative introduction in Luke 1:46 retained. Doxology and devotional format separately reviewed.",
+      "publicationAuthorized": false
+    }
+  ]
+}
