@@ -32,3 +32,17 @@ Human qualified doctrinal review remains authoritative. Every correction has a b
 
 ## Current limitations
 The October 22 audit and its evidence are preserved in PR #1. Current public homepage advertises 89 prayers, 27 novenas, 108 saints and 15 pathways; these are not independently reconciled database counts. Production database URL and original exports are not available in this session, and live sitemap retrieval failed. No new production snapshot or corpus verification is claimed. Recovery code is draft and requires disposable-database integration and restore validation; no build or test pass is asserted for the new code.
+
+
+## Mandatory reproduction queue (owner directive)
+Every missing or partially recovered content item must enter the reproduction queue with its stable key, title, original URL/locator, missing fields, recovery attempt evidence and priority. An access-blocked item remains tracked as RECOVERY_ACCESS_PENDING until the relevant recovery source has actually been checked; do not infer that content is lost solely because a database cannot be accessed. Reconcile all sources before certifying completeness.
+
+Generate an exclusive, private JSON queue from the reconciled inventory (keep the inventory and queue outside the public repository):
+```sh
+pnpm content:queue-reproduction --inventory /private/reconciled-inventory.json --output /private/new-reproduction-queue.json
+```
+The inventory is a JSON array; each record requires key, domain, title, originalLocator, state (RECOVERED, PARTIAL, MISSING or ACCESS_BLOCKED), missingFields (array of strings) and recoveryEvidence (array of strings). Use one stable key per item or independently recoverable unit, including novena days and lessons. Missing, partial and access-blocked items require identified gaps and evidence. Fully recovered items are excluded from the queue but remain subject to reverification. P1 covers prayers, novenas, devotions, Rosary and liturgy/Scripture. Other domains are P2 by default; elevate individual doctrinally significant issues during review.
+
+Canonical prayers, Scripture, liturgy and authoritative documents must be restored from identifiable permitted sources, never recreated from memory or generated as substitutes. For unrecoverable editorial material, write a new, explicitly identified reconstruction with authoritative citations; do not claim it is identical to the lost text. For partial records, preserve recovered portions in the archive and address missing fields individually. Retain original URLs whenever possible. Where source or permissions are unavailable, keep the entry blocked rather than fabricate or republish. Every reproduction must pass source verification and qualified human review before release. A recovered item found later supersedes the reproduction task only after reconciliation; preserve the task history. The queue does not publish or write to the database.
+
+The queue generator is implemented as a draft; it has not yet been executed on a reconciled production inventory or tested in CI. No actual missing-item count is established.
