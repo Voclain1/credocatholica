@@ -3,8 +3,8 @@
   "scope": "Combined source mapping and permission tracking, no rights granted or publication authorized",
   "publicationAuthorized": false,
   "totalDatabaseNovenas": 28,
-  "mappedNovenas": 21,
-  "mappedDays": 189,
+  "mappedNovenas": 28,
+  "mappedDays": 252,
   "approvedNovenas": 0,
   "entries": [
     {
@@ -258,42 +258,104 @@
       "publicationAuthorized": false,
       "days": 9,
       "sourceManifestBlob": "7f6bf201cacb87f157342eaec97f2c61294f6354"
-    }
-  ],
-  "remaining": [
+    },
     {
+      "batch": 5,
       "slug": "novena-saint-maximilian-kolbe",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://www.kolbeshrine.org/st-maximilian-kolbe-novena-prayers",
+      "edition": "National Shrine of Saint Maximilian Kolbe, August 5–13",
+      "rightsState": "SHRINE_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-monica",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://augustinian.org/st-monica-novena/",
+      "edition": "Augustinian Province of Saint Thomas of Villanova, Saint Monica Novena",
+      "rightsState": "PROVINCE_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-padre-pio",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://www.shrineofpadrepio.com/padre-pio-novena-1",
+      "edition": "Shrine of Saint Padre Pio, San Antonio, September 14–22 2026 English handout",
+      "rightsState": "SHRINE_PERMISSION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-peregrine",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://stperegrineparish.org/prayers-to-st-peregrine/",
+      "edition": "Saint Peregrine Laziosi Parish and Diocesan Shrine, nine-day devotional prayers",
+      "rightsState": "SHRINE_PERMISSION_AND_TRANSCRIPTION_CONFIRMATION_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-philomena",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://philomenafamily.com/st-philomena/prayers/",
+      "edition": "Universal Archconfraternity of Saint Philomena, English translation attributed to Don Francesco De Lucia",
+      "rightsState": "TRANSLATION_PERMISSION_AND_DOCTRINAL_REVIEW_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-teresa-calcutta",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://www.motherteresa.org/prayers",
+      "edition": "Mother Teresa Center of the Missionaries of Charity, Novena to Saint Teresa of Calcutta",
+      "rightsState": "EXPLICIT_ALL_RIGHTS_RESERVED_PERMISSION_REQUIRED",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     },
     {
+      "batch": 5,
       "slug": "novena-saint-thomas-aquinas",
-      "status": "SOURCE_RESEARCH_PENDING"
+      "source": "https://sacredheartlawrence.org/novena-to-st-thomas-aquinas/",
+      "edition": "The Dominican Manual, Dublin: Browne and Nolan, 1913, parish transcription",
+      "rightsState": "HISTORICAL_PRINT_AND_TERRITORIAL_RIGHTS_PENDING",
+      "rightsClearance": "PENDING",
+      "doctrinalApproval": "PENDING",
+      "publicationAuthorized": false,
+      "days": 9,
+      "sourceManifestBlob": "4782c066ebfe9fdfd93e78f2bf235f06f87ea0e8"
     }
   ],
+  "remaining": [],
   "clearanceRequirements": [
     "Confirm specific edition and rights holder; distinguish underlying historical text from modern translation or typesetting.",
     "Record written permission or independently verified public-domain status for intended territories and website/mobile distribution.",
     "Record exact source locator, original and candidate hashes, editorial and qualified doctrinal reviewer, approval date.",
     "No full replacement text may be published while rights or review remains pending."
-  ]
+  ],
+  "verification": {
+    "uniqueNovenas": 28,
+    "uniqueDays": 252,
+    "sourceTextApproval": 0,
+    "originalFingerprintDrift": [],
+    "publicationAuthorized": false
+  }
 }
