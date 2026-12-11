@@ -24,7 +24,8 @@
     "platform:test": "tsx --test scripts/m1-ingestion/test/full-platform.test.ts",
     "content:audit": "tsx scripts/content-audit/run.ts",
     "content:repair-metadata": "tsx scripts/content-audit/repair-metadata.ts",
-    "content:test": "tsx --test scripts/content-audit/test/content-integrity.test.ts"
+    "content:test": "tsx --test scripts/content-audit/test/content-integrity.test.ts",
+    "content:recover": "tsx scripts/content-audit/recover.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.0",
