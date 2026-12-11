@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-11",
+  "scope": "Historical seed lesson identities and observed live gaps; not proof of database loss",
+  "seedLessons": 15,
+  "items": [
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/the-natural-desire-for-god",
+      "domain": "lesson",
+      "slug": "the-natural-desire-for-god",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/scripture-and-sacred-tradition",
+      "domain": "lesson",
+      "slug": "scripture-and-sacred-tradition",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/the-mystery-of-the-holy-trinity",
+      "domain": "lesson",
+      "slug": "the-mystery-of-the-holy-trinity",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-word-made-flesh-incarnation",
+      "domain": "lesson",
+      "slug": "the-word-made-flesh-incarnation",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-paschal-mystery-of-christ",
+      "domain": "lesson",
+      "slug": "the-paschal-mystery-of-christ",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-mystery-of-the-catholic-church",
+      "domain": "lesson",
+      "slug": "the-mystery-of-the-catholic-church",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-sacramental-principle",
+      "domain": "lesson",
+      "slug": "the-sacramental-principle",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-real-presence-in-the-eucharist",
+      "domain": "lesson",
+      "slug": "the-real-presence-in-the-eucharist",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-order-of-the-mass-explained",
+      "domain": "lesson",
+      "slug": "the-order-of-the-mass-explained",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/reconciliation-and-penance",
+      "domain": "lesson",
+      "slug": "reconciliation-and-penance",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/holy-matrimony-and-family-life",
+      "domain": "lesson",
+      "slug": "holy-matrimony-and-family-life",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/holy-orders-and-priesthood",
+      "domain": "lesson",
+      "slug": "holy-orders-and-priesthood",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/what-is-catholic-prayer",
+      "domain": "lesson",
+      "slug": "what-is-catholic-prayer",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/the-lords-prayer-pattern-of-all-prayer",
+      "domain": "lesson",
+      "slug": "the-lords-prayer-pattern-of-all-prayer",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/lectio-divina-praying-with-scripture",
+      "domain": "lesson",
+      "slug": "lectio-divina-praying-with-scripture",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "ACCESS_BLOCKED",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    }
+  ],
+  "additionalPathways": [
+    {
+      "slug": "catholicism-foundations",
+      "modules": 1,
+      "displayedLessons": 0
+    },
+    {
+      "slug": "understanding-the-mass",
+      "modules": 1,
+      "displayedLessons": 0
+    }
+  ],
+  "status": "RECOVERY_ACCESS_PENDING",
+  "publicationAuthorized": false
+}

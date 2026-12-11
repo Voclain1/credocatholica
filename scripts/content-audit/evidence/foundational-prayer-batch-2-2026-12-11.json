@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "scope": "Eight additional prayer records; manual text comparison, no byte-exact certification",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "recoveryBranch": "br-ancient-unit-zatt5hba",
+  "baseCommit": "62f3ff3dcd27caae277841107827c6ff2e0dbd25",
+  "recoveryEndpointStatus": "SQL endpoint not found; development SELECT only used instead; recovery branch existence confirmed, contents not independently rechecked",
+  "publicationAuthorized": false,
+  "rightsReview": "PENDING",
+  "doctrinalReview": "PENDING",
+  "records": [
+    {
+      "slug": "act-of-charity",
+      "bodyMd5": "7a9c6e5fd334f4a0971b32836098d8a2",
+      "latinMd5": "90dce074ba9b94d7c3fee86c4ad5990b",
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Act of Love / Actus caritatis",
+      "comparison": "LATIN_TRUNCATED_ENGLISH_VARIANT",
+      "finding": "Latin ends in an ellipsis; English is an expanded traditional variant, not the Compendium's wording. Locate its edition and restore the complete Latin from a permitted identified witness. Indulgence flag needs separate evidence.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-contrition",
+      "bodyMd5": "1d90f530993d4ce4b77bd9bb26c86ab9",
+      "latinMd5": null,
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Act of Contrition",
+      "comparison": "WORDING_VARIANT",
+      "finding": "Capitalization, punctuation and singular/plural wording differ. No demonstrated doctrinal defect. Preserve until edition is identified.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-faith",
+      "bodyMd5": "3f72ca852d7f1c366ee5bae4c193bde7",
+      "latinMd5": null,
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Act of Faith",
+      "comparison": "SOURCE_VARIANT_REVIEW",
+      "finding": "Stored ending lacks the explicit final resolve found in the Compendium; archaic pronouns and additional wording differences. Not evidence that every shorter traditional version is invalid. Identify edition before correction.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-hope",
+      "bodyMd5": "8e1ae37035e1db0ee146e1fc9bd2eef7",
+      "latinMd5": null,
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Act of Hope",
+      "comparison": "WORDING_VARIANT",
+      "finding": "Different traditional formulation, including an appeal to Christ's merits; no exact match. Locate historical edition; retain pending review.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "angelus",
+      "bodyMd5": "eb5e5cb43d4e9d46daf7cab97b7c3c18",
+      "latinMd5": "ba102b03923ecff013f35feceb48371f",
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "The Angelus / Angelus Domini",
+      "comparison": "DEVOTIONAL_FORMAT_VARIANT",
+      "finding": "Three repeated Hail Mary prayers expanded, principal responses and collect present; Compendium also indicates a concluding Gloria Patri, absent here. Latin second response lead differs. Review optional devotional ending and edition; do not automatically add or overwrite.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "anima-christi",
+      "bodyMd5": "586b39342cfb9ac6f219dd13e02ea505",
+      "latinMd5": "d685abeb52459a7e60bfe47a86dbaa6c",
+      "sourceUrl": "https://www.usccb.org/prayers/anima-christi",
+      "locator": "Anima Christi",
+      "comparison": "ENGLISH_TRANSLATION_VARIANT",
+      "finding": "All principal petitions present in comparison with USCCB English; translation differs. Latin source not independently authenticated in this batch. Retain pending edition review.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "apostles-creed",
+      "bodyMd5": "129dc5f3ad96bd0f540dc4ad2b2c7b83",
+      "latinMd5": null,
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Part One, Section Two, The Creed — Apostles' Creed",
+      "comparison": "WORDING_VARIANT",
+      "finding": "All principal articles present; wording, capitalization and punctuation differ from Compendium. Do not claim exact edition match or replace legitimate variant without review.",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "hail-holy-queen",
+      "bodyMd5": "3bf348b9a13210bfe00551564153040b",
+      "latinMd5": "c362104ed43ceac107e9cb19be06c4cd",
+      "sourceUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Hail Holy Queen / Salve Regina",
+      "comparison": "LATIN_TRUNCATED_ENGLISH_VARIANT",
+      "finding": "Latin ends in an ellipsis, omitting most of the antiphon. English combines traditional wording and appended versicle/response; identify variant and keep appended prayers distinct. Restore Latin only from a permitted identified witness.",
+      "publicationAuthorized": false
+    }
+  ],
+  "notes": [
+    "Only source locators and findings retained; no new source text copied.",
+    "Null Latin fields indicate absence, not necessarily an error. Existing flags are not authenticated by a prayer comparison.",
+    "No database changes or release authorization."
+  ]
+}
