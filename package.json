@@ -25,7 +25,8 @@
     "content:audit": "tsx scripts/content-audit/run.ts",
     "content:repair-metadata": "tsx scripts/content-audit/repair-metadata.ts",
     "content:test": "tsx --test scripts/content-audit/test/content-integrity.test.ts",
-    "content:recover": "tsx scripts/content-audit/recover.ts"
+    "content:recover": "tsx scripts/content-audit/recover.ts",
+    "content:queue-reproduction": "tsx scripts/content-audit/queue-reproduction.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.0",
