@@ -35,6 +35,11 @@ export function auditText(record: ContentText): TextFinding {
     claimedSource: record.claimedSource,
   };
   if (!record.text.trim()) finding.flags.push('EMPTY_TEXT');
+  // An ellipsis is a review signal, not proof of an invalid devotional variant.
+  if (record.domain === 'prayer' && ['bodyText', 'latinText'].includes(record.field)) {
+    if (/(?:\.{3,}|…)\s*$/u.test(record.text)) finding.flags.push('PRAYER_TRAILING_ELLIPSIS_REVIEW');
+    if (record.field === 'latinText' && /\bnada te turbe\b/i.test(record.text)) finding.flags.push('SPANISH_PRAYER_IN_LATIN_FIELD');
+  }
   if (/shaped by specific social and religious dynamics|From early life, divine grace prepared/i.test(record.text)) {
     finding.flags.push('SAINT_BIOGRAPHY_TEMPLATE');
   }
