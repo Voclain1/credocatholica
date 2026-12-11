@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, realpathSync, writeFileSync } from 'node:fs';
-import { resolve, relative, isAbsolute, join, dirname } from 'node:path';
+import { resolve, relative, isAbsolute, join, dirname, basename, sep } from 'node:path';
 import { Client } from 'pg';
 
 const tables = [
@@ -24,9 +24,9 @@ async function main() {
   const connectionString = process.env.CONTENT_RECOVERY_DATABASE_URL;
   if (!connectionString) throw new Error('CONTENT_RECOVERY_DATABASE_URL is required; no database queried.');
   const root = realpathSync(process.cwd());
-  const output = join(realpathSync(dirname(resolve(args[1]))), resolve(args[1]).split('/').pop()!);
+  const output = join(realpathSync(dirname(resolve(args[1]))), basename(resolve(args[1])));
   const rel = relative(root, output);
-  if (rel === '' || (!rel.startsWith('..' + '/') && rel !== '..' && !isAbsolute(rel))) {
+  if (rel === '' || (!rel.startsWith('..' + sep) && rel !== '..' && !isAbsolute(rel))) {
     throw new Error('Recovery output must be outside the repository.');
   }
   // Exclusive directory creation; partial snapshots never receive a completion manifest.
