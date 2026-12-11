@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-11",
+  "scope": "Historical M1 repository seed witnesses, not live database content. IDs extracted from top-level literal slug declarations; nested day and lesson counts from explicit order fields. These original files are retained in Git history.",
+  "verificationStatus": "UNVERIFIED",
+  "publicationAuthorized": false,
+  "sources": [
+    {
+      "export": "M1_PRAYERS",
+      "path": "scripts/m1-ingestion/src/prayers-data.ts",
+      "blobSha": "2cb917fa22daae3bec775a5370c27789ba78380c",
+      "recordCount": 24,
+      "slugs": [
+        "sign-of-the-cross",
+        "our-father",
+        "hail-mary",
+        "glory-be",
+        "apostles-creed",
+        "nicene-creed",
+        "hail-holy-queen",
+        "memorare",
+        "angelus",
+        "regina-caeli",
+        "prayer-to-saint-michael",
+        "act-of-contrition",
+        "morning-offering",
+        "grace-before-meals",
+        "grace-after-meals",
+        "guardian-angel-prayer",
+        "anima-christi",
+        "divine-praises",
+        "fatima-prayer",
+        "prayer-of-saint-francis",
+        "prayer-of-saint-teresa-bookmark",
+        "suscipe-saint-ignatius",
+        "prayer-to-saint-jude",
+        "prayer-to-saint-anthony"
+      ]
+    },
+    {
+      "export": "M1_NOVENAS",
+      "path": "scripts/m1-ingestion/src/novenas-data.ts",
+      "blobSha": "0d8b12bbc37bf59f15f3a0719067d43735b0fdbd",
+      "recordCount": 5,
+      "slugs": [
+        "novena-to-the-holy-spirit",
+        "divine-mercy-novena",
+        "novena-to-saint-joseph",
+        "novena-to-saint-jude",
+        "novena-to-saint-therese"
+      ],
+      "novenaDayCount": 45
+    },
+    {
+      "export": "M1_PATRONAGES",
+      "path": "scripts/m1-ingestion/src/saints-data.ts",
+      "blobSha": "38398252215337654ae84e97d69bde984e738ded",
+      "recordCount": 16,
+      "slugs": [
+        "universal-church",
+        "fathers-families",
+        "workers-craftsmen",
+        "hospitals-healthcare",
+        "theologians-scholars",
+        "impossible-causes",
+        "mothers-expectant-mothers",
+        "youth-young-adults",
+        "travelers-pilgrims",
+        "charities-poor",
+        "soldiers-protection",
+        "musicians-sacred-music",
+        "lost-things",
+        "ecumenism-unity",
+        "the-dying-happy-death",
+        "missions-evangelization"
+      ]
+    },
+    {
+      "export": "M1_VOCATIONS",
+      "path": "scripts/m1-ingestion/src/saints-data.ts",
+      "blobSha": "38398252215337654ae84e97d69bde984e738ded",
+      "recordCount": 13,
+      "slugs": [
+        "pope",
+        "bishop",
+        "priest",
+        "deacon",
+        "religious",
+        "virgin",
+        "martyr",
+        "doctor-of-the-church",
+        "layperson",
+        "married",
+        "widow-widower",
+        "missionary",
+        "monk-abbess"
+      ]
+    },
+    {
+      "export": "M1_SAINTS",
+      "path": "scripts/m1-ingestion/src/saints-data.ts",
+      "blobSha": "38398252215337654ae84e97d69bde984e738ded",
+      "recordCount": 36,
+      "slugs": [
+        "saint-joseph",
+        "blessed-virgin-mary",
+        "saint-peter",
+        "saint-paul",
+        "saint-michael-archangel",
+        "saint-gabriel-archangel",
+        "saint-raphael-archangel",
+        "saint-john-the-baptist",
+        "saint-john-evangelist",
+        "saint-augustine",
+        "saint-monica",
+        "saint-gregory-the-great",
+        "saint-peter-claver",
+        "saint-robert-bellarmine",
+        "saint-hildegard-of-bingen",
+        "saint-januarius",
+        "saint-matthew",
+        "saint-padre-pio",
+        "saint-jerome",
+        "saint-therese-of-lisieux",
+        "saint-faustina-kowalska",
+        "saint-denis",
+        "saint-john-leonardi",
+        "saint-teresa-of-jesus",
+        "saint-ignatius-of-antioch",
+        "saint-john-paul-ii",
+        "saint-teresa-of-calcutta",
+        "saint-john-henry-newman",
+        "saint-francis-of-assisi",
+        "saint-clare-of-assisi",
+        "saint-thomas-aquinas",
+        "saint-anthony-of-padua",
+        "saint-jude-thaddeus",
+        "saint-rita-of-cascia",
+        "saint-ignatius-of-loyola",
+        "saint-francis-xavier"
+      ]
+    },
+    {
+      "export": "M1_CATECHISM_ENTRIES",
+      "path": "scripts/m1-ingestion/src/catechism-documents-data.ts",
+      "blobSha": "4044582b13c80a8fbb4db3e0bb14cc8dea16c1ce",
+      "recordCount": 10,
+      "slugs": [
+        "the-desire-for-god-ccc-27-30",
+        "ways-of-knowing-god-ccc-31-35",
+        "divine-revelation-ccc-50-53",
+        "the-paschal-mystery-ccc-571-573",
+        "the-sacramental-economy-ccc-1066-1070",
+        "the-holy-sacrifice-of-the-eucharist-ccc-1322-1327",
+        "mans-vocation-life-in-spirit-ccc-1691-1696",
+        "the-ten-commandments-ccc-2052-2055",
+        "what-is-prayer-ccc-2558-2565",
+        "the-lords-prayer-summary-gospel-ccc-2761-2766"
+      ]
+    },
+    {
+      "export": "M1_CHURCH_DOCUMENTS",
+      "path": "scripts/m1-ingestion/src/catechism-documents-data.ts",
+      "blobSha": "4044582b13c80a8fbb4db3e0bb14cc8dea16c1ce",
+      "recordCount": 5,
+      "slugs": [
+        "lumen-gentium",
+        "dei-verbum",
+        "sacrosanctum-concilium",
+        "catechism-of-the-catholic-church",
+        "patris-corde"
+      ]
+    },
+    {
+      "export": "M1_FORMATION_PATHWAYS",
+      "path": "scripts/m1-ingestion/src/formation-data.ts",
+      "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b",
+      "recordCount": 3,
+      "slugs": [
+        "introduction-to-catholic-theology",
+        "the-mass-and-sacraments",
+        "catholic-spiritual-life-and-prayer"
+      ],
+      "lessonCount": 15
+    }
+  ],
+  "liveIndexObservations": {
+    "homepageAdvertised": {
+      "prayers": 89,
+      "novenas": 27,
+      "saints": 108,
+      "pathways": 15
+    },
+    "documentIndexListed": 19,
+    "novenaIndexListed": 27,
+    "expectedNovenaDaySlots": 243,
+    "formationIndexListed": 15,
+    "formationIndexReportedLessons": 225,
+    "formationIndexReportedZeroLessonPathways": 5,
+    "sitemap": "inaccessible through public retrieval"
+  },
+  "notes": [
+    "Counts are not matched identities. Differences cannot establish missing records or prove completeness.",
+    "Live Holy Spirit novena slug novena-holy-spirit differs from historical seed novena-to-the-holy-spirit; human mapping and field-level comparison required.",
+    "Do not seed production from these sources. Preserve original wording for review, not approval."
+  ]
+}
