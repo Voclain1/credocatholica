@@ -87,3 +87,18 @@ test('known internal diagnostics are removed from notes without rewriting substa
   assert.equal(cleanLiturgicalNotes('Thursday of Ordinary Time. Principal celebration null. 2 alternative reading sets'), 'Thursday of Ordinary Time.');
   assert.equal(cleanLiturgicalNotes('Memorial of Saint John Paul II, Pope.'), 'Memorial of Saint John Paul II, Pope.');
 });
+
+
+test('prayer truncation flags are field scoped and do not certify text', () => {
+  const p = { domain: 'prayer', key: 'example', field: 'latinText', text: 'A prayer...' };
+  for (const text of ['A prayer...', 'A prayer…', 'A prayer...  \n']) {
+    const result = auditText({ ...p, text });
+    assert.ok(result.flags.includes('PRAYER_TRAILING_ELLIPSIS_REVIEW'));
+    assert.equal(result.status, 'UNVERIFIED');
+  }
+  for (const text of ['A prayer. Amen.', 'A pause... then Amen.']) assert.ok(!auditText({ ...p, text }).flags.includes('PRAYER_TRAILING_ELLIPSIS_REVIEW'));
+  assert.ok(!auditText({ ...p, field: 'sourceProvenance' }).flags.includes('PRAYER_TRAILING_ELLIPSIS_REVIEW'));
+  assert.ok(!auditText({ ...p, domain: 'document' }).flags.includes('PRAYER_TRAILING_ELLIPSIS_REVIEW'));
+  assert.ok(auditText({ ...p, text: 'Nada te turbe, nada te espante...' }).flags.includes('SPANISH_PRAYER_IN_LATIN_FIELD'));
+  assert.ok(!auditText({ ...p, field: 'bodyText', text: 'Nada te turbe' }).flags.includes('SPANISH_PRAYER_IN_LATIN_FIELD'));
+});
