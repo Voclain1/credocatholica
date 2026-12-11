@@ -1,308 +1,95 @@
-import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Container } from '@/components/ui/Container';
-import { SectionHeading } from '@/components/ui/SectionHeading';
-import { EditorialLink } from '@/components/ui/EditorialLink';
-import { LiturgicalBadge } from '@/components/ui/LiturgicalBadge';
 import { getTodayLiturgicalSummary } from '@/lib/liturgy/service';
-import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'CredoCatholica — Global Catholic Companion & Reference Library',
-  description:
-    'CredoCatholica is a structured Catholic digital platform providing daily liturgical companionship, a permanent Catholic reference library, and structured formation pathways.',
+  title: 'Catholic Daily Companion, Prayers & Faith Library',
+  description: 'Find daily Mass readings, Catholic prayers, novenas, saints, the Catechism and guided formation in one place.',
 };
 
+const resources = [
+  { title: 'Catholic prayers', detail: 'Make room for prayer in your day.', href: '/prayers', icon: 'prayer', tone: 'gold' },
+  { title: 'Novenas', detail: 'Explore nine-day journeys of prayer.', href: '/novenas', icon: 'calendar', tone: 'rose' },
+  { title: 'Saints', detail: 'Discover the lives of holy men and women.', href: '/saints', icon: 'halo', tone: 'green' },
+  { title: 'Daily Mass readings', detail: 'Reflect on the Scriptures of the day.', href: '/today', icon: 'book', tone: 'violet' },
+] as const;
+
+const library = [
+  { title: 'Catechism', detail: 'Explore the teachings of the Catholic Church.', href: '/catechism', icon: 'book', tone: 'blue' },
+  { title: 'Church documents', detail: 'Discover the Magisterium and its documents.', href: '/church-documents', icon: 'scroll', tone: 'gold' },
+  { title: 'Faith formation', detail: 'Deepen your understanding through guided study.', href: '/learn', icon: 'cross', tone: 'rose' },
+] as const;
+
+function ResourceIcon({ icon }: { icon: string }) {
+  const paths: Record<string, React.ReactNode> = {
+    prayer: <><path d="M12 3v18M5 9h14"/><path d="M3 16c0 3 4 5 9 5s9-2 9-5"/></>,
+    calendar: <><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></>,
+    halo: <><ellipse cx="12" cy="7" rx="6" ry="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3"/><circle cx="12" cy="13" r="3"/></>,
+    book: <><path d="M12 6c-3-3-6-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 2Zm0 0v15"/></>,
+    scroll: <><path d="M6 3h12a3 3 0 0 1 3 3v2h-5M6 3a3 3 0 0 0-3 3v2h3v12h12a3 3 0 0 0 3-3h-5V6a3 3 0 0 0-3-3M9 11h4m-4 4h4"/></>,
+    cross: <><path d="M12 3v18M5 9h14"/><circle cx="12" cy="12" r="10" strokeDasharray="1 5"/></>,
+  };
+  return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">{paths[icon]}</svg>;
+}
+
+function SacredMotif() {
+  return <svg className="cc-sacred-motif" aria-hidden="true" viewBox="0 0 280 280" fill="none">
+    <path d="M37 255V122a103 103 0 0 1 206 0v133M57 255V122a83 83 0 0 1 166 0v133M78 255V122a62 62 0 0 1 124 0v133" stroke="currentColor" strokeWidth="1.2"/>
+    <circle cx="140" cy="118" r="44" stroke="currentColor" strokeWidth="1.2"/>
+    <circle cx="140" cy="118" r="54" stroke="currentColor" strokeDasharray="2 7"/>
+    <path d="M140 86v88m-30-57h60" stroke="currentColor" strokeWidth="7" strokeLinecap="round"/>
+    <path d="M140 47v12m0 118v12M69 118h12m118 0h12M90 68l8 8m84 84 8 8m0-100-8 8m-84 84-8 8" stroke="currentColor" strokeWidth="1.4"/>
+    <path d="M30 255h220M64 239h152M96 224h88" stroke="currentColor" strokeWidth="1.2"/>
+  </svg>;
+}
+
 export default async function HomePage() {
-  const todaySummary = await getTodayLiturgicalSummary();
-
-  const [saintsCount, prayersCount, novenasCount, catechismCount, pathwaysCount] = await Promise.all([
-    prisma.saint.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.prayer.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.novena.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.catechismEntry.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.formationPathway.count({ where: { publicationStatus: 'PUBLISHED' } }),
-  ]);
-
+  const summary = await getTodayLiturgicalSummary();
+  const day = summary.status === 'FOUND' ? summary.data : null;
+  const date = summary.status === 'FOUND' ? summary.data.formattedDate : summary.formattedDate;
+  const tone = day ? String(day.liturgicalColor).toLowerCase() : 'neutral';
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '3.5rem', paddingBottom: '4rem' }}>
-      {/* HERO SECTION */}
-      <section className="hero-section" style={{ paddingTop: '3.5rem', paddingBottom: '3.5rem', backgroundColor: 'var(--color-surface)', borderBottom: '1px solid var(--color-border)' }}>
-        <Container>
-          <div style={{ maxWidth: '46rem', margin: '0 auto', textAlign: 'center' }}>
-            <span
-              style={{
-                display: 'inline-block',
-                fontSize: '0.8125rem',
-                fontWeight: 600,
-                textTransform: 'uppercase',
-                letterSpacing: '0.1em',
-                color: 'var(--color-sacred-gold)',
-                marginBottom: '1rem',
-              }}
-            >
-              Catholic Companion & Digital Reference Platform
-            </span>
-            <h1 className="hero-headline" style={{ fontFamily: 'var(--font-serif)', fontSize: '3rem', color: 'var(--color-primary)', margin: '0 0 1.25rem' }}>
-              Faith Received. Truth Preserved. Life Formed.
-            </h1>
-            <p
-              style={{
-                fontSize: '1.125rem',
-                color: 'var(--color-text-muted)',
-                lineHeight: 1.6,
-                marginBottom: '2rem',
-              }}
-            >
-              CredoCatholica provides daily liturgical companionship, a permanent Catholic reference library, traditional prayers, 9-day novenas, and structured formation pathways.
-            </p>
-
-            {/* Search Bar Form */}
-            <form action="/search" method="GET" style={{ display: 'flex', gap: '0.5rem', maxWidth: '32rem', margin: '0 auto 2rem' }}>
-              <input
-                type="text"
-                name="q"
-                placeholder="Search saints, prayers, novenas, Catechism, documents..."
-                required
-                minLength={2}
-                style={{
-                  flex: 1,
-                  padding: '0.75rem 1rem',
-                  borderRadius: 'var(--radius-sm)',
-                  border: '1px solid var(--color-border)',
-                  backgroundColor: 'var(--color-background)',
-                  fontSize: '1rem',
-                  color: 'var(--color-primary)',
-                }}
-              />
-              <button
-                type="submit"
-                style={{
-                  padding: '0.75rem 1.5rem',
-                  borderRadius: 'var(--radius-sm)',
-                  backgroundColor: 'var(--color-primary)',
-                  color: '#ffffff',
-                  fontWeight: 600,
-                  border: 'none',
-                  cursor: 'pointer',
-                  fontSize: '0.9375rem',
-                }}
-              >
-                Search
-              </button>
-            </form>
-
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center' }}>
-              <EditorialLink href="/today" variant="primary">
-                Today&apos;s Liturgy →
-              </EditorialLink>
-              <EditorialLink href="/#library" variant="secondary">
-                Explore Reference Library
-              </EditorialLink>
-            </div>
+    <div className="cc-home">
+      <Container>
+        <div className="cc-welcome">
+          <div><p className="cc-eyebrow">Your Catholic companion</p><h1>Live your faith, every day.</h1><p className="cc-intro">A place for prayer, Scripture and growing in the Catholic faith.</p></div>
+          <form className="cc-search" action="/search" method="GET" role="search">
+            <label className="cc-sr-only" htmlFor="home-search">Search the Catholic library</label>
+            <input id="home-search" type="search" name="q" required minLength={2} placeholder="Find a prayer, saint or teaching" />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+        <section className={`cc-daily cc-daily--${tone}`} aria-labelledby="daily-title">
+          <div className="cc-daily-copy">
+            <div className="cc-daily-meta"><span>{date}</span>{day && <span>{day.season.name} · {day.liturgicalColor}</span>}</div>
+            <p className="cc-eyebrow">Today’s liturgy</p>
+            <h2 id="daily-title">{day ? (day.principalCelebration?.title || day.season.name) : 'Walk with Christ today.'}</h2>
+            <p>{day ? 'Enter into the liturgy of the day with Scripture and the celebrations of the Church.' : 'Daily liturgical information is currently unavailable. You can still explore the prayer and faith library.'}</p>
+            <Link className="cc-action cc-action--light" href="/today">{day ? 'Open today’s Mass readings' : 'Open daily companion'} <span aria-hidden="true">→</span></Link>
           </div>
-        </Container>
-      </section>
-
-      {/* TODAY'S LITURGY PREVIEW */}
-      <section id="today">
-        <Container>
-          <SectionHeading
-            eyebrow="Pillar I — Daily Companion"
-            title="Today's Liturgy"
-            subtitle="Scripture readings, liturgical celebrations, and sanctoral observances for the Universal Roman Calendar."
-            centered
-          />
-
-          {todaySummary.status === 'FOUND' ? (
-            <div
-              style={{
-                backgroundColor: 'var(--color-surface)',
-                border: '1px solid var(--color-border)',
-                borderRadius: 'var(--radius-md)',
-                padding: '2rem',
-                maxWidth: '44rem',
-                margin: '0 auto',
-                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.03)',
-              }}
-            >
-              <div
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  marginBottom: '1.25rem',
-                  paddingBottom: '1rem',
-                  borderBottom: '1px solid var(--color-border)',
-                }}
-              >
-                <div>
-                  <span style={{ fontSize: '0.875rem', color: 'var(--color-text-muted)', display: 'block' }}>
-                    {todaySummary.data.formattedDate}
-                  </span>
-                  <h3
-                    style={{
-                      fontFamily: 'var(--font-serif)',
-                      fontSize: '1.5rem',
-                      fontWeight: 600,
-                      color: 'var(--color-primary)',
-                      margin: '0.25rem 0 0',
-                    }}
-                  >
-                    {todaySummary.data.principalCelebration?.title || todaySummary.data.season.name}
-                  </h3>
-                </div>
-
-                <LiturgicalBadge
-                  color={todaySummary.data.liturgicalColor}
-                  label={todaySummary.data.liturgicalColor}
-                />
-              </div>
-
-              <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1.5rem' }}>
-                Season: <strong>{todaySummary.data.season.name}</strong> • Readings Count: <strong>{todaySummary.data.readings.length}</strong>
-              </p>
-
-              <div style={{ textAlign: 'center' }}>
-                <EditorialLink href="/today" variant="primary">
-                  Open Today&apos;s Mass Readings →
-                </EditorialLink>
-              </div>
-            </div>
-          ) : (
-            <div style={{ textAlign: 'center', padding: '2rem' }}>
-              <EditorialLink href="/today" variant="primary">
-                Open Daily Liturgical Companion →
-              </EditorialLink>
-            </div>
-          )}
-        </Container>
-      </section>
-
-      {/* CATHOLIC REFERENCE LIBRARY GRID */}
-      <section id="library">
-        <Container>
-          <SectionHeading
-            eyebrow="Pillar II — Reference Treasury"
-            title="Catholic Reference Library"
-            subtitle="Explore canonical Saints, traditional Catholic prayers, 9-day novenas, Catechism entries, and conciliar documents."
-            centered
-          />
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
-            {/* Saints Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  {saintsCount} Profiles Ingested
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Catholic Saints & Hagiography
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Biographies, feast days, patronages, and vocations of holy men and women.
-                </p>
-              </div>
-              <Link href="/saints" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Browse Saints Library →
-              </Link>
-            </article>
-
-            {/* Prayers Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  {prayersCount} Traditional Formulas
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Catholic Prayers Treasury
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Traditional Catholic prayers, Marian antiphons, and creeds with Latin texts.
-                </p>
-              </div>
-              <Link href="/prayers" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Browse Prayers Treasury →
-              </Link>
-            </article>
-
-            {/* Novenas Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  {novenasCount} 9-Day Devotions
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Catholic Novenas Library
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Traditional nine-day novenas with daily intentions, reflections, and full day navigation.
-                </p>
-              </div>
-              <Link href="/novenas" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Browse Novenas Library →
-              </Link>
-            </article>
-
-            {/* Catechism Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  {catechismCount} Paragraph References
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Catechism of the Catholic Church
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Reference entries structured across the Four Pillars of Catholic Doctrine.
-                </p>
-              </div>
-              <Link href="/catechism" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Browse Catechism Index →
-              </Link>
-            </article>
-
-            {/* Church Documents Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  Conciliar & Papal Magisterium
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Church Documents & Constitutions
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Vatican II Constitutions, Papal Encyclicals, and Apostolic Exhortations.
-                </p>
-              </div>
-              <Link href="/church-documents" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Browse Church Documents →
-              </Link>
-            </article>
-
-            {/* Formation Card */}
-            <article style={{ backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', padding: '1.5rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-              <div>
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
-                  {pathwaysCount} Structured Pathways
-                </span>
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.5rem 0 0.75rem' }}>
-                  Structured Formation Pathways
-                </h3>
-                <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Guided study pathways through Catholic theology, the Holy Mass, and prayer.
-                </p>
-              </div>
-              <Link href="/learn" style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
-                Explore Formation Pathways →
-              </Link>
-            </article>
+          <SacredMotif />
+        </section>
+        <section id="prayer" className="cc-section" aria-labelledby="pray-heading">
+          <div className="cc-section-heading"><div><p className="cc-eyebrow">Prayer & devotion</p><h2 id="pray-heading">Nourish your spiritual life</h2></div><Link href="/prayers" className="cc-text-link">Explore prayers <span aria-hidden="true">→</span></Link></div>
+          <div className="cc-resource-grid">
+            {resources.map((item) => <Link key={item.href} href={item.href} className={`cc-resource cc-tone--${item.tone}`}>
+              <span className="cc-resource-icon"><ResourceIcon icon={item.icon}/></span><h3>{item.title}</h3><p>{item.detail}</p><span className="cc-resource-arrow" aria-hidden="true">→</span>
+            </Link>)}
           </div>
-        </Container>
-      </section>
+        </section>
+        <section id="library" className="cc-section" aria-labelledby="library-heading">
+          <div className="cc-section-heading"><div><p className="cc-eyebrow">Reference & formation</p><h2 id="library-heading">Know your faith</h2></div><Link href="/search" className="cc-text-link">Search the library <span aria-hidden="true">→</span></Link></div>
+          <div className="cc-library-grid">
+            {library.map((item) => <Link key={item.href} href={item.href} className={`cc-library-item cc-tone--${item.tone}`}>
+              <span className="cc-resource-icon"><ResourceIcon icon={item.icon}/></span><div><h3>{item.title}</h3><p>{item.detail}</p></div><span aria-hidden="true">→</span>
+            </Link>)}
+          </div>
+        </section>
+        <aside className="cc-editorial"><div><p className="cc-eyebrow">Fidelitas in Doctrina</p><h2>Faith received. Truth preserved.</h2><p>Learn about our commitment to faithful Catholic content and responsible editorial review.</p></div><Link className="cc-action" href="/editorial-standards">Editorial standards <span aria-hidden="true">→</span></Link></aside>
+      </Container>
     </div>
   );
 }
