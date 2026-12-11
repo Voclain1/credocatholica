@@ -1,0 +1,639 @@
+{
+  "formatVersion": 1,
+  "date": "2026-12-11",
+  "scope": "Selected source structures, not approved text; no automatic publication",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "publicationAuthorized": false,
+  "records": [
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "observedPublicationStatus": "PUBLISHED",
+      "edition": "Cardinal Raymond Leo Burke, 2024 nine-month novena prayer, expressly reused for final nine days",
+      "source": "https://novena.cardinalburke.com/",
+      "locator": "Nine Days of Prayer; Prayer of the Nine-Month Novena",
+      "rights": "PERMISSION_REQUIRED_OR_PERMITTED_ALTERNATE",
+      "mode": "SAME_FORM_EACH_DAY",
+      "components": [
+        "Repeat the published novena prayer each day",
+        "Optional separately sourced daily reflections; campaign-specific videos not required in prayer mode"
+      ],
+      "notes": "Modern identifiable devotional composition, not a recovered historical formula. Distinguish nine-day reuse from original nine-month campaign; do not present consecration as obligatory.",
+      "publicationAuthorized": false,
+      "doctrinalReview": "PENDING",
+      "fullTextRestoration": "BLOCKED_PENDING_SOURCE_RIGHTS",
+      "days": [
+        {
+          "day": 1,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "6c74144d2f556b53e5cf9a7b4852c40b",
+            "intention": "1d6419dd38af321d6d45bf8950a366a1",
+            "prayer": "8a8d82470487530477460e21a72bba93",
+            "reflection": "22b40ddad914a0055c23c173d83ce335"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 2,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "e5cc9bf2ea344763ab21747086d1fc26",
+            "intention": "db0e641f4afbabda3645df19999bed6d",
+            "prayer": "b3a781e0e597c5ad3c1c93f28053e311",
+            "reflection": "122af97984324b21e6a998f7cf3e21ae"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 3,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "793dcf2c3b2efc0f94694e307c6b9854",
+            "intention": "d436cdd7f1f1b14f8ccc03c0a1d71293",
+            "prayer": "79bec5894f7c6d97dc7e76841fda29df",
+            "reflection": "a855d17b2dd98bb36b8241d7550e0d19"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 4,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "87651115ab5e0030d3426097a0cb879f",
+            "intention": "ba37a25ca6dc281b00e7b0ccf27566f9",
+            "prayer": "9d32b7221701326bf5e43db4fd6f7e0f",
+            "reflection": "4818397d3f494265f3b26a71b882c8ca"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 5,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "d858c95905a1fa2e9e78307cb3cb472d",
+            "intention": "22215faec81e3e81379704a84e43b6cb",
+            "prayer": "20ff955d057ce0b86e45510b2147f064",
+            "reflection": "e75f9994cff606b607040309d7130d4d"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 6,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "06f66b22c707fb2bd669e9e43a04fc92",
+            "intention": "d4256f531ded386171577935eee31c26",
+            "prayer": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+            "reflection": "0901a8b3ce4ae9d080faab33584bc4ab"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 7,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "e12f254336a31a5c19c74b5f5b8b793d",
+            "intention": "96a4ccb7bb2644ef74ca43b2c4db2e61",
+            "prayer": "35140fc435787845cc580e88ec229e54",
+            "reflection": "0a92c63cbf92a98ac24df9054dab6ca8"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 8,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "acfb1244f56c3b61cd6d1bf03e0c9013",
+            "intention": "acdf88871c6f838ac094257b05977060",
+            "prayer": "e32bf363f41c5028fb7eb3389b075e0b",
+            "reflection": "7b7715d2eb3ceadfaeb2aa925b2202d4"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 9,
+          "editorialTopic": "Conversion and consecration to Christ through Mary",
+          "originalFingerprints": {
+            "title": "9929cabfc6a9237a2061bf9daeb1bd58",
+            "intention": "a5eb9b7d622301f5b54ac802b8ebdbab",
+            "prayer": "80fa1f3b9a079807123d75158bc74543",
+            "reflection": "805370188e83d91f89a856e56c28fb6b"
+          },
+          "replacementText": null
+        }
+      ],
+      "originalParentFingerprints": {
+        "summary": "d9317e258d6f3c1cc3ba9748037a515b",
+        "opening": "3ffdcbae7725af1941b59dc60e707876",
+        "closing": "b23aa511b967a4d2ea1ead1f76afbcee",
+        "origin": "6ddf1b5cead443a98123b45c3869abd9"
+      }
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "observedPublicationStatus": "PUBLISHED",
+      "edition": "Congregation of the Apostolic Carmel, Nine-Day Novena",
+      "source": "https://www.apostolic-carmel.org/apcarmel/novena.html",
+      "locator": "First through Ninth Day",
+      "rights": "EXPLICIT_ALL_RIGHTS_RESERVED_PERMISSION_REQUIRED",
+      "mode": "DISTINCT_DAILY_TEXT",
+      "components": [
+        "Distinct prayer for each day",
+        "Personal intention",
+        "Our Father, Hail Mary and Glory Be once each",
+        "Invocation of Our Lady of Mount Carmel"
+      ],
+      "notes": "Source contains a typographical artifact on day three. Obtain permission and correction confirmation. Explain scapular as a sacramental, not automatic salvation or immunity; review historical scapular promises without misrepresenting Church teaching.",
+      "publicationAuthorized": false,
+      "doctrinalReview": "PENDING",
+      "fullTextRestoration": "BLOCKED_PENDING_SOURCE_RIGHTS",
+      "days": [
+        {
+          "day": 1,
+          "editorialTopic": "Mary as Flower of Carmel",
+          "originalFingerprints": {
+            "title": "6c74144d2f556b53e5cf9a7b4852c40b",
+            "intention": "804e43d4a6f6da1a37ebf210c602e8a6",
+            "prayer": "8a8d82470487530477460e21a72bba93",
+            "reflection": "22b40ddad914a0055c23c173d83ce335"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 2,
+          "editorialTopic": "Scapular and growth in holiness",
+          "originalFingerprints": {
+            "title": "e5cc9bf2ea344763ab21747086d1fc26",
+            "intention": "acc56e2e032a707d51caf221565ae7ed",
+            "prayer": "b3a781e0e597c5ad3c1c93f28053e311",
+            "reflection": "122af97984324b21e6a998f7cf3e21ae"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 3,
+          "editorialTopic": "Imitating Marian virtues",
+          "originalFingerprints": {
+            "title": "793dcf2c3b2efc0f94694e307c6b9854",
+            "intention": "39f9151248fb75f2b8a6c0edab19e5d0",
+            "prayer": "79bec5894f7c6d97dc7e76841fda29df",
+            "reflection": "a855d17b2dd98bb36b8241d7550e0d19"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 4,
+          "editorialTopic": "Life as Mary's children",
+          "originalFingerprints": {
+            "title": "87651115ab5e0030d3426097a0cb879f",
+            "intention": "13c4dab09383210d858d03bf87845bfa",
+            "prayer": "9d32b7221701326bf5e43db4fd6f7e0f",
+            "reflection": "4818397d3f494265f3b26a71b882c8ca"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 5,
+          "editorialTopic": "Charity, prayer and service",
+          "originalFingerprints": {
+            "title": "d858c95905a1fa2e9e78307cb3cb472d",
+            "intention": "a17a4734ea684d12d5a08f2be777722a",
+            "prayer": "20ff955d057ce0b86e45510b2147f064",
+            "reflection": "e75f9994cff606b607040309d7130d4d"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 6,
+          "editorialTopic": "Resistance to evil",
+          "originalFingerprints": {
+            "title": "06f66b22c707fb2bd669e9e43a04fc92",
+            "intention": "db088dd373d6a194f9742cabe02e1531",
+            "prayer": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+            "reflection": "0901a8b3ce4ae9d080faab33584bc4ab"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 7,
+          "editorialTopic": "Trust in God's protection",
+          "originalFingerprints": {
+            "title": "e12f254336a31a5c19c74b5f5b8b793d",
+            "intention": "133bd3da547942e9e2438b87cd0b1121",
+            "prayer": "35140fc435787845cc580e88ec229e54",
+            "reflection": "0a92c63cbf92a98ac24df9054dab6ca8"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 8,
+          "editorialTopic": "Hope for eternal life",
+          "originalFingerprints": {
+            "title": "acfb1244f56c3b61cd6d1bf03e0c9013",
+            "intention": "8fc45482f5ff5dca6c0756a1e12ea821",
+            "prayer": "e32bf363f41c5028fb7eb3389b075e0b",
+            "reflection": "7b7715d2eb3ceadfaeb2aa925b2202d4"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 9,
+          "editorialTopic": "Prayer for Carmel and those in need",
+          "originalFingerprints": {
+            "title": "9929cabfc6a9237a2061bf9daeb1bd58",
+            "intention": "da6e784a6dfc5b7aecc23711b9282558",
+            "prayer": "80fa1f3b9a079807123d75158bc74543",
+            "reflection": "805370188e83d91f89a856e56c28fb6b"
+          },
+          "replacementText": null
+        }
+      ],
+      "originalParentFingerprints": {
+        "summary": "33cf2dee9faaf341db439e03c4e0a21f",
+        "opening": "3ffdcbae7725af1941b59dc60e707876",
+        "closing": "b23aa511b967a4d2ea1ead1f76afbcee",
+        "origin": "6ddf1b5cead443a98123b45c3869abd9"
+      }
+    },
+    {
+      "slug": "novena-saint-michael",
+      "observedPublicationStatus": "PUBLISHED",
+      "edition": "Archdiocese of Toronto, Novena to St. Michael the Archangel, September 20–28 2024",
+      "source": "https://www.archtoronto.org/contentassets/f280a716997f4943bd29ced43df94b53/novena-to-saint-michael-the-archangel.pdf",
+      "locator": "Page 1 prayer card; page 2 instructions",
+      "rights": "DIOCESAN_REPUBLICATION_PERMISSION_PENDING",
+      "mode": "SAME_FORM_EACH_DAY",
+      "components": [
+        "Sign of the Cross",
+        "Opening prayer addressed to God with personal intention",
+        "Our Father, Hail Mary and Glory Be once each",
+        "Prayer to Saint Michael",
+        "Four short invocations",
+        "Sign of the Cross"
+      ],
+      "notes": "Both original PDF pages visually inspected. Toronto patronal solemnity is local; distinguish general Roman calendar Feast of Archangels. No formal exorcism rite or guarantee.",
+      "publicationAuthorized": false,
+      "doctrinalReview": "PENDING",
+      "fullTextRestoration": "BLOCKED_PENDING_SOURCE_RIGHTS",
+      "days": [
+        {
+          "day": 1,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "6c74144d2f556b53e5cf9a7b4852c40b",
+            "intention": "a2a68ceee859f433dd404d96e512aef5",
+            "prayer": "8a8d82470487530477460e21a72bba93",
+            "reflection": "22b40ddad914a0055c23c173d83ce335"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 2,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "e5cc9bf2ea344763ab21747086d1fc26",
+            "intention": "38e8a00a52d56d575beda995a9f6ada4",
+            "prayer": "b3a781e0e597c5ad3c1c93f28053e311",
+            "reflection": "122af97984324b21e6a998f7cf3e21ae"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 3,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "793dcf2c3b2efc0f94694e307c6b9854",
+            "intention": "d71455e6270bae7d0832117f3754726e",
+            "prayer": "79bec5894f7c6d97dc7e76841fda29df",
+            "reflection": "a855d17b2dd98bb36b8241d7550e0d19"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 4,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "87651115ab5e0030d3426097a0cb879f",
+            "intention": "ceec8cafd6d7a0a18e13bdf5c58dbb6c",
+            "prayer": "9d32b7221701326bf5e43db4fd6f7e0f",
+            "reflection": "4818397d3f494265f3b26a71b882c8ca"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 5,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "d858c95905a1fa2e9e78307cb3cb472d",
+            "intention": "341b2151b342e4845d247b36e9535463",
+            "prayer": "20ff955d057ce0b86e45510b2147f064",
+            "reflection": "e75f9994cff606b607040309d7130d4d"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 6,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "06f66b22c707fb2bd669e9e43a04fc92",
+            "intention": "e3d3454f2b64712942b6fbe19ffb1ee4",
+            "prayer": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+            "reflection": "0901a8b3ce4ae9d080faab33584bc4ab"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 7,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "e12f254336a31a5c19c74b5f5b8b793d",
+            "intention": "934cb27220e6307aa3796f10f18af899",
+            "prayer": "35140fc435787845cc580e88ec229e54",
+            "reflection": "0a92c63cbf92a98ac24df9054dab6ca8"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 8,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "acfb1244f56c3b61cd6d1bf03e0c9013",
+            "intention": "9300e98138585d0620abefb4c0104602",
+            "prayer": "e32bf363f41c5028fb7eb3389b075e0b",
+            "reflection": "7b7715d2eb3ceadfaeb2aa925b2202d4"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 9,
+          "editorialTopic": "God's protection and Michael's intercession",
+          "originalFingerprints": {
+            "title": "9929cabfc6a9237a2061bf9daeb1bd58",
+            "intention": "cc26c8ce88167640a07ebe91dc6fdc90",
+            "prayer": "80fa1f3b9a079807123d75158bc74543",
+            "reflection": "805370188e83d91f89a856e56c28fb6b"
+          },
+          "replacementText": null
+        }
+      ],
+      "originalParentFingerprints": {
+        "summary": "e5f3f1f0c4426adc0fb6cf01b1d01c41",
+        "opening": "3ffdcbae7725af1941b59dc60e707876",
+        "closing": "b23aa511b967a4d2ea1ead1f76afbcee",
+        "origin": "6ddf1b5cead443a98123b45c3869abd9"
+      }
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "observedPublicationStatus": "PUBLISHED",
+      "edition": "Admont Abbey, St Benedict's Novena, English website edition",
+      "source": "https://stiftadmont.at/en/house-of-encounter/spirituality/prayers-to-saint-benedict-and-saint-scholastica/",
+      "locator": "St Benedict's Novena heading",
+      "rights": "ABBEY_TRANSLATION_AND_REPUBLICATION_PERMISSION_PENDING",
+      "mode": "SAME_FORM_EACH_DAY",
+      "components": [
+        "Nine Our Fathers, Hail Marys and Glory Bes as listed",
+        "Invocation of Saint Benedict",
+        "Concluding intercessory prayer"
+      ],
+      "notes": "Confirm exact repetition grouping with abbey because English layout is compressed. Do not append separately published litany automatically. Do not imply a medal or prayer works magically.",
+      "publicationAuthorized": false,
+      "doctrinalReview": "PENDING",
+      "fullTextRestoration": "BLOCKED_PENDING_SOURCE_RIGHTS",
+      "days": [
+        {
+          "day": 1,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "6c74144d2f556b53e5cf9a7b4852c40b",
+            "intention": "825042dce917b93ba6ccd5d1987d8828",
+            "prayer": "8a8d82470487530477460e21a72bba93",
+            "reflection": "22b40ddad914a0055c23c173d83ce335"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 2,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "e5cc9bf2ea344763ab21747086d1fc26",
+            "intention": "61c9fecceceb58c818e42ccfdd04e23c",
+            "prayer": "b3a781e0e597c5ad3c1c93f28053e311",
+            "reflection": "122af97984324b21e6a998f7cf3e21ae"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 3,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "793dcf2c3b2efc0f94694e307c6b9854",
+            "intention": "d8329b7843c0e57159d97d3fde6a0b68",
+            "prayer": "79bec5894f7c6d97dc7e76841fda29df",
+            "reflection": "a855d17b2dd98bb36b8241d7550e0d19"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 4,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "87651115ab5e0030d3426097a0cb879f",
+            "intention": "40cd1cdcc1c5ce499ae63c26115c53b4",
+            "prayer": "9d32b7221701326bf5e43db4fd6f7e0f",
+            "reflection": "4818397d3f494265f3b26a71b882c8ca"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 5,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "d858c95905a1fa2e9e78307cb3cb472d",
+            "intention": "6cfb7ce04d59f1d816f9103ba4ebbbb6",
+            "prayer": "20ff955d057ce0b86e45510b2147f064",
+            "reflection": "e75f9994cff606b607040309d7130d4d"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 6,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "06f66b22c707fb2bd669e9e43a04fc92",
+            "intention": "2fe04aa6794185f3de908c9a23459a39",
+            "prayer": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+            "reflection": "0901a8b3ce4ae9d080faab33584bc4ab"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 7,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "e12f254336a31a5c19c74b5f5b8b793d",
+            "intention": "71632349ba63cb00792f7f598db285bd",
+            "prayer": "35140fc435787845cc580e88ec229e54",
+            "reflection": "0a92c63cbf92a98ac24df9054dab6ca8"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 8,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "acfb1244f56c3b61cd6d1bf03e0c9013",
+            "intention": "023f26587e4b08fbc01b4d15cc473ad4",
+            "prayer": "e32bf363f41c5028fb7eb3389b075e0b",
+            "reflection": "7b7715d2eb3ceadfaeb2aa925b2202d4"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 9,
+          "editorialTopic": "Perseverance in holiness and Benedict's intercession",
+          "originalFingerprints": {
+            "title": "9929cabfc6a9237a2061bf9daeb1bd58",
+            "intention": "e6cb5485c2dd7883799cdae15cb99744",
+            "prayer": "80fa1f3b9a079807123d75158bc74543",
+            "reflection": "805370188e83d91f89a856e56c28fb6b"
+          },
+          "replacementText": null
+        }
+      ],
+      "originalParentFingerprints": {
+        "summary": "44040e9835117697d9372643d4789c7b",
+        "opening": "3ffdcbae7725af1941b59dc60e707876",
+        "closing": "b23aa511b967a4d2ea1ead1f76afbcee",
+        "origin": "6ddf1b5cead443a98123b45c3869abd9"
+      }
+    },
+    {
+      "slug": "novena-saint-rita",
+      "observedPublicationStatus": "PUBLISHED",
+      "edition": "Monastery/Sanctuary of Saint Rita of Cascia, English Novena to Saint Rita",
+      "source": "https://santaritadacascia.org/preghiere/ritian-prayers-and-pious-practices/novena-to-saint-rita/",
+      "locator": "Novena through final prayer, before separately listed prayers",
+      "rights": "SANCTUARY_TRANSLATION_AND_REPUBLICATION_PERMISSION_PENDING",
+      "mode": "SAME_FORM_EACH_DAY",
+      "components": [
+        "Sign of the Cross",
+        "Five petitions, each followed by Glory Be",
+        "Litany prayer with nine responses",
+        "Our Father",
+        "Final prayer and blessing petition"
+      ],
+      "notes": "Sanctuary expressly directs repeating entire novena daily. Repeated Amen and English typos require publisher confirmation; do not silently change. Additional prayers after final prayer are separate.",
+      "publicationAuthorized": false,
+      "doctrinalReview": "PENDING",
+      "fullTextRestoration": "BLOCKED_PENDING_SOURCE_RIGHTS",
+      "days": [
+        {
+          "day": 1,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "6c74144d2f556b53e5cf9a7b4852c40b",
+            "intention": "f84b3ab3f861860820876ebaba1e9ecb",
+            "prayer": "8a8d82470487530477460e21a72bba93",
+            "reflection": "22b40ddad914a0055c23c173d83ce335"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 2,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "e5cc9bf2ea344763ab21747086d1fc26",
+            "intention": "25392c0073e9c625e94626ee3951f52e",
+            "prayer": "b3a781e0e597c5ad3c1c93f28053e311",
+            "reflection": "122af97984324b21e6a998f7cf3e21ae"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 3,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "793dcf2c3b2efc0f94694e307c6b9854",
+            "intention": "5e0ee46909a31e557654e0b04650762c",
+            "prayer": "79bec5894f7c6d97dc7e76841fda29df",
+            "reflection": "a855d17b2dd98bb36b8241d7550e0d19"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 4,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "87651115ab5e0030d3426097a0cb879f",
+            "intention": "0e744eac278a7cad6753b232ca34e4c7",
+            "prayer": "9d32b7221701326bf5e43db4fd6f7e0f",
+            "reflection": "4818397d3f494265f3b26a71b882c8ca"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 5,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "d858c95905a1fa2e9e78307cb3cb472d",
+            "intention": "c78d6707636ee31723c250bc03f74a00",
+            "prayer": "20ff955d057ce0b86e45510b2147f064",
+            "reflection": "e75f9994cff606b607040309d7130d4d"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 6,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "06f66b22c707fb2bd669e9e43a04fc92",
+            "intention": "ee74c2ce2e9314f37cf2e328d439b6b7",
+            "prayer": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+            "reflection": "0901a8b3ce4ae9d080faab33584bc4ab"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 7,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "e12f254336a31a5c19c74b5f5b8b793d",
+            "intention": "47d39f17e71902afd149581ebac7abc5",
+            "prayer": "35140fc435787845cc580e88ec229e54",
+            "reflection": "0a92c63cbf92a98ac24df9054dab6ca8"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 8,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "acfb1244f56c3b61cd6d1bf03e0c9013",
+            "intention": "0ea1f564ac87881001976272ab59bf1c",
+            "prayer": "e32bf363f41c5028fb7eb3389b075e0b",
+            "reflection": "7b7715d2eb3ceadfaeb2aa925b2202d4"
+          },
+          "replacementText": null
+        },
+        {
+          "day": 9,
+          "editorialTopic": "Holiness, reconciliation and intercession of Saint Rita",
+          "originalFingerprints": {
+            "title": "9929cabfc6a9237a2061bf9daeb1bd58",
+            "intention": "85b476066b76d12b3480fbbe3328bd6f",
+            "prayer": "80fa1f3b9a079807123d75158bc74543",
+            "reflection": "805370188e83d91f89a856e56c28fb6b"
+          },
+          "replacementText": null
+        }
+      ],
+      "originalParentFingerprints": {
+        "summary": "8935fa98ed76273cd068bed38c809e61",
+        "opening": "3ffdcbae7725af1941b59dc60e707876",
+        "closing": "b23aa511b967a4d2ea1ead1f76afbcee",
+        "origin": "6ddf1b5cead443a98123b45c3869abd9"
+      }
+    }
+  ]
+}
