@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-11",
+  "scope": "Confirmed database gaps; not full corpus reconciliation",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "recoveryBranch": "br-ancient-unit-zatt5hba",
+  "recoveryBranchState": "ready",
+  "historicalLessonRecoveryCount": 15,
+  "reproductionModuleCount": 2,
+  "items": [
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/the-natural-desire-for-god",
+      "domain": "lesson",
+      "slug": "the-natural-desire-for-god",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/scripture-and-sacred-tradition",
+      "domain": "lesson",
+      "slug": "scripture-and-sacred-tradition",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/faith-and-divine-revelation/the-mystery-of-the-holy-trinity",
+      "domain": "lesson",
+      "slug": "the-mystery-of-the-holy-trinity",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "faith-and-divine-revelation",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-word-made-flesh-incarnation",
+      "domain": "lesson",
+      "slug": "the-word-made-flesh-incarnation",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-paschal-mystery-of-christ",
+      "domain": "lesson",
+      "slug": "the-paschal-mystery-of-christ",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:introduction-to-catholic-theology/christology-and-redemption/the-mystery-of-the-catholic-church",
+      "domain": "lesson",
+      "slug": "the-mystery-of-the-catholic-church",
+      "pathway": "introduction-to-catholic-theology",
+      "module": "christology-and-redemption",
+      "originalLocator": "https://credocatholica.com/learn/introduction-to-catholic-theology",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-sacramental-principle",
+      "domain": "lesson",
+      "slug": "the-sacramental-principle",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-real-presence-in-the-eucharist",
+      "domain": "lesson",
+      "slug": "the-real-presence-in-the-eucharist",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacramental-grace-and-liturgy/the-order-of-the-mass-explained",
+      "domain": "lesson",
+      "slug": "the-order-of-the-mass-explained",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacramental-grace-and-liturgy",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/reconciliation-and-penance",
+      "domain": "lesson",
+      "slug": "reconciliation-and-penance",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/holy-matrimony-and-family-life",
+      "domain": "lesson",
+      "slug": "holy-matrimony-and-family-life",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:the-mass-and-sacraments/sacraments-of-healing-and-service/holy-orders-and-priesthood",
+      "domain": "lesson",
+      "slug": "holy-orders-and-priesthood",
+      "pathway": "the-mass-and-sacraments",
+      "module": "sacraments-of-healing-and-service",
+      "originalLocator": "https://credocatholica.com/learn/the-mass-and-sacraments",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/what-is-catholic-prayer",
+      "domain": "lesson",
+      "slug": "what-is-catholic-prayer",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/the-lords-prayer-pattern-of-all-prayer",
+      "domain": "lesson",
+      "slug": "the-lords-prayer-pattern-of-all-prayer",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "lesson:catholic-spiritual-life-and-prayer/foundations-of-christian-prayer/lectio-divina-praying-with-scripture",
+      "domain": "lesson",
+      "slug": "lectio-divina-praying-with-scripture",
+      "pathway": "catholic-spiritual-life-and-prayer",
+      "module": "foundations-of-christian-prayer",
+      "originalLocator": "https://credocatholica.com/learn/catholic-spiritual-life-and-prayer",
+      "state": "MISSING",
+      "missingFields": [
+        "production lesson record and public visibility"
+      ],
+      "recoveryEvidence": [
+        "Historical seed record exists in scripts/m1-ingestion/src/formation-data.ts; live pathway reports zero lessons on 2026-12-11; production database not inspected.",
+        "Neon development branch neondb read-only query on 2026-12-11 confirmed zero lessons for this pathway."
+      ],
+      "repositoryWitness": {
+        "path": "scripts/m1-ingestion/src/formation-data.ts",
+        "blobSha": "714e87abc2e3beb15674cff615d929336246ea9b"
+      },
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false,
+      "status": "RECOVER_FROM_HISTORICAL_WITNESS_AND_REVERIFY",
+      "priority": "P2"
+    },
+    {
+      "key": "module:catholicism-foundations/divine-revelation-and-faith",
+      "domain": "module",
+      "title": "Divine Revelation And Faith",
+      "originalLocator": "https://credocatholica.com/learn/catholicism-foundations",
+      "state": "PARTIAL",
+      "status": "QUEUED_FOR_REPRODUCTION",
+      "missingFields": [
+        "complete lesson inventory and lesson content"
+      ],
+      "recoveryEvidence": [
+        "Neon development branch confirmed empty module; historical M1 seed does not contain this pathway. Check other source witnesses before reconstruction."
+      ],
+      "priority": "P2",
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    },
+    {
+      "key": "module:understanding-the-mass/mystery-of-holy-sacrifice",
+      "domain": "module",
+      "title": "Mystery Of Holy Sacrifice",
+      "originalLocator": "https://credocatholica.com/learn/understanding-the-mass",
+      "state": "PARTIAL",
+      "status": "QUEUED_FOR_REPRODUCTION",
+      "missingFields": [
+        "complete lesson inventory and lesson content"
+      ],
+      "recoveryEvidence": [
+        "Neon development branch confirmed empty module; historical M1 seed does not contain this pathway. Check other source witnesses before reconstruction."
+      ],
+      "priority": "P2",
+      "verificationStatus": "UNVERIFIED",
+      "publicationAuthorized": false
+    }
+  ],
+  "notes": [
+    "No lesson content inserted. Other source witnesses still require search; reproduction must not be published without review.",
+    "Native snapshot rejected for non-root branch; recovery branch is not an independently tested backup."
+  ]
+}
