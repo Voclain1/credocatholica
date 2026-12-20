@@ -7,6 +7,7 @@ import { EditorialLink } from '@/components/ui/EditorialLink';
 import { LiturgicalBadge } from '@/components/ui/LiturgicalBadge';
 import { getTodayLiturgicalSummary } from '@/lib/liturgy/service';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
 
 // ISR: content changes at most daily; hourly revalidation keeps it fresh
 // without a database-backed render on every visit/prefetch/crawl.
@@ -21,13 +22,18 @@ export const metadata: Metadata = {
 export default async function HomePage() {
   const todaySummary = await getTodayLiturgicalSummary();
 
-  const [saintsCount, prayersCount, novenasCount, catechismCount, pathwaysCount] = await Promise.all([
-    prisma.saint.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.prayer.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.novena.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.catechismEntry.count({ where: { publicationStatus: 'PUBLISHED' } }),
-    prisma.formationPathway.count({ where: { publicationStatus: 'PUBLISHED' } }),
-  ]);
+  const [saintsCount, prayersCount, novenasCount, catechismCount, pathwaysCount] =
+    await withBuildFallback(
+      () =>
+        Promise.all([
+          prisma.saint.count({ where: { publicationStatus: 'PUBLISHED' } }),
+          prisma.prayer.count({ where: { publicationStatus: 'PUBLISHED' } }),
+          prisma.novena.count({ where: { publicationStatus: 'PUBLISHED' } }),
+          prisma.catechismEntry.count({ where: { publicationStatus: 'PUBLISHED' } }),
+          prisma.formationPathway.count({ where: { publicationStatus: 'PUBLISHED' } }),
+        ]),
+      [0, 0, 0, 0, 0],
+    );
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '3.5rem', paddingBottom: '4rem' }}>

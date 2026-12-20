@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
 
 // ISR: reference content changes rarely; serve from cache and refresh daily
 // instead of a database-backed render on every visit/prefetch/crawl.
@@ -14,14 +15,18 @@ export const metadata: Metadata = {
 };
 
 export default async function NovenasIndexPage() {
-  const novenas = await prisma.novena.findMany({
-    where: { publicationStatus: 'PUBLISHED' },
-    include: {
-      saint: true,
-      days: { orderBy: { dayNumber: 'asc' } },
-    },
-    orderBy: { title: 'asc' },
-  });
+  const novenas = await withBuildFallback(
+    () =>
+      prisma.novena.findMany({
+        where: { publicationStatus: 'PUBLISHED' },
+        include: {
+          saint: true,
+          days: { orderBy: { dayNumber: 'asc' } },
+        },
+        orderBy: { title: 'asc' },
+      }),
+    [],
+  );
 
   return (
     <div className="container" style={{ padding: '2.5rem 1rem 4rem' }}>

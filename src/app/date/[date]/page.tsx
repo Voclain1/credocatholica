@@ -11,6 +11,13 @@ import { LiturgicalEmptyState } from '@/components/liturgy/LiturgicalEmptyState'
 // instead of a database-backed render on every visit/prefetch/crawl.
 export const revalidate = 86400;
 
+// No paths prerendered at build; each slug renders on first request and is
+// then served from the ISR cache (dynamicParams defaults to true). Without
+// this, a dynamic segment stays fully dynamic and revalidate never caches.
+export async function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ date: string }>;
 }
