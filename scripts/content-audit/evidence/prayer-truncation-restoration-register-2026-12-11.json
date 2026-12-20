@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-11",
+  "scope": "Development database read-only truncation scan and restoration register",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "publicationAuthorized": false,
+  "scan": {
+    "table": "Prayer",
+    "terminalEllipsisRecords": 7,
+    "additionalIncompleteHymns": 2
+  },
+  "sourceCapture": "Web references inspected. Raw snapshots and full edition scan comparison pending; local DNS unavailable. No replacement texts persisted.",
+  "rightsReview": "PENDING",
+  "doctrinalReview": "PENDING",
+  "records": [
+    {
+      "slug": "act-of-charity",
+      "bodyMd5": "7a9c6e5fd334f4a0971b32836098d8a2",
+      "latinMd5": "90dce074ba9b94d7c3fee86c4ad5990b",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+      ],
+      "locator": "Appendix A, Actus caritatis",
+      "finding": "Complete official Latin variant located; not the exact translation of current English. Identify both editions.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "hail-holy-queen",
+      "bodyMd5": "3bf348b9a13210bfe00551564153040b",
+      "latinMd5": "c362104ed43ceac107e9cb19be06c4cd",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+      ],
+      "locator": "Appendix A, Salve Regina",
+      "finding": "Complete antiphon located; keep appended versicle/response distinct.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "stabat-mater",
+      "bodyMd5": "75a5a67a0fd57e7a1b345717ac5dbedb",
+      "latinMd5": "13cbd3c818b3d0cea34c9d6dc9ab5a97",
+      "affectedFields": [
+        "bodyText",
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/cache/epub/62988/pg62988-images.html",
+        "https://hymnary.org/text/stabat_mater_dolorosa_juxta_crucem_lacry"
+      ],
+      "locator": "Gahan Dublin 1844 pp. 529–532; Hymnary translation history",
+      "finding": "Two stanzas stored per language. Gahan's English differs from Caswall-family stored text; do not splice. Scan-check Latin transcription.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "te-deum",
+      "bodyMd5": "2c960b47fd25392dc6e0a9c12b833b3c",
+      "latinMd5": null,
+      "affectedFields": [
+        "bodyText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+        "https://www.gutenberg.org/cache/epub/62988/pg62988-images.html",
+        "https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/common-worship/common-material/canticles-main-1"
+      ],
+      "locator": "Compendium Appendix A; Gahan 1844 p. 521; BCP comparator",
+      "finding": "Opening only; English resembles BCP rendering. Use attributed Catholic witness after review. Missing Latin not automatically a defect.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-spiritual-communion",
+      "bodyMd5": "8ffd9f508322ef30cb87f70e1629bcfb",
+      "latinMd5": "36fcf29ff66a2ad92663be489157db77",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [],
+      "locator": "Exact Latin witness pending",
+      "finding": "Truncated; spelling also needs review. Do not back-translate.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "come-holy-spirit",
+      "bodyMd5": "1ebed6783caf08b85f4b732f4e422f9c",
+      "latinMd5": "5fd0bdb3be6210a1fe22365b31fe565d",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/archive/catechism_lt/p4s1c2a2_lt.htm"
+      ],
+      "locator": "CCC 2671",
+      "finding": "Opening invocation sourced; full versicle, response and collect still need witness. Not Pentecost sequence.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "grace-after-meals",
+      "bodyMd5": "23a3076b716b595c469ccf2bfd4ad032",
+      "latinMd5": "7dc0ed7d4afea50a46f18e711ea935b3",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html"
+      ],
+      "locator": "Agimus tibi gratias",
+      "finding": "Main thanksgiving located; appended prayer for dead needs separate source.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-of-saint-teresa-bookmark",
+      "bodyMd5": "f2f66b0efdcd37468d74353bbe10d2a9",
+      "latinMd5": "807e67ede5b360bac93d35a75a754299",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110202.html",
+        "https://www.vatican.va/content/francesco/es/messages/pont-messages/2021/documents/papa-francesco_20210415_videomessaggio-mujer-excepcional.html"
+      ],
+      "locator": "Benedict XVI 2 Feb 2011; Francis 15 Apr 2021",
+      "finding": "Truncated Spanish misclassified as Latin. Preserve archived field; language-aware variant storage required.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-to-saint-michael",
+      "bodyMd5": "4064652be8365e53963ac4dfb38be664",
+      "latinMd5": "738c203b095d7bd395df622ff4b9e3d1",
+      "affectedFields": [
+        "latinText"
+      ],
+      "sourceUrls": [
+        "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/09/29/180929d.html"
+      ],
+      "locator": "Holy See communiqué 29 Sep 2018",
+      "finding": "Short prayer witness located; not longer exorcism.",
+      "status": "RESTORATION_PENDING",
+      "publicationAuthorized": false
+    }
+  ]
+}

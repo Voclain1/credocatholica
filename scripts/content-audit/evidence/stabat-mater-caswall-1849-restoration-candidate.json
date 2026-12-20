@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-11",
+  "slug": "stabat-mater",
+  "language": "en",
+  "disposition": "RESTORATION_CANDIDATE",
+  "source": {
+    "title": "Lyra Catholica: containing all the Breviary and Missal hymns, with others from various sources",
+    "translator": "Edward Caswall (1814–1878)",
+    "edition": "London: James Burns, 1849",
+    "pages": "138–142",
+    "url": "https://static1.squarespace.com/static/5b11858da2772cf01402ee6e/t/5bd9fa3e4fa51ade9e770822/1541012039777/Caswall-LyraCatholica-1849.pdf#page=177",
+    "pdfPageIndexes": [
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "method": "Manual visual transcription checked against five scan pages. Small caps normalized to title case, typographic indentation and punctuation spacing normalized, stanza boundaries represented by blank lines; wording and punctuation preserved. Office headings excluded from hymn body.",
+    "sourceBinaryHash": null,
+    "sourceBinaryHashStatus": "NOT_CAPTURED"
+  },
+  "observedBefore": {
+    "bodyMd5": "75a5a67a0fd57e7a1b345717ac5dbedb",
+    "latinMd5": "13cbd3c818b3d0cea34c9d6dc9ab5a97",
+    "englishStanzas": 2
+  },
+  "candidate": {
+    "stanzas": [
+      {
+        "number": 1,
+        "office": "Vespers",
+        "text": "At the Cross her station keeping,\nStood the mournful Mother weeping,\nClose to Jesus to the last:"
+      },
+      {
+        "number": 2,
+        "office": "Vespers",
+        "text": "Through her heart, his sorrow sharing,\nAll his bitter anguish bearing,\nNow at length the sword had pass'd."
+      },
+      {
+        "number": 3,
+        "office": "Vespers",
+        "text": "Oh, how sad and sore distress'd\nWas that Mother highly blest\nOf the sole-begotten One!"
+      },
+      {
+        "number": 4,
+        "office": "Vespers",
+        "text": "Christ above in torment hangs;\nShe beneath beholds the pangs\nOf her dying glorious Son."
+      },
+      {
+        "number": 5,
+        "office": "Vespers",
+        "text": "Is there one who would not weep,\nWhelm'd in miseries so deep\nChrist's dear Mother to behold?"
+      },
+      {
+        "number": 6,
+        "office": "Vespers",
+        "text": "Can the human heart refrain\nFrom partaking in her pain,\nIn that Mother's pain untold?"
+      },
+      {
+        "number": 7,
+        "office": "Vespers",
+        "text": "Bruis'd, derided, curs'd, defil'd,\nShe beheld her tender Child\nAll with bloody scourges rent;"
+      },
+      {
+        "number": 8,
+        "office": "Vespers",
+        "text": "For the sins of his own nation,\nSaw Him hang in desolation,\nTill his Spirit forth He sent."
+      },
+      {
+        "number": 9,
+        "office": "Vespers",
+        "text": "O thou Mother! fount of love!\nTouch my spirit from above,\nMake my heart with thine accord:"
+      },
+      {
+        "number": 10,
+        "office": "Vespers",
+        "text": "Make me feel as thou hast felt;\nMake my soul to glow and melt\nWith the love of Christ my Lord."
+      },
+      {
+        "number": 11,
+        "office": "Matins",
+        "text": "Holy Mother! pierce me through;\nIn my heart each wound renew\nOf my Saviour crucified:"
+      },
+      {
+        "number": 12,
+        "office": "Matins",
+        "text": "Let me share with thee His pain,\nWho for all my sins was slain,\nWho for me in torments died."
+      },
+      {
+        "number": 13,
+        "office": "Matins",
+        "text": "Let me mingle tears with thee,\nMourning Him who mourn'd for me,\nAll the days that I may live:"
+      },
+      {
+        "number": 14,
+        "office": "Matins",
+        "text": "By the Cross with thee to stay;\nThere with thee to weep and pray;\nIs all I ask of thee to give."
+      },
+      {
+        "number": 15,
+        "office": "Lauds",
+        "text": "Virgin of all virgins best!\nListen to my fond request:\nLet me share thy grief divine;"
+      },
+      {
+        "number": 16,
+        "office": "Lauds",
+        "text": "Let me, to my latest breath,\nIn my body bear the death\nOf that dying Son of thine."
+      },
+      {
+        "number": 17,
+        "office": "Lauds",
+        "text": "Wounded with his every wound,\nSteep my soul till it hath swoon'd\nIn his very blood away;"
+      },
+      {
+        "number": 18,
+        "office": "Lauds",
+        "text": "Be to me, O Virgin, nigh,\nLest in flames I burn and die,\nIn his awful Judgment day."
+      },
+      {
+        "number": 19,
+        "office": "Lauds",
+        "text": "Christ, when Thou shalt call me hence,\nBe thy Mother my defence,\nBe thy Cross my victory;"
+      },
+      {
+        "number": 20,
+        "office": "Lauds",
+        "text": "While my body here decays,\nMay my soul thy goodness praise,\nSafe in Paradise with Thee."
+      }
+    ],
+    "bodyText": "At the Cross her station keeping,\nStood the mournful Mother weeping,\nClose to Jesus to the last:\n\nThrough her heart, his sorrow sharing,\nAll his bitter anguish bearing,\nNow at length the sword had pass'd.\n\nOh, how sad and sore distress'd\nWas that Mother highly blest\nOf the sole-begotten One!\n\nChrist above in torment hangs;\nShe beneath beholds the pangs\nOf her dying glorious Son.\n\nIs there one who would not weep,\nWhelm'd in miseries so deep\nChrist's dear Mother to behold?\n\nCan the human heart refrain\nFrom partaking in her pain,\nIn that Mother's pain untold?\n\nBruis'd, derided, curs'd, defil'd,\nShe beheld her tender Child\nAll with bloody scourges rent;\n\nFor the sins of his own nation,\nSaw Him hang in desolation,\nTill his Spirit forth He sent.\n\nO thou Mother! fount of love!\nTouch my spirit from above,\nMake my heart with thine accord:\n\nMake me feel as thou hast felt;\nMake my soul to glow and melt\nWith the love of Christ my Lord.\n\nHoly Mother! pierce me through;\nIn my heart each wound renew\nOf my Saviour crucified:\n\nLet me share with thee His pain,\nWho for all my sins was slain,\nWho for me in torments died.\n\nLet me mingle tears with thee,\nMourning Him who mourn'd for me,\nAll the days that I may live:\n\nBy the Cross with thee to stay;\nThere with thee to weep and pray;\nIs all I ask of thee to give.\n\nVirgin of all virgins best!\nListen to my fond request:\nLet me share thy grief divine;\n\nLet me, to my latest breath,\nIn my body bear the death\nOf that dying Son of thine.\n\nWounded with his every wound,\nSteep my soul till it hath swoon'd\nIn his very blood away;\n\nBe to me, O Virgin, nigh,\nLest in flames I burn and die,\nIn his awful Judgment day.\n\nChrist, when Thou shalt call me hence,\nBe thy Mother my defence,\nBe thy Cross my victory;\n\nWhile my body here decays,\nMay my soul thy goodness praise,\nSafe in Paradise with Thee.",
+    "stanzaCount": 20,
+    "lineCount": 60
+  },
+  "rightsReview": "Historical 1849 translation; public-domain basis strong, territorial clearance pending.",
+  "doctrinalReview": "PENDING",
+  "latinRestoration": "PENDING_SEPARATE_EDITION",
+  "publicationAuthorized": false
+}

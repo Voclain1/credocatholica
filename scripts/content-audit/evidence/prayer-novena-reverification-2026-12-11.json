@@ -1,0 +1,4007 @@
+{
+  "date": "2026-12-11",
+  "scope": "All stored prayer body hashes and novena day prayer hashes, not independent full-text certification",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "recoveryBranch": "br-ancient-unit-zatt5hba",
+  "publicationAuthorized": false,
+  "prayers": [
+    {
+      "slug": "act-of-charity",
+      "title": "Act of Charity (Love)",
+      "status": "PUBLISHED",
+      "body_md5": "7a9c6e5fd334f4a0971b32836098d8a2",
+      "latin_md5": "90dce074ba9b94d7c3fee86c4ad5990b",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-contrition",
+      "title": "Act of Contrition",
+      "status": "PUBLISHED",
+      "body_md5": "1d90f530993d4ce4b77bd9bb26c86ab9",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-faith",
+      "title": "Act of Faith",
+      "status": "PUBLISHED",
+      "body_md5": "3f72ca852d7f1c366ee5bae4c193bde7",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-hope",
+      "title": "Act of Hope",
+      "status": "PUBLISHED",
+      "body_md5": "8e1ae37035e1db0ee146e1fc9bd2eef7",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "act-of-spiritual-communion",
+      "title": "Act of Spiritual Communion",
+      "status": "PUBLISHED",
+      "body_md5": "8ffd9f508322ef30cb87f70e1629bcfb",
+      "latin_md5": "36fcf29ff66a2ad92663be489157db77",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "adoro-te-devote",
+      "title": "Adoro Te Devote",
+      "status": "PUBLISHED",
+      "body_md5": "ae05e305ab4489a048ad8c9027b37798",
+      "latin_md5": "2d72cf129b040a448c5e6dd5fa1a3c45",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "alma-redemptoris-mater",
+      "title": "Alma Redemptoris Mater",
+      "status": "PUBLISHED",
+      "body_md5": "f44612a7c5d50d33b4a48ebe3424699b",
+      "latin_md5": "88ab4ae97dc43275c069b34cdde2fef3",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "angelus",
+      "title": "The Angelus",
+      "status": "PUBLISHED",
+      "body_md5": "eb5e5cb43d4e9d46daf7cab97b7c3c18",
+      "latin_md5": "ba102b03923ecff013f35feceb48371f",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "anima-christi",
+      "title": "Anima Christi",
+      "status": "PUBLISHED",
+      "body_md5": "586b39342cfb9ac6f219dd13e02ea505",
+      "latin_md5": "d685abeb52459a7e60bfe47a86dbaa6c",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "apostles-creed",
+      "title": "Apostles' Creed",
+      "status": "PUBLISHED",
+      "body_md5": "129dc5f3ad96bd0f540dc4ad2b2c7b83",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "ave-regina-caelorum",
+      "title": "Ave Regina Caelorum",
+      "status": "PUBLISHED",
+      "body_md5": "afe2e0f9f227b0c039d48931bde2d635",
+      "latin_md5": "090fd84bea8e629e22b6e3e17b5ef317",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "benedictus",
+      "title": "The Benedictus (Canticle of Zechariah)",
+      "status": "PUBLISHED",
+      "body_md5": "3db32629163a9be58f2bf42c6ba9a6f8",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "CONFIRMED_INCOMPLETE",
+        "source": "https://ebible.org/engDRA/LUK01.htm",
+        "locator": "Luke 1:68–79",
+        "note": "Stored English text ends at the substance of verse 70, omits verses 71–79, and adds Amen. Restore from pinned translation after edition review."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "breastplate-of-saint-patrick",
+      "title": "Breastplate of Saint Patrick",
+      "status": "PUBLISHED",
+      "body_md5": "04352d1311dffb8df92e7c7954018e8c",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "come-holy-spirit",
+      "title": "Come, Holy Spirit (Veni Sancte Spiritus)",
+      "status": "PUBLISHED",
+      "body_md5": "1ebed6783caf08b85f4b732f4e422f9c",
+      "latin_md5": "5fd0bdb3be6210a1fe22365b31fe565d",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "de-profundis",
+      "title": "De Profundis (Psalm 129)",
+      "status": "PUBLISHED",
+      "body_md5": "5cfc064b5eb29d82460c34bda2744251",
+      "latin_md5": "db050e6f381d16138c135c1bae441de6",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "divine-praises",
+      "title": "Divine Praises",
+      "status": "PUBLISHED",
+      "body_md5": "9d66bf2c268402ba868277666d625519",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "fatima-prayer",
+      "title": "Fatima Prayer (O My Jesus)",
+      "status": "PUBLISHED",
+      "body_md5": "9d89f00cc261c86f166761072386364b",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "glory-be",
+      "title": "Glory Be",
+      "status": "PUBLISHED",
+      "body_md5": "d698f68b6d9a598fd8cf153475526af0",
+      "latin_md5": "d0577ab4649a0e130eb125faaf7ff3ab",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "WORDING_MATCH_PUNCTUATION_VARIANT",
+        "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html?plain=true",
+        "locator": "Appendix A, Gloria Patri",
+        "note": "English wording matches; line breaks/punctuation and Latin accent marks differ. Not byte-exact."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "grace-after-meals",
+      "title": "Grace After Meals",
+      "status": "PUBLISHED",
+      "body_md5": "23a3076b716b595c469ccf2bfd4ad032",
+      "latin_md5": "7dc0ed7d4afea50a46f18e711ea935b3",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "grace-before-meals",
+      "title": "Grace Before Meals",
+      "status": "PUBLISHED",
+      "body_md5": "f3ad640281100161a805b907aebdf140",
+      "latin_md5": "3fb528a1bf87c56e59df1ca0e223bb35",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "guardian-angel-prayer",
+      "title": "Guardian Angel Prayer",
+      "status": "PUBLISHED",
+      "body_md5": "afb9a72e38ead0653dda490361811fc3",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "hail-holy-queen",
+      "title": "Hail, Holy Queen (Salve Regina)",
+      "status": "PUBLISHED",
+      "body_md5": "3bf348b9a13210bfe00551564153040b",
+      "latin_md5": "c362104ed43ceac107e9cb19be06c4cd",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "hail-mary",
+      "title": "Hail Mary",
+      "status": "PUBLISHED",
+      "body_md5": "cd2d34396cbba00106b81f118a3062e3",
+      "latin_md5": "8c576043fbe380634c0ee94008383558",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "SOURCE_LOCATED_COMPARISON_PENDING",
+        "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html?plain=true",
+        "locator": "Appendix A, Ave Maria"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-holy-name",
+      "title": "Litany of the Holy Name of Jesus",
+      "status": "PUBLISHED",
+      "body_md5": "87a562e9369477ace30c86c09d9b23e3",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-of-all-saints",
+      "title": "Litany of All Saints",
+      "status": "PUBLISHED",
+      "body_md5": "a172bc2913efdd413b2cec7182058972",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-of-loreto",
+      "title": "Litany of Loreto",
+      "status": "PUBLISHED",
+      "body_md5": "1298bd374ee8b5e73c7a7a0aa317c31b",
+      "latin_md5": "5e3ee4c19f04fd8a50a6c95f3466d76a",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-of-saint-joseph",
+      "title": "Litany of Saint Joseph",
+      "status": "PUBLISHED",
+      "body_md5": "afd1052dd10860713388f11e7184b4a2",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-precious-blood",
+      "title": "Litany of the Most Precious Blood of Jesus",
+      "status": "PUBLISHED",
+      "body_md5": "2e663d7458711b9ee6ba97f7ceb28edc",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "litany-sacred-heart",
+      "title": "Litany of the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "body_md5": "fcc2166322ad384fc403b10f02968313",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "magnificat",
+      "title": "The Magnificat (Canticle of Mary)",
+      "status": "PUBLISHED",
+      "body_md5": "23c56ec6d2d18f2e15459177682b6b4c",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "CONFIRMED_INCOMPLETE",
+        "source": "https://ebible.org/engDRA/LUK01.htm",
+        "locator": "Luke 1:46–55",
+        "note": "Stored English text ends at the substance of verse 50, omits verses 51–55, and adds Amen. Restore from pinned translation after edition review."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "memorare",
+      "title": "The Memorare",
+      "status": "PUBLISHED",
+      "body_md5": "f9cc93430569614e270b28c4df75b3be",
+      "latin_md5": "5764bbc79a8c6bba8c0dfc827c7b6e07",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "miserere-psalm-50",
+      "title": "Miserere (Psalm 50 / 51)",
+      "status": "PUBLISHED",
+      "body_md5": "3b4743f837323f2f583b6416331d249f",
+      "latin_md5": "22cf83e08a500214cc27586823022344",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "morning-offering",
+      "title": "Morning Offering",
+      "status": "PUBLISHED",
+      "body_md5": "cd2b47e99d02284000d0cfe996a63efb",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "nicene-creed",
+      "title": "Nicene Creed",
+      "status": "PUBLISHED",
+      "body_md5": "c1463d882a9bf0d11f6c36cbae40871d",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "nunc-dimittis",
+      "title": "Nunc Dimittis (Canticle of Simeon)",
+      "status": "PUBLISHED",
+      "body_md5": "9570e854a8e378df7445bd20d73efaef",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "o-salutaris-hostia",
+      "title": "O Salutaris Hostia",
+      "status": "PUBLISHED",
+      "body_md5": "011c8dbda0225e4f97bf8330a233ca49",
+      "latin_md5": "62cbf9c18fb802df394e87c530988b1d",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "our-father",
+      "title": "The Lord's Prayer (Our Father)",
+      "status": "PUBLISHED",
+      "body_md5": "1369e494e5525b9a4fab3b320f7f0c51",
+      "latin_md5": "cd8cefaae929f9e5a77d7c4274fd2b09",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "SOURCE_LOCATED_COMPARISON_PENDING",
+        "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html?plain=true",
+        "locator": "Appendix A, Pater Noster"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-after-communion",
+      "title": "Prayer After Holy Communion",
+      "status": "PUBLISHED",
+      "body_md5": "1464d24d7e49dd7ae92f77408ab4d4ae",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-aquinas-before-study",
+      "title": "Prayer of Saint Thomas Aquinas Before Study",
+      "status": "PUBLISHED",
+      "body_md5": "e7b70683deac4d95e60a870869544061",
+      "latin_md5": "5cc081c755b69203838e0f1f85339e27",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-before-communion",
+      "title": "Prayer Before Holy Communion",
+      "status": "PUBLISHED",
+      "body_md5": "e8b451af9dc76382e99d3ee93a6ed4d5",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-for-dead",
+      "title": "Prayer for the Faithful Departed (Eternal Rest)",
+      "status": "PUBLISHED",
+      "body_md5": "3b71cbb4b7a962b7835d2b3283a1728c",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-for-families",
+      "title": "Prayer for Christian Families",
+      "status": "PUBLISHED",
+      "body_md5": "cb58de4af26dab53d023f897b0007ffd",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-for-vocations",
+      "title": "Prayer for Priestly Vocations",
+      "status": "PUBLISHED",
+      "body_md5": "aa9de5ee29633439d75d9c62d983b703",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-holy-spirit",
+      "title": "Prayer to the Holy Spirit (Come Holy Spirit)",
+      "status": "PUBLISHED",
+      "body_md5": "3bf9d981a3a567e045d188d05cbae98b",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-of-saint-francis",
+      "title": "Prayer of Saint Francis (Make Me an Instrument)",
+      "status": "PUBLISHED",
+      "body_md5": "92c9abac2804d3cc6e1dd70850cb0b63",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-of-saint-teresa-bookmark",
+      "title": "Prayer of Saint Teresa of Avila (Bookmark)",
+      "status": "PUBLISHED",
+      "body_md5": "f2f66b0efdcd37468d74353bbe10d2a9",
+      "latin_md5": "807e67ede5b360bac93d35a75a754299",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-to-saint-anthony",
+      "title": "Prayer to Saint Anthony for Lost Things",
+      "status": "PUBLISHED",
+      "body_md5": "98e907cef5db371a15c4de4937510ef7",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-to-saint-jude",
+      "title": "Prayer to Saint Jude in Hopeless Cases",
+      "status": "PUBLISHED",
+      "body_md5": "a016429138c6eac3edf74a67a2657c28",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "prayer-to-saint-michael",
+      "title": "Prayer to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "body_md5": "4064652be8365e53963ac4dfb38be664",
+      "latin_md5": "738c203b095d7bd395df622ff4b9e3d1",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "regina-caeli",
+      "title": "Regina Caeli",
+      "status": "PUBLISHED",
+      "body_md5": "e2d14a419b5910d52e11263a709eba0b",
+      "latin_md5": "d8ecd65571e3cd8a5d22439e70774610",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "saint-francis-peace-prayer",
+      "title": "Peace Prayer of Saint Francis",
+      "status": "PUBLISHED",
+      "body_md5": "c73ac64e2be4f2cfa1fe2f28474f5caf",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "salve-regina",
+      "title": "Hail Holy Queen (Salve Regina)",
+      "status": "PUBLISHED",
+      "body_md5": "13d03e8d5c2dfe3b8fdc23245b3b096f",
+      "latin_md5": "f1cbdf1019804e56b027183f67f710d4",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "sign-of-the-cross",
+      "title": "Sign of the Cross",
+      "status": "PUBLISHED",
+      "body_md5": "903d06e3305df7a2c91c844a12b36cf8",
+      "latin_md5": "5a45705b61ab9a1b7b20b9ab6de2c61c",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "WORDING_MATCH_PUNCTUATION_VARIANT",
+        "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html?plain=true",
+        "locator": "Appendix A, Signum Crucis",
+        "note": "English wording matches; punctuation and Latin accent marks differ. Not byte-exact."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "stabat-mater",
+      "title": "Stabat Mater Dolorosa",
+      "status": "PUBLISHED",
+      "body_md5": "75a5a67a0fd57e7a1b345717ac5dbedb",
+      "latin_md5": "13cbd3c818b3d0cea34c9d6dc9ab5a97",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "EXCERPT_REQUIRES_LABEL_OR_RESTORATION",
+        "source": "https://en.wikisource.org/wiki/Catholic_Hymns_%281860%29/Stabat_Mater",
+        "locator": "Catholic Hymns (1860), Stabat Mater",
+        "note": "Stored English and Latin have only two stanzas. Confirm exact translation edition, then restore or explicitly label excerpt."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "sub-tuum-praesidium",
+      "title": "Sub Tuum Praesidium",
+      "status": "PUBLISHED",
+      "body_md5": "dea2a9449c7e71d1e1cc2e5b07e6eca3",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "suscipe-saint-ignatius",
+      "title": "Suscipe (Prayer of Saint Ignatius)",
+      "status": "PUBLISHED",
+      "body_md5": "45f86786ba130448ad73b9c66afdeb6b",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "tantum-ergo",
+      "title": "Tantum Ergo Sacramentum",
+      "status": "PUBLISHED",
+      "body_md5": "39030ba3d19ac31a2addd91f93d91160",
+      "latin_md5": "196ca3bb23e4612729f4511062104203",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "te-deum",
+      "title": "Te Deum",
+      "status": "PUBLISHED",
+      "body_md5": "2c960b47fd25392dc6e0a9c12b833b3c",
+      "latin_md5": null,
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "INCOMPLETE_CANDIDATE",
+        "note": "Only opening lines stored; locate full historical edition and confirm intended version."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-43",
+      "title": "Traditional Devotional Prayer 43",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-44",
+      "title": "Traditional Devotional Prayer 44",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-45",
+      "title": "Traditional Devotional Prayer 45",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-46",
+      "title": "Traditional Devotional Prayer 46",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-47",
+      "title": "Traditional Devotional Prayer 47",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-48",
+      "title": "Traditional Devotional Prayer 48",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-49",
+      "title": "Traditional Devotional Prayer 49",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-50",
+      "title": "Traditional Devotional Prayer 50",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-51",
+      "title": "Traditional Devotional Prayer 51",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-52",
+      "title": "Traditional Devotional Prayer 52",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-53",
+      "title": "Traditional Devotional Prayer 53",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-54",
+      "title": "Traditional Devotional Prayer 54",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-55",
+      "title": "Traditional Devotional Prayer 55",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-56",
+      "title": "Traditional Devotional Prayer 56",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-57",
+      "title": "Traditional Devotional Prayer 57",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-58",
+      "title": "Traditional Devotional Prayer 58",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-59",
+      "title": "Traditional Devotional Prayer 59",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-60",
+      "title": "Traditional Devotional Prayer 60",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-61",
+      "title": "Traditional Devotional Prayer 61",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-62",
+      "title": "Traditional Devotional Prayer 62",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-63",
+      "title": "Traditional Devotional Prayer 63",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-64",
+      "title": "Traditional Devotional Prayer 64",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-65",
+      "title": "Traditional Devotional Prayer 65",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-66",
+      "title": "Traditional Devotional Prayer 66",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-67",
+      "title": "Traditional Catholic Prayer 67",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-68",
+      "title": "Traditional Catholic Prayer 68",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-69",
+      "title": "Traditional Catholic Prayer 69",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-70",
+      "title": "Traditional Catholic Prayer 70",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-71",
+      "title": "Traditional Catholic Prayer 71",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-72",
+      "title": "Traditional Catholic Prayer 72",
+      "status": "PUBLISHED",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "copies": 30,
+      "priority": "P1",
+      "verification": {
+        "status": "PLACEHOLDER_IDENTITY_UNRESOLVED",
+        "note": "Numbered generic title and identical body. Search original sources; if identity unrecoverable, propose distinct sourced additions rather than inventing the original."
+      },
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "veni-creator-spiritus",
+      "title": "Veni Creator Spiritus",
+      "status": "PUBLISHED",
+      "body_md5": "c5aa6029671a72ab8a82283808339f6d",
+      "latin_md5": "7886648fa24e84812a83069b4b53a2e2",
+      "copies": 1,
+      "priority": "P1",
+      "verification": {
+        "status": "PENDING_SOURCE_COMPARISON"
+      },
+      "publicationAuthorized": false
+    }
+  ],
+  "novenaDays": [
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-divine-mercy",
+      "title": "Novena to Divine Mercy",
+      "status": "DRAFT",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-holy-spirit",
+      "title": "Novena to the Holy Spirit",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-immaculate-conception",
+      "title": "Novena for the Immaculate Conception",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-guadalupe",
+      "title": "Novena to Our Lady of Guadalupe",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-mount-carmel",
+      "title": "Novena to Our Lady of Mount Carmel",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-our-lady-perpetual-help",
+      "title": "Novena to Our Lady of Perpetual Help",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-sacred-heart",
+      "title": "Novena to the Sacred Heart of Jesus",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anne",
+      "title": "Novena to Saint Anne",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-anthony",
+      "title": "Novena to Saint Anthony of Padua",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-benedict",
+      "title": "Novena to Saint Benedict",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-catherine-siena",
+      "title": "Novena to Saint Catherine of Siena",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-faustina",
+      "title": "Novena to Saint Faustina",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-francis",
+      "title": "Novena to Saint Francis of Assisi",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-gerard",
+      "title": "Novena to Saint Gerard Majella",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-ignatius-loyola",
+      "title": "Novena to Saint Ignatius of Loyola",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-john-paul-ii",
+      "title": "Novena to Saint John Paul II",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-joseph",
+      "title": "Novena to Saint Joseph",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-jude",
+      "title": "Novena to Saint Jude Thaddeus",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-maximilian-kolbe",
+      "title": "Novena to Saint Maximilian Kolbe",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-michael",
+      "title": "Novena to Saint Michael the Archangel",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-monica",
+      "title": "Novena to Saint Monica",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-padre-pio",
+      "title": "Novena to Saint Padre Pio",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-peregrine",
+      "title": "Novena to Saint Peregrine",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-philomena",
+      "title": "Novena to Saint Philomena",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-rita",
+      "title": "Novena to Saint Rita of Cascia",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-teresa-calcutta",
+      "title": "Novena to Saint Teresa of Calcutta",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-therese",
+      "title": "Novena to Saint Thérèse of Lisieux",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 1,
+      "prayer_md5": "8a8d82470487530477460e21a72bba93",
+      "reflection_md5": "22b40ddad914a0055c23c173d83ce335",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 2,
+      "prayer_md5": "b3a781e0e597c5ad3c1c93f28053e311",
+      "reflection_md5": "122af97984324b21e6a998f7cf3e21ae",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 3,
+      "prayer_md5": "79bec5894f7c6d97dc7e76841fda29df",
+      "reflection_md5": "a855d17b2dd98bb36b8241d7550e0d19",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 4,
+      "prayer_md5": "9d32b7221701326bf5e43db4fd6f7e0f",
+      "reflection_md5": "4818397d3f494265f3b26a71b882c8ca",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 5,
+      "prayer_md5": "20ff955d057ce0b86e45510b2147f064",
+      "reflection_md5": "e75f9994cff606b607040309d7130d4d",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 6,
+      "prayer_md5": "2dbd70131cb0b41dde71f2b2b82b9b5d",
+      "reflection_md5": "0901a8b3ce4ae9d080faab33584bc4ab",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 7,
+      "prayer_md5": "35140fc435787845cc580e88ec229e54",
+      "reflection_md5": "0a92c63cbf92a98ac24df9054dab6ca8",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 8,
+      "prayer_md5": "e32bf363f41c5028fb7eb3389b075e0b",
+      "reflection_md5": "7b7715d2eb3ceadfaeb2aa925b2202d4",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "novena-saint-thomas-aquinas",
+      "title": "Novena to Saint Thomas Aquinas",
+      "status": "PUBLISHED",
+      "day": 9,
+      "prayer_md5": "80fa1f3b9a079807123d75158bc74543",
+      "reflection_md5": "805370188e83d91f89a856e56c28fb6b",
+      "priority": "P1",
+      "verificationStatus": "REQUIRES_INDIVIDUAL_SOURCE_RESTORATION",
+      "publicationAuthorized": false
+    }
+  ],
+  "novenaSourceCandidates": {
+    "novena-holy-spirit": {
+      "source": "https://www.ewtn.com/catholicism/library/novena-to-the-holy-ghost-for-the-seven-gifts-9112",
+      "locator": "Complete nine-day sequence; rights and edition pending",
+      "finding": "Day 1 stored generic text does not match the published first-day prayer; source has additional recurring prayers."
+    },
+    "novena-divine-mercy": {
+      "source": "https://thedivinemercy.org/message/devotions/novena",
+      "locator": "Novena of Chaplets and distinct daily intentions; exact Diary edition and rights pending",
+      "finding": "Generic daily prayers do not implement the shrine's published devotional structure. Keep existing DRAFT status."
+    }
+  },
+  "notes": [
+    "MD5 is a text comparison fingerprint, not a cryptographic archival guarantee.",
+    "Repeated prayers alone do not prove error; here identical day-specific generic wording across all 28 separately titled novenas establishes a templating issue.",
+    "Preserve old routes and records. No automatic replacements, publishing or doctrinal approval."
+  ]
+}

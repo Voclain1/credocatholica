@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-11",
+  "scope": "First foundational prayer review and numbered placeholder recovery queue",
+  "sourceBranch": "br-solitary-unit-zagmjun7",
+  "publicationAuthorized": false,
+  "records": [
+    {
+      "slug": "benedictus",
+      "title": "The Benedictus (Canticle of Zechariah)",
+      "body_md5": "3db32629163a9be58f2bf42c6ba9a6f8",
+      "latin_md5": null,
+      "finding": "Missing verses 71–79; stored text differs in wording from historical Bible witness.",
+      "reference": "Luke 1:68-79",
+      "action": "generate complete biblical passage candidate; liturgical formula separately reviewed",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "glory-be",
+      "title": "Glory Be",
+      "body_md5": "d698f68b6d9a598fd8cf153475526af0",
+      "latin_md5": "d0577ab4649a0e130eb125faaf7ff3ab",
+      "finding": "English wording consistent; punctuation differs; Latin orthographic variants.",
+      "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Appendix A — Gloria Patri",
+      "action": "retain wording; document variant",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "guardian-angel-prayer",
+      "title": "Guardian Angel Prayer",
+      "body_md5": "afb9a72e38ead0653dda490361811fc3",
+      "latin_md5": null,
+      "finding": "English wording consistent; punctuation/line breaks differ.",
+      "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Appendix A — Angel of God",
+      "action": "retain wording; document variant",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "hail-mary",
+      "title": "Hail Mary",
+      "body_md5": "cd2d34396cbba00106b81f118a3062e3",
+      "latin_md5": "8c576043fbe380634c0ee94008383558",
+      "finding": "English wording consistent; punctuation differs; Latin accents and ligatures differ.",
+      "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Appendix A — Ave Maria",
+      "action": "retain wording; document variant",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "magnificat",
+      "title": "The Magnificat (Canticle of Mary)",
+      "body_md5": "23c56ec6d2d18f2e15459177682b6b4c",
+      "latin_md5": null,
+      "finding": "Missing verses 51–55; stored text differs in wording from historical Bible witness.",
+      "reference": "Luke 1:46-55",
+      "action": "generate complete biblical passage candidate; preserve narrative introduction for exact quotation; liturgical formula/doxology separately reviewed",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "nunc-dimittis",
+      "title": "Nunc Dimittis (Canticle of Simeon)",
+      "body_md5": "9570e854a8e378df7445bd20d73efaef",
+      "latin_md5": null,
+      "finding": "All four verse ideas present; translation differs; no claim of omission.",
+      "reference": "Luke 2:29-32",
+      "action": "generate complete biblical passage candidate for comparison only; retain legitimate devotional variant unless approved",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "our-father",
+      "title": "The Lord's Prayer (Our Father)",
+      "body_md5": "1369e494e5525b9a4fab3b320f7f0c51",
+      "latin_md5": "cd8cefaae929f9e5a77d7c4274fd2b09",
+      "finding": "English petitions consistent; punctuation, capitalization and concluding Amen differ from printed prayer; Latin quotidianum/cotidianum variant.",
+      "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Part Four, Section Two; questions 578–598",
+      "action": "retain devotional variant; do not claim exact match",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "sign-of-the-cross",
+      "title": "Sign of the Cross",
+      "body_md5": "903d06e3305df7a2c91c844a12b36cf8",
+      "latin_md5": "5a45705b61ab9a1b7b20b9ab6de2c61c",
+      "finding": "Traditional wording consistent; punctuation and Latin accents differ.",
+      "source": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "locator": "Appendix A — Signum Crucis",
+      "action": "retain wording; document variant",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "stabat-mater",
+      "title": "Stabat Mater Dolorosa",
+      "body_md5": "75a5a67a0fd57e7a1b345717ac5dbedb",
+      "latin_md5": "13cbd3c818b3d0cea34c9d6dc9ab5a97",
+      "finding": "Only two stanzas stored in each language.",
+      "source": "https://www.gutenberg.org/ebooks/62988",
+      "locator": "Good-Friday, Stabat mater, p. 529",
+      "action": "compare complete historical edition, identify English translation and Latin witness before restoration",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "te-deum",
+      "title": "Te Deum",
+      "body_md5": "2c960b47fd25392dc6e0a9c12b833b3c",
+      "latin_md5": null,
+      "finding": "Only opening section stored.",
+      "source": "https://www.gutenberg.org/ebooks/62988",
+      "locator": "The Hymn, Te Deum (in English), p. 521",
+      "action": "compare complete historical edition and verify rights before restoration",
+      "status": "SOURCE_REVIEW_PENDING_APPROVAL",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-43",
+      "title": "Traditional Devotional Prayer 43",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-44",
+      "title": "Traditional Devotional Prayer 44",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-45",
+      "title": "Traditional Devotional Prayer 45",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-46",
+      "title": "Traditional Devotional Prayer 46",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-47",
+      "title": "Traditional Devotional Prayer 47",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-48",
+      "title": "Traditional Devotional Prayer 48",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-49",
+      "title": "Traditional Devotional Prayer 49",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-50",
+      "title": "Traditional Devotional Prayer 50",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-51",
+      "title": "Traditional Devotional Prayer 51",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-52",
+      "title": "Traditional Devotional Prayer 52",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-53",
+      "title": "Traditional Devotional Prayer 53",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-54",
+      "title": "Traditional Devotional Prayer 54",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-55",
+      "title": "Traditional Devotional Prayer 55",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-56",
+      "title": "Traditional Devotional Prayer 56",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-57",
+      "title": "Traditional Devotional Prayer 57",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-58",
+      "title": "Traditional Devotional Prayer 58",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-59",
+      "title": "Traditional Devotional Prayer 59",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-60",
+      "title": "Traditional Devotional Prayer 60",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-61",
+      "title": "Traditional Devotional Prayer 61",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-62",
+      "title": "Traditional Devotional Prayer 62",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-63",
+      "title": "Traditional Devotional Prayer 63",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-64",
+      "title": "Traditional Devotional Prayer 64",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-65",
+      "title": "Traditional Devotional Prayer 65",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-66",
+      "title": "Traditional Devotional Prayer 66",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-67",
+      "title": "Traditional Catholic Prayer 67",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-68",
+      "title": "Traditional Catholic Prayer 68",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-69",
+      "title": "Traditional Catholic Prayer 69",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-70",
+      "title": "Traditional Catholic Prayer 70",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-71",
+      "title": "Traditional Catholic Prayer 71",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    },
+    {
+      "slug": "traditional-prayer-72",
+      "title": "Traditional Catholic Prayer 72",
+      "body_md5": "af00c229dcaebee2c3e715fb807173df",
+      "latin_md5": null,
+      "finding": "Numbered placeholder, original prayer identity not established",
+      "action": "Search legacy witnesses; if identity cannot be established, propose separate sourced additions without falsely claiming original identity",
+      "status": "QUEUED_FOR_IDENTITY_RECOVERY_OR_REPRODUCTION",
+      "publicationAuthorized": false
+    }
+  ]
+}
