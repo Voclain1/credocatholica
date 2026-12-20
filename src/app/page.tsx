@@ -3,8 +3,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getTodayLiturgicalSummary } from '@/lib/liturgy/service';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: 'CredoCatholica — Daily Liturgical Companion & Reference Treasury',
@@ -13,15 +14,15 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const todaySummary = await getTodayLiturgicalSummary();
+  const todaySummary = await withBuildFallback(() => getTodayLiturgicalSummary(), { status: 'EMPTY', formattedDate: '', isoDate: new Date().toISOString().slice(0, 10), timeZoneStrategy: 'build-fallback' });
 
-  const [saintsCount, prayersCount, novenasCount, catechismCount, pathwaysCount] = await Promise.all([
+  const [saintsCount, prayersCount, novenasCount, catechismCount, pathwaysCount] = await withBuildFallback(() => Promise.all([
     prisma.saint.count({ where: { publicationStatus: 'PUBLISHED' } }),
     prisma.prayer.count({ where: { publicationStatus: 'PUBLISHED' } }),
     prisma.novena.count({ where: { publicationStatus: 'PUBLISHED' } }),
     prisma.catechismEntry.count({ where: { publicationStatus: 'PUBLISHED' } }),
     prisma.formationPathway.count({ where: { publicationStatus: 'PUBLISHED' } }),
-  ]);
+  ]), [0, 0, 0, 0, 0]);
 
   const canonicalDate =
     todaySummary.status === 'FOUND'

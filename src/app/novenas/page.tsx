@@ -4,6 +4,9 @@ import { Container } from '@/components/ui/Container';
 import { EditorialSectionHeader } from '@/components/ui/EditorialSectionHeader';
 import { NovenaCard } from '@/components/ui/NovenaCard';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
+
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Catholic Novenas Library — 9-Day Devotions & Prayers',
@@ -12,14 +15,14 @@ export const metadata: Metadata = {
 };
 
 export default async function NovenasIndexPage() {
-  const novenas = await prisma.novena.findMany({
+  const novenas = await withBuildFallback(() => prisma.novena.findMany({
     where: { publicationStatus: 'PUBLISHED' },
     include: {
       saint: true,
       days: { orderBy: { dayNumber: 'asc' } },
     },
     orderBy: { title: 'asc' },
-  });
+  }), []);
 
   return (
     <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>

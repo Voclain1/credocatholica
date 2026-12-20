@@ -3,6 +3,8 @@ import { Metadata } from 'next';
 import { RosaryInteractive } from '@/components/prayers/RosaryInteractive';
 import { getRecommendedMysterySet } from '@/lib/prayers/rosary';
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: 'The Most Holy Rosary — Devotional Companion | CredoCatholica',
   description:

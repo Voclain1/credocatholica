@@ -4,6 +4,9 @@ import { Container } from '@/components/ui/Container';
 import { EditorialSectionHeader } from '@/components/ui/EditorialSectionHeader';
 import { DevotionalCard } from '@/components/ui/DevotionalCard';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
+
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Structured Catholic Formation Pathways — CredoCatholica',
@@ -12,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export default async function FormationIndexPage() {
-  const pathways = await prisma.formationPathway.findMany({
+  const pathways = await withBuildFallback(() => prisma.formationPathway.findMany({
     where: { publicationStatus: 'PUBLISHED' },
     include: {
       modules: {
@@ -21,7 +24,7 @@ export default async function FormationIndexPage() {
       },
     },
     orderBy: { title: 'asc' },
-  });
+  }), []);
 
   return (
     <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>

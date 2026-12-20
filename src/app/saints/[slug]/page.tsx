@@ -6,6 +6,12 @@ import { prisma } from '@/lib/prisma';
 import { SacredMediaGallery } from '@/components/saints/SacredMediaGallery';
 import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
 
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }

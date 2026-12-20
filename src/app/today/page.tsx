@@ -3,13 +3,14 @@ import type { Metadata } from 'next';
 import { Container } from '@/components/ui/Container';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { getTodayLiturgicalDay } from '@/lib/liturgy/service';
+import { withBuildFallback } from '@/lib/build-fallback';
 import { LiturgicalDayHeader } from '@/components/liturgy/LiturgicalDayHeader';
 import { CelebrationSummary } from '@/components/liturgy/CelebrationSummary';
 import { ReadingSetSelector } from '@/components/liturgy/ReadingSetSelector';
 import { DailyReflectionPreview } from '@/components/liturgy/DailyReflectionPreview';
 import { LiturgicalEmptyState } from '@/components/liturgy/LiturgicalEmptyState';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Today's Liturgy | CredoCatholica",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 
 export default async function TodayPage() {
   // Fetch today's liturgical day record via domain service
-  const result = await getTodayLiturgicalDay();
+  const result = await withBuildFallback(() => getTodayLiturgicalDay(), { status: 'EMPTY', formattedDate: '', isoDate: new Date().toISOString().slice(0, 10), timeZoneStrategy: 'build-fallback' });
 
   return (
     <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>

@@ -6,6 +6,12 @@ import { prisma } from '@/lib/prisma';
 import { Container } from '@/components/ui/Container';
 import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
 
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ slug: string; moduleSlug: string }>;
 }

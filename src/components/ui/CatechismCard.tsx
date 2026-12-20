@@ -18,7 +18,7 @@ export function CatechismCard({
   summary,
 }: CatechismCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/catechism/${slug}`}
       style={{
         display: 'flex',

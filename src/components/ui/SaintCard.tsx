@@ -27,7 +27,7 @@ export function SaintCard({
   summary,
 }: SaintCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/saints/${slug}`}
       style={{
         display: 'flex',

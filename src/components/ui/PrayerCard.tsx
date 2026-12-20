@@ -20,7 +20,7 @@ export function PrayerCard({
   excerpt,
 }: PrayerCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/prayers/${slug}`}
       style={{
         display: 'flex',

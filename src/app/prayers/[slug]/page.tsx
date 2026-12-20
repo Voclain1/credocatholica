@@ -6,6 +6,12 @@ import { prisma } from '@/lib/prisma';
 import { LitanyViewer } from '@/components/prayers/LitanyViewer';
 import { Container } from '@/components/ui/Container';
 
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }

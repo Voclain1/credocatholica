@@ -5,6 +5,12 @@ import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
 
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }

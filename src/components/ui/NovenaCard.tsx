@@ -19,7 +19,7 @@ export function NovenaCard({
   daysCount = 9,
 }: NovenaCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/novenas/${slug}`}
       style={{
         display: 'flex',

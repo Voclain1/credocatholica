@@ -20,7 +20,7 @@ export function DocumentCard({
   summary,
 }: DocumentCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={`/church-documents/${slug}`}
       style={{
         display: 'flex',

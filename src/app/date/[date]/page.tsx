@@ -7,6 +7,12 @@ import { CelebrationSummary } from '@/components/liturgy/CelebrationSummary';
 import { ReadingSetSelector } from '@/components/liturgy/ReadingSetSelector';
 import { LiturgicalEmptyState } from '@/components/liturgy/LiturgicalEmptyState';
 
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
+
 interface Props {
   params: Promise<{ date: string }>;
 }

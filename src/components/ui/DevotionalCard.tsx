@@ -24,7 +24,7 @@ export function DevotionalCard({
   accentBar = true,
 }: DevotionalCardProps) {
   return (
-    <Link
+    <Link prefetch={false}
       href={href}
       style={{
         display: 'flex',
