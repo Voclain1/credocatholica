@@ -88,7 +88,7 @@ export default async function ChurchDocumentsIndexPage({
           marginBottom: '2.5rem',
         }}
       >
-        <Link
+        <Link prefetch={false}
           href="/church-documents"
           style={{
             padding: '0.5rem 1rem',
@@ -104,7 +104,7 @@ export default async function ChurchDocumentsIndexPage({
           All Documents
         </Link>
         {docTypes.map((dt) => (
-          <Link
+          <Link prefetch={false}
             key={dt.key}
             href={`/church-documents?type=${dt.key}`}
             style={{
@@ -168,7 +168,7 @@ export default async function ChurchDocumentsIndexPage({
                   color: 'var(--color-primary)',
                 }}
               >
-                <Link href={`/church-documents/${doc.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                <Link prefetch={false} href={`/church-documents/${doc.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                   {doc.title}
                 </Link>
               </h2>
@@ -194,7 +194,7 @@ export default async function ChurchDocumentsIndexPage({
             </div>
 
             <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-              <Link
+              <Link prefetch={false}
                 href={`/church-documents/${doc.slug}`}
                 style={{
                   fontSize: '0.875rem',

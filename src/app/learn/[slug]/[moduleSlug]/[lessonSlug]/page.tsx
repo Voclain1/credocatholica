@@ -4,6 +4,10 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 
+// ISR: reference content changes rarely; serve from cache and refresh daily
+// instead of a database-backed render on every visit/prefetch/crawl.
+export const revalidate = 86400;
+
 interface Props {
   params: Promise<{ slug: string; moduleSlug: string; lessonSlug: string }>;
 }

@@ -7,6 +7,10 @@ import { CelebrationSummary } from '@/components/liturgy/CelebrationSummary';
 import { ReadingSetSelector } from '@/components/liturgy/ReadingSetSelector';
 import { LiturgicalEmptyState } from '@/components/liturgy/LiturgicalEmptyState';
 
+// ISR: reference content changes rarely; serve from cache and refresh daily
+// instead of a database-backed render on every visit/prefetch/crawl.
+export const revalidate = 86400;
+
 interface Props {
   params: Promise<{ date: string }>;
 }

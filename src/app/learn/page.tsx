@@ -3,6 +3,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 
+// ISR: reference content changes rarely; serve from cache and refresh daily
+// instead of a database-backed render on every visit/prefetch/crawl.
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: 'Structured Catholic Formation Pathways — CredoCatholica',
   description:
@@ -107,7 +111,7 @@ export default async function FormationIndexPage() {
                     color: 'var(--color-primary)',
                   }}
                 >
-                  <Link href={`/learn/${pathway.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={`/learn/${pathway.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                     {pathway.title}
                   </Link>
                 </h2>
@@ -125,7 +129,7 @@ export default async function FormationIndexPage() {
               </div>
 
               <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-                <Link
+                <Link prefetch={false}
                   href={`/learn/${pathway.slug}`}
                   style={{
                     fontSize: '0.875rem',

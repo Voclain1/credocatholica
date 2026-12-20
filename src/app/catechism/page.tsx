@@ -86,7 +86,7 @@ export default async function CatechismIndexPage({
           marginBottom: '2.5rem',
         }}
       >
-        <Link
+        <Link prefetch={false}
           href="/catechism"
           style={{
             padding: '0.5rem 1rem',
@@ -102,7 +102,7 @@ export default async function CatechismIndexPage({
           All Pillars
         </Link>
         {pillars.map((p) => (
-          <Link
+          <Link prefetch={false}
             key={p.key}
             href={`/catechism?pillar=${p.key}`}
             style={{
@@ -166,7 +166,7 @@ export default async function CatechismIndexPage({
                   color: 'var(--color-primary)',
                 }}
               >
-                <Link href={`/catechism/${cat.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                <Link prefetch={false} href={`/catechism/${cat.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                   {cat.title}
                 </Link>
               </h2>
@@ -188,7 +188,7 @@ export default async function CatechismIndexPage({
             </div>
 
             <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-              <Link
+              <Link prefetch={false}
                 href={`/catechism/${cat.slug}`}
                 style={{
                   fontSize: '0.875rem',

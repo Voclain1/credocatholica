@@ -93,7 +93,7 @@ export default async function PrayersIndexPage({
           marginBottom: '2.5rem',
         }}
       >
-        <Link
+        <Link prefetch={false}
           href="/prayers"
           style={{
             padding: '0.5rem 1rem',
@@ -109,7 +109,7 @@ export default async function PrayersIndexPage({
           All Prayers
         </Link>
         {prayerTypes.map((t) => (
-          <Link
+          <Link prefetch={false}
             key={t}
             href={`/prayers?type=${t}`}
             style={{
@@ -174,7 +174,7 @@ export default async function PrayersIndexPage({
                   color: 'var(--color-primary)',
                 }}
               >
-                <Link href={`/prayers/${prayer.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                <Link prefetch={false} href={`/prayers/${prayer.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                   {prayer.title}
                 </Link>
               </h2>
@@ -196,7 +196,7 @@ export default async function PrayersIndexPage({
             </div>
 
             <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-              <Link
+              <Link prefetch={false}
                 href={`/prayers/${prayer.slug}`}
                 style={{
                   fontSize: '0.875rem',

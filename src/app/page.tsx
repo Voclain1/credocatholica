@@ -8,7 +8,9 @@ import { LiturgicalBadge } from '@/components/ui/LiturgicalBadge';
 import { getTodayLiturgicalSummary } from '@/lib/liturgy/service';
 import { prisma } from '@/lib/prisma';
 
-export const dynamic = 'force-dynamic';
+// ISR: content changes at most daily; hourly revalidation keeps it fresh
+// without a database-backed render on every visit/prefetch/crawl.
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: 'CredoCatholica — Global Catholic Companion & Reference Library',

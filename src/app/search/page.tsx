@@ -150,7 +150,7 @@ export default async function SearchPage({
                       color: 'var(--color-primary)',
                     }}
                   >
-                    <Link href={item.href} style={{ color: 'inherit', textDecoration: 'none' }}>
+                    <Link prefetch={false} href={item.href} style={{ color: 'inherit', textDecoration: 'none' }}>
                       {item.title}
                     </Link>
                   </h3>
@@ -159,7 +159,7 @@ export default async function SearchPage({
                     {item.snippet}
                   </p>
 
-                  <Link href={item.href} style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={item.href} style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
                     View Record →
                   </Link>
                 </article>

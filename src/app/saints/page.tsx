@@ -120,7 +120,7 @@ export default async function SaintsIndexPage({
           borderRadius: 'var(--radius-md)',
         }}
       >
-        <Link
+        <Link prefetch={false}
           href="/saints"
           style={{
             padding: '0.375rem 0.75rem',
@@ -135,7 +135,7 @@ export default async function SaintsIndexPage({
           All
         </Link>
         {alphabet.map((char) => (
-          <Link
+          <Link prefetch={false}
             key={char}
             href={`/saints?letter=${char}`}
             style={{
@@ -170,7 +170,7 @@ export default async function SaintsIndexPage({
           </h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
             {patronages.map((p) => (
-              <Link
+              <Link prefetch={false}
                 key={p.id}
                 href={`/saints?patronage=${p.slug}`}
                 style={{
@@ -205,7 +205,7 @@ export default async function SaintsIndexPage({
           <p style={{ color: 'var(--color-text-muted)', fontSize: '1.125rem' }}>
             No saints found matching your search query.
           </p>
-          <Link
+          <Link prefetch={false}
             href="/saints"
             style={{
               display: 'inline-block',
@@ -283,7 +283,7 @@ export default async function SaintsIndexPage({
                     color: 'var(--color-primary)',
                   }}
                 >
-                  <Link
+                  <Link prefetch={false}
                     href={`/saints/${saint.slug}`}
                     style={{ color: 'inherit', textDecoration: 'none' }}
                   >
@@ -322,7 +322,7 @@ export default async function SaintsIndexPage({
               </div>
 
               <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-                <Link
+                <Link prefetch={false}
                   href={`/saints/${saint.slug}`}
                   style={{
                     fontSize: '0.875rem',
