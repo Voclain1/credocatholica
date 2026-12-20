@@ -1,6 +1,10 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Container } from '@/components/ui/Container';
+import { EditorialSectionHeader } from '@/components/ui/EditorialSectionHeader';
+import { PrayerCard } from '@/components/ui/PrayerCard';
+import { SacredBadge } from '@/components/ui/SacredBadge';
 import { prisma } from '@/lib/prisma';
 import { PrayerType } from '@/generated/prisma/client';
 
@@ -46,171 +50,123 @@ export default async function PrayersIndexPage({
   ];
 
   return (
-    <div className="container" style={{ padding: '2.5rem 1rem 4rem' }}>
-      <header style={{ marginBottom: '2.5rem', textAlign: 'center' }}>
-        <p
-          style={{
-            color: 'var(--color-secondary)',
-            fontWeight: 600,
-            textTransform: 'uppercase',
-            letterSpacing: '0.08em',
-            fontSize: '0.875rem',
-            marginBottom: '0.5rem',
-          }}
-        >
-          Devotional Treasury
-        </p>
-        <h1
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontSize: '2.5rem',
-            color: 'var(--color-primary)',
-            margin: '0 0 1rem',
-          }}
-        >
-          Catholic Prayers & Formulas
-        </h1>
-        <p
-          style={{
-            maxWidth: '42rem',
-            margin: '0 auto',
-            color: 'var(--color-text-muted)',
-            fontSize: '1.0625rem',
-            lineHeight: 1.6,
-          }}
-        >
-          A canonical repository of Catholic prayers, ancient creeds, Marian antiphons, and traditional formulas preserved in faithful wording with documented source provenance.
-        </p>
-      </header>
+    <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>
+      <Container>
+        <EditorialSectionHeader
+          kicker="Devotional Treasury"
+          title="Catholic Prayers & Formulas"
+          subtitle="A canonical repository of Catholic prayers, ancient creeds, Marian antiphons, and traditional formulas preserved in faithful wording."
+        />
 
-      {/* Filter Tabs */}
-      <div
-        style={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          gap: '0.5rem',
-          justifyContent: 'center',
-          marginBottom: '2.5rem',
-        }}
-      >
-        <Link
-          href="/prayers"
+        {/* Dedicated Rosary Highlight Banner */}
+        <div
           style={{
-            padding: '0.5rem 1rem',
-            borderRadius: '1rem',
-            fontSize: '0.875rem',
-            fontWeight: 600,
-            textDecoration: 'none',
-            border: '1px solid var(--color-border)',
-            backgroundColor: !typeFilter ? 'var(--color-primary)' : 'var(--color-surface)',
-            color: !typeFilter ? '#ffffff' : 'var(--color-primary)',
+            maxWidth: '44rem',
+            margin: '0 auto 2.5rem',
+            padding: '1.25rem 1.5rem',
+            backgroundColor: '#FFFFFF',
+            border: '1px solid var(--parchment-border)',
+            borderLeft: '3px solid var(--color-secondary)',
+            borderRadius: '4px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '1rem',
+            flexWrap: 'wrap',
           }}
         >
-          All Prayers
-        </Link>
-        {prayerTypes.map((t) => (
+          <div style={{ textAlign: 'left' }}>
+            <span style={{ fontSize: '0.75rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--color-secondary)', fontFamily: 'var(--font-sans)' }}>
+              Interactive Marian Devotion
+            </span>
+            <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.375rem', margin: '0.25rem 0 0.25rem', color: 'var(--color-primary)' }}>
+              The Most Holy Rosary
+            </h2>
+            <p style={{ fontSize: '0.875rem', color: 'var(--color-text-muted)', margin: 0, fontFamily: 'var(--font-sans)' }}>
+              Guided stepper & full devotional text for Joyful, Sorrowful, Glorious & Luminous Mysteries.
+            </p>
+          </div>
           <Link
-            key={t}
-            href={`/prayers?type=${t}`}
+            href="/rosary"
             style={{
-              padding: '0.5rem 1rem',
-              borderRadius: '1rem',
+              padding: '0.625rem 1.25rem',
+              borderRadius: '4px',
+              backgroundColor: 'var(--color-secondary)',
+              color: '#ffffff',
+              fontWeight: 600,
               fontSize: '0.875rem',
-              fontWeight: 500,
               textDecoration: 'none',
-              border: '1px solid var(--color-border)',
-              backgroundColor: typeFilter === t ? 'var(--color-primary)' : 'var(--color-surface)',
-              color: typeFilter === t ? '#ffffff' : 'var(--color-primary)',
+              whiteSpace: 'nowrap',
+              fontFamily: 'var(--font-sans)',
             }}
           >
-            {t.replace(/_/g, ' ')}
+            Pray the Rosary &rarr;
           </Link>
-        ))}
-      </div>
+        </div>
 
-      {/* Prayers List */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
-        {prayers.map((prayer) => (
-          <article
-            key={prayer.id}
+        {/* Filter Tabs */}
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '0.5rem',
+            justifyContent: 'center',
+            marginBottom: '2.5rem',
+          }}
+        >
+          <Link
+            href="/prayers"
             style={{
-              backgroundColor: 'var(--color-surface)',
-              border: '1px solid var(--color-border)',
-              borderRadius: 'var(--radius-md)',
-              padding: '1.5rem',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'space-between',
+              padding: '0.375rem 0.875rem',
+              borderRadius: '2px',
+              fontSize: '0.8125rem',
+              fontWeight: 600,
+              textDecoration: 'none',
+              fontFamily: 'var(--font-sans)',
+              border: '1px solid var(--parchment-border)',
+              backgroundColor: !typeFilter ? 'var(--color-primary)' : 'var(--parchment-surface)',
+              color: !typeFilter ? '#ffffff' : 'var(--color-primary)',
             }}
           >
-            <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
-                <span
-                  style={{
-                    fontSize: '0.75rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    padding: '0.2rem 0.5rem',
-                    borderRadius: 'var(--radius-sm)',
-                    backgroundColor: 'var(--color-background)',
-                    color: 'var(--color-secondary)',
-                    border: '1px solid var(--color-border)',
-                  }}
-                >
-                  {prayer.prayerType.replace(/_/g, ' ')}
-                </span>
-                {prayer.latinTitle && (
-                  <span style={{ fontSize: '0.8125rem', fontStyle: 'italic', color: 'var(--color-text-muted)' }}>
-                    {prayer.latinTitle}
-                  </span>
-                )}
-              </div>
+            All Prayers
+          </Link>
+          {prayerTypes.map((t) => (
+            <Link
+              key={t}
+              href={`/prayers?type=${t}`}
+              style={{
+                padding: '0.375rem 0.875rem',
+                borderRadius: '2px',
+                fontSize: '0.8125rem',
+                fontWeight: 600,
+                textDecoration: 'none',
+                fontFamily: 'var(--font-sans)',
+                border: '1px solid var(--parchment-border)',
+                backgroundColor: typeFilter === t ? 'var(--color-primary)' : 'var(--parchment-surface)',
+                color: typeFilter === t ? '#ffffff' : 'var(--color-primary)',
+              }}
+            >
+              {t.replace(/_/g, ' ')}
+            </Link>
+          ))}
+        </div>
 
-              <h2
-                style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: '1.375rem',
-                  margin: '0 0 0.75rem',
-                  color: 'var(--color-primary)',
-                }}
-              >
-                <Link href={`/prayers/${prayer.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                  {prayer.title}
-                </Link>
-              </h2>
-
-              <p
-                style={{
-                  fontSize: '0.9375rem',
-                  color: 'var(--color-text)',
-                  lineHeight: 1.6,
-                  marginBottom: '1rem',
-                  display: '-webkit-box',
-                  WebkitLineClamp: 4,
-                  WebkitBoxOrient: 'vertical',
-                  overflow: 'hidden',
-                }}
-              >
-                {prayer.bodyText}
-              </p>
-            </div>
-
-            <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-              <Link
-                href={`/prayers/${prayer.slug}`}
-                style={{
-                  fontSize: '0.875rem',
-                  fontWeight: 600,
-                  color: 'var(--color-secondary)',
-                  textDecoration: 'none',
-                }}
-              >
-                Read Prayer Text →
-              </Link>
-            </div>
-          </article>
-        ))}
-      </div>
+        {/* Prayers Grid */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
+          {prayers.map((prayer) => (
+            <PrayerCard
+              key={prayer.id}
+              title={prayer.title}
+              latinTitle={prayer.latinTitle}
+              slug={prayer.slug}
+              category={prayer.prayerType.replace(/_/g, ' ')}
+              hasLatin={!!prayer.latinTitle || !!prayer.latinText}
+              excerpt={prayer.bodyText}
+            />
+          ))}
+        </div>
+      </Container>
     </div>
   );
 }
+

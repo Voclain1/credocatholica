@@ -12,11 +12,30 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const novena = await prisma.novena.findUnique({ where: { slug } });
-  if (!novena) return { title: 'Novena Not Found' };
+  if (!novena || novena.publicationStatus !== 'PUBLISHED') return { title: '404: Novena Not Found' };
+
+  const canonicalUrl = `https://credocatholica.com/novenas/${novena.slug}`;
+  const title = `${novena.title} — 9-Day Catholic Devotion`;
+  const description = novena.summary;
 
   return {
-    title: `${novena.title} — 9-Day Catholic Devotion`,
-    description: novena.summary,
+    title,
+    description,
+    alternates: { canonical: canonicalUrl },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: 'CredoCatholica',
+      images: [{ url: '/og/og-novena.png', width: 1200, height: 630, type: 'image/png', alt: title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og/og-novena.png'],
+    },
   };
 }
 

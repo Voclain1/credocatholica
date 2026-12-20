@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#A17A38" />
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6E1A24" />
+      <stop offset="100%" stop-color="#5A111A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Shield / Seal Circle -->
+  <circle cx="256" cy="256" r="236" fill="#FDF8F6" stroke="url(#goldGrad)" stroke-width="12" />
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#6E1A24" stroke-width="4" stroke-dasharray="6,4" opacity="0.6" />
+
+  <!-- Outer Gothic Arch Accent -->
+  <path d="M 256,64 C 180,64 120,130 120,230 L 120,380 C 120,410 180,440 256,440 C 332,440 392,410 392,380 L 392,230 C 392,130 332,64 256,64 Z" fill="none" stroke="#6E1A24" stroke-width="6" opacity="0.15" />
+
+  <!-- Interlaced C + C Monogram (Credo Catholica) -->
+  <!-- Left C -->
+  <path d="M 230,160 C 170,160 140,200 140,256 C 140,312 170,352 230,352 C 250,352 265,344 275,334 L 260,310 C 252,318 242,324 230,324 C 190,324 172,295 172,256 C 172,217 190,188 230,188 C 242,188 252,194 260,202 L 275,178 C 265,168 250,160 230,160 Z" fill="url(#crimsonGrad)" />
+
+  <!-- Right C (Mirrored Interlaced) -->
+  <path d="M 282,160 C 342,160 372,200 372,256 C 372,312 342,352 282,352 C 262,352 247,344 237,334 L 252,310 C 260,318 270,324 282,324 C 322,324 340,295 340,256 C 340,217 322,188 282,188 C 270,188 260,194 252,202 L 237,178 C 247,168 262,160 282,160 Z" fill="url(#goldGrad)" />
+
+  <!-- Central Sacred Latin Cross -->
+  <g fill="none" stroke="url(#crimsonGrad)">
+    <!-- Vertical Bar -->
+    <path d="M 256,120 L 256,392" stroke-width="16" stroke-linecap="square" />
+    <!-- Horizontal Bar -->
+    <path d="M 180,210 L 332,210" stroke-width="16" stroke-linecap="square" />
+  </g>
+  <g fill="none" stroke="url(#goldGrad)">
+    <!-- Inner Cross Line -->
+    <path d="M 256,124 L 256,388" stroke-width="6" />
+    <path d="M 184,210 L 328,210" stroke-width="6" />
+  </g>
+
+  <!-- Central Quadrifold Centerpiece -->
+  <circle cx="256" cy="210" r="14" fill="#6E1A24" stroke="url(#goldGrad)" stroke-width="3" />
+</svg>

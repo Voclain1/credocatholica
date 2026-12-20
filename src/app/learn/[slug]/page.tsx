@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -13,10 +14,58 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pathway = await prisma.formationPathway.findUnique({ where: { slug } });
   if (!pathway) return { title: 'Pathway Not Found' };
 
+  const canonicalUrl = `https://credocatholica.com/learn/${pathway.slug}`;
+  const title = `${pathway.title} — Catholic Formation Pathway`;
+  const description = pathway.summary;
+
   return {
-    title: `${pathway.title} — Catholic Formation Pathway`,
-    description: pathway.summary,
+    title,
+    description,
+    alternates: { canonical: canonicalUrl },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: 'CredoCatholica',
+      images: [{ url: '/og/og-learn.png', width: 1200, height: 630, type: 'image/png', alt: title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og/og-learn.png'],
+    },
   };
+}
+
+interface PathwaySection {
+  title: string;
+  content: string;
+}
+
+function parsePathwaySections(description: string): PathwaySection[] {
+  if (!description || !description.includes('## ')) {
+    return [];
+  }
+
+  const rawBlocks = description.split(/\n(?=## )/);
+  const sections: PathwaySection[] = [];
+
+  for (const block of rawBlocks) {
+    const trimmed = block.trim();
+    if (!trimmed) continue;
+
+    const match = trimmed.match(/^##\s+([^\n]+)\n([\s\S]*)$/);
+    if (match) {
+      sections.push({
+        title: match[1].trim(),
+        content: match[2].trim(),
+      });
+    }
+  }
+
+  return sections;
 }
 
 export default async function PathwayDetailPage({ params }: Props) {
@@ -42,6 +91,7 @@ export default async function PathwayDetailPage({ params }: Props) {
   }
 
   const totalLessons = pathway.modules.reduce((acc, m) => acc + m.lessons.length, 0);
+  const structuredSections = parsePathwaySections(pathway.description);
 
   return (
     <article className="container" style={{ padding: '2.5rem 1rem 4rem', maxWidth: '48rem' }}>
@@ -53,12 +103,20 @@ export default async function PathwayDetailPage({ params }: Props) {
       </nav>
 
       {/* Main Header */}
-      <header style={{ marginBottom: '2.5rem', textAlign: 'center', borderBottom: '1px solid var(--color-border)', paddingBottom: '2rem' }}>
+      <header
+        style={{
+          marginBottom: '2.5rem',
+          textAlign: 'center',
+          borderBottom: '1px solid var(--color-border)',
+          paddingBottom: '2rem',
+        }}
+      >
         <span
           style={{
             fontSize: '0.75rem',
             fontWeight: 700,
             textTransform: 'uppercase',
+            letterSpacing: '0.05em',
             padding: '0.25rem 0.625rem',
             borderRadius: 'var(--radius-sm)',
             backgroundColor: 'var(--color-primary)',
@@ -76,13 +134,14 @@ export default async function PathwayDetailPage({ params }: Props) {
             fontSize: '2.5rem',
             color: 'var(--color-primary)',
             margin: '0 0 0.75rem',
+            lineHeight: 1.2,
           }}
         >
           {pathway.title}
         </h1>
 
         <p style={{ fontSize: '1.0625rem', color: 'var(--color-text-muted)', lineHeight: 1.6, margin: '0 0 1rem' }}>
-          {pathway.description}
+          {pathway.summary}
         </p>
 
         {pathway.estimatedHours && (
@@ -92,7 +151,52 @@ export default async function PathwayDetailPage({ params }: Props) {
         )}
       </header>
 
+      {/* Structured Pathway Context Sections */}
+      {structuredSections.length > 0 && (
+        <section style={{ display: 'grid', gap: '1.5rem', marginBottom: '3rem' }}>
+          {structuredSections.map((sec, idx) => (
+            <div
+              key={idx}
+              style={{
+                backgroundColor: 'var(--color-surface)',
+                border: '1px solid var(--color-border)',
+                borderRadius: 'var(--radius-md)',
+                padding: '1.5rem',
+              }}
+            >
+              <h2
+                style={{
+                  fontFamily: 'var(--font-serif)',
+                  fontSize: '1.25rem',
+                  color: 'var(--color-primary)',
+                  marginTop: 0,
+                  marginBottom: '0.75rem',
+                  paddingBottom: '0.5rem',
+                  borderBottom: '1px solid var(--color-border)',
+                }}
+              >
+                {sec.title}
+              </h2>
+              <EditorialContentRenderer content={sec.content} />
+            </div>
+          ))}
+        </section>
+      )}
+
       {/* Modules & Lessons List */}
+      <h2
+        style={{
+          fontFamily: 'var(--font-serif)',
+          fontSize: '1.75rem',
+          color: 'var(--color-primary)',
+          marginBottom: '1.5rem',
+          borderBottom: '2px solid var(--color-sacred-gold)',
+          paddingBottom: '0.5rem',
+        }}
+      >
+        Pathway Module Sequence
+      </h2>
+
       <div style={{ display: 'grid', gap: '2rem' }}>
         {pathway.modules.map((mod) => (
           <section
@@ -108,12 +212,20 @@ export default async function PathwayDetailPage({ params }: Props) {
               <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-secondary)', textTransform: 'uppercase' }}>
                 Module {mod.moduleOrder}
               </span>
-              <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.25rem 0 0.25rem' }}>
-                {mod.title}
-              </h2>
-              <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', margin: 0 }}>
-                {mod.summary}
+              <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.25rem 0 0.25rem' }}>
+                <Link href={`/learn/${pathway.slug}/${mod.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  {mod.title}
+                </Link>
+              </h3>
+              <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', margin: '0 0 0.5rem' }}>
+                {mod.summary.split('\n\n')[0].replace(/^##\s+[^\n]+\n/, '')}
               </p>
+              <Link
+                href={`/learn/${pathway.slug}/${mod.slug}`}
+                style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}
+              >
+                View Full Module Details & References →
+              </Link>
             </div>
 
             <div style={{ display: 'grid', gap: '0.75rem' }}>
@@ -132,11 +244,11 @@ export default async function PathwayDetailPage({ params }: Props) {
                   }}
                 >
                   <div>
-                    <h3 style={{ fontSize: '1.125rem', fontFamily: 'var(--font-serif)', margin: '0 0 0.25rem', color: 'var(--color-primary)' }}>
+                    <h4 style={{ fontSize: '1.125rem', fontFamily: 'var(--font-serif)', margin: '0 0 0.25rem', color: 'var(--color-primary)' }}>
                       <Link href={`/learn/${pathway.slug}/${mod.slug}/${lesson.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                        {lesson.title}
+                        Lesson {lesson.lessonOrder}: {lesson.title}
                       </Link>
-                    </h3>
+                    </h4>
                     <p style={{ fontSize: '0.875rem', color: 'var(--color-text-muted)', margin: 0 }}>
                       {lesson.summary}
                     </p>

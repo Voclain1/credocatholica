@@ -53,6 +53,11 @@ export type Reading = Prisma.ReadingModel
  */
 export type Saint = Prisma.SaintModel
 /**
+ * Model SacredMedia
+ * 
+ */
+export type SacredMedia = Prisma.SacredMediaModel
+/**
  * Model Patronage
  * 
  */

@@ -286,6 +286,7 @@ model Saint {
   prayers          SaintPrayer[]
   novenas          SaintNovena[]
   novenaList       Novena[]
+  sacredMedia      SacredMedia[]
   reflections      Reflection[]
   migrationRecords MigrationRecord[]
 
@@ -293,6 +294,31 @@ model Saint {
   @@index([ecclesialStatus])
   @@index([feastDateMonth, feastDateDay])
   @@index([publicationStatus])
+}
+
+model SacredMedia {
+  id                String            @id @default(cuid())
+  saintId           String?
+  saint             Saint?            @relation(fields: [saintId], references: [id], onDelete: SetNull)
+  title             String
+  subject           String?
+  creator           String?
+  dateCreated       String?
+  sourceUrl         String
+  imageUrl          String
+  license           String            // PUBLIC_DOMAIN | CC0 | CC_BY | CC_BY_SA | PERMISSION_CONFIRMED | REQUIRES_RIGHTS_REVIEW
+  licenseUrl        String?
+  attribution       String
+  mediaType         String            // PAINTING | ICON | PHOTOGRAPH | STATUE | MOSAIC | RELIC | MANUSCRIPT | ARTIFACT
+  altText           String
+  isPrimary         Boolean           @default(false)
+  isRelic           Boolean           @default(false)
+  publicationStatus PublicationStatus @default(PUBLISHED)
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  @@index([saintId])
+  @@index([mediaType])
 }
 
 model Patronage {

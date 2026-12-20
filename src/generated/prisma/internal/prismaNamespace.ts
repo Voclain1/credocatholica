@@ -80,12 +80,12 @@ export type PrismaVersion = {
 }
 
 /**
- * Prisma Client JS version: 7.10.0
- * Query Engine version: 0edf323efd1d98336f3f0a68684b56f689b900d3
+ * Prisma Client JS version: 7.10.1
+ * Query Engine version: d1b3f377ca835d73fd50954a5e22128b9ebdd6b8
  */
 export const prismaVersion: PrismaVersion = {
-  client: "7.10.0",
-  engine: "0edf323efd1d98336f3f0a68684b56f689b900d3"
+  client: "7.10.1",
+  engine: "d1b3f377ca835d73fd50954a5e22128b9ebdd6b8"
 }
 
 /**
@@ -404,6 +404,7 @@ export const ModelName = {
   ReadingSet: 'ReadingSet',
   Reading: 'Reading',
   Saint: 'Saint',
+  SacredMedia: 'SacredMedia',
   Patronage: 'Patronage',
   SaintPatronage: 'SaintPatronage',
   Vocation: 'Vocation',
@@ -435,7 +436,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "liturgicalSeason" | "liturgicalDay" | "celebration" | "liturgicalDayCelebration" | "readingSet" | "reading" | "saint" | "patronage" | "saintPatronage" | "vocation" | "saintVocation" | "prayer" | "saintPrayer" | "novena" | "saintNovena" | "novenaDay" | "catechismEntry" | "churchDocument" | "reflection" | "formationPathway" | "formationModule" | "formationLesson" | "migrationRecord"
+    modelProps: "liturgicalSeason" | "liturgicalDay" | "celebration" | "liturgicalDayCelebration" | "readingSet" | "reading" | "saint" | "sacredMedia" | "patronage" | "saintPatronage" | "vocation" | "saintVocation" | "prayer" | "saintPrayer" | "novena" | "saintNovena" | "novenaDay" | "catechismEntry" | "churchDocument" | "reflection" | "formationPathway" | "formationModule" | "formationLesson" | "migrationRecord"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -954,6 +955,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.SaintCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.SaintCountAggregateOutputType> | number
+        }
+      }
+    }
+    SacredMedia: {
+      payload: Prisma.$SacredMediaPayload<ExtArgs>
+      fields: Prisma.SacredMediaFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.SacredMediaFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.SacredMediaFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        findFirst: {
+          args: Prisma.SacredMediaFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.SacredMediaFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        findMany: {
+          args: Prisma.SacredMediaFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>[]
+        }
+        create: {
+          args: Prisma.SacredMediaCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        createMany: {
+          args: Prisma.SacredMediaCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.SacredMediaCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>[]
+        }
+        delete: {
+          args: Prisma.SacredMediaDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        update: {
+          args: Prisma.SacredMediaUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        deleteMany: {
+          args: Prisma.SacredMediaDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.SacredMediaUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.SacredMediaUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>[]
+        }
+        upsert: {
+          args: Prisma.SacredMediaUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$SacredMediaPayload>
+        }
+        aggregate: {
+          args: Prisma.SacredMediaAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateSacredMedia>
+        }
+        groupBy: {
+          args: Prisma.SacredMediaGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.SacredMediaGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.SacredMediaCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.SacredMediaCountAggregateOutputType> | number
         }
       }
     }
@@ -2315,6 +2390,30 @@ export const SaintScalarFieldEnum = {
 export type SaintScalarFieldEnum = (typeof SaintScalarFieldEnum)[keyof typeof SaintScalarFieldEnum]
 
 
+export const SacredMediaScalarFieldEnum = {
+  id: 'id',
+  saintId: 'saintId',
+  title: 'title',
+  subject: 'subject',
+  creator: 'creator',
+  dateCreated: 'dateCreated',
+  sourceUrl: 'sourceUrl',
+  imageUrl: 'imageUrl',
+  license: 'license',
+  licenseUrl: 'licenseUrl',
+  attribution: 'attribution',
+  mediaType: 'mediaType',
+  altText: 'altText',
+  isPrimary: 'isPrimary',
+  isRelic: 'isRelic',
+  publicationStatus: 'publicationStatus',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type SacredMediaScalarFieldEnum = (typeof SacredMediaScalarFieldEnum)[keyof typeof SacredMediaScalarFieldEnum]
+
+
 export const PatronageScalarFieldEnum = {
   id: 'id',
   name: 'name',
@@ -3004,6 +3103,7 @@ export type GlobalOmitConfig = {
   readingSet?: Prisma.ReadingSetOmit
   reading?: Prisma.ReadingOmit
   saint?: Prisma.SaintOmit
+  sacredMedia?: Prisma.SacredMediaOmit
   patronage?: Prisma.PatronageOmit
   saintPatronage?: Prisma.SaintPatronageOmit
   vocation?: Prisma.VocationOmit

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 50" width="240" height="50">
+  <g transform="translate(4, 5) scale(0.078)">
+    <circle cx="256" cy="256" r="236" fill="#FDF8F6" stroke="#A17A38" stroke-width="14" />
+    <path d="M 230,160 C 170,160 140,200 140,256 C 140,312 170,352 230,352 C 250,352 265,344 275,334 L 260,310 C 252,318 242,324 230,324 C 190,324 172,295 172,256 C 172,217 190,188 230,188 C 242,188 252,194 260,202 L 275,178 C 265,168 250,160 230,160 Z" fill="#6E1A24" />
+    <path d="M 282,160 C 342,160 372,200 372,256 C 372,312 342,352 282,352 C 262,352 247,344 237,334 L 252,310 C 260,318 270,324 282,324 C 322,324 340,295 340,256 C 340,217 322,188 282,188 C 270,188 260,194 252,202 L 237,178 C 247,168 262,160 282,160 Z" fill="#A17A38" />
+    <path d="M 256,120 L 256,392" stroke="#6E1A24" stroke-width="16" />
+    <path d="M 180,210 L 332,210" stroke="#6E1A24" stroke-width="16" />
+  </g>
+
+  <text x="50" y="32" font-family="'EB Garamond', Georgia, serif" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#181716">
+    Credo<tspan fill="#6E1A24">Catholica</tspan>
+  </text>
+</svg>

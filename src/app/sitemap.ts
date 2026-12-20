@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/today',
     '/saints',
     '/prayers',
+    '/rosary',
     '/novenas',
     '/catechism',
     '/church-documents',

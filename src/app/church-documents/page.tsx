@@ -1,6 +1,9 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Container } from '@/components/ui/Container';
+import { EditorialSectionHeader } from '@/components/ui/EditorialSectionHeader';
+import { DocumentCard } from '@/components/ui/DocumentCard';
 import { prisma } from '@/lib/prisma';
 import { DocumentType } from '@/generated/prisma/client';
 
@@ -41,174 +44,77 @@ export default async function ChurchDocumentsIndexPage({
   ];
 
   return (
-    <div className="container" style={{ padding: '2.5rem 1rem 4rem' }}>
-      <header style={{ marginBottom: '2.5rem', textAlign: 'center' }}>
-        <p
-          style={{
-            color: 'var(--color-secondary)',
-            fontWeight: 600,
-            textTransform: 'uppercase',
-            letterSpacing: '0.08em',
-            fontSize: '0.875rem',
-            marginBottom: '0.5rem',
-          }}
-        >
-          Magisterial Treasury
-        </p>
-        <h1
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontSize: '2.5rem',
-            color: 'var(--color-primary)',
-            margin: '0 0 1rem',
-          }}
-        >
-          Church Documents & Magisterium
-        </h1>
-        <p
-          style={{
-            maxWidth: '42rem',
-            margin: '0 auto',
-            color: 'var(--color-text-muted)',
-            fontSize: '1.0625rem',
-            lineHeight: 1.6,
-          }}
-        >
-          A canonical reference repository of solemn conciliar constitutions, papal encyclicals, apostolic letters, and magisterial declarations.
-        </p>
-      </header>
+    <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>
+      <Container>
+        <EditorialSectionHeader
+          kicker="Magisterial Treasury"
+          title="Church Documents & Magisterium"
+          subtitle="A canonical reference repository of solemn conciliar constitutions, papal encyclicals, apostolic letters, and magisterial declarations."
+        />
 
-      {/* Filter Tabs */}
-      <div
-        style={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          gap: '0.5rem',
-          justifyContent: 'center',
-          marginBottom: '2.5rem',
-        }}
-      >
-        <Link
-          href="/church-documents"
+        {/* Filter Tabs */}
+        <div
           style={{
-            padding: '0.5rem 1rem',
-            borderRadius: '1rem',
-            fontSize: '0.875rem',
-            fontWeight: 600,
-            textDecoration: 'none',
-            border: '1px solid var(--color-border)',
-            backgroundColor: !typeFilter ? 'var(--color-primary)' : 'var(--color-surface)',
-            color: !typeFilter ? '#ffffff' : 'var(--color-primary)',
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '0.5rem',
+            justifyContent: 'center',
+            marginBottom: '2.5rem',
           }}
         >
-          All Documents
-        </Link>
-        {docTypes.map((dt) => (
           <Link
-            key={dt.key}
-            href={`/church-documents?type=${dt.key}`}
+            href="/church-documents"
             style={{
-              padding: '0.5rem 1rem',
-              borderRadius: '1rem',
-              fontSize: '0.875rem',
-              fontWeight: 500,
+              padding: '0.375rem 0.875rem',
+              borderRadius: '2px',
+              fontSize: '0.8125rem',
+              fontWeight: 600,
               textDecoration: 'none',
-              border: '1px solid var(--color-border)',
-              backgroundColor: typeFilter === dt.key ? 'var(--color-primary)' : 'var(--color-surface)',
-              color: typeFilter === dt.key ? '#ffffff' : 'var(--color-primary)',
+              fontFamily: 'var(--font-sans)',
+              border: '1px solid var(--parchment-border)',
+              backgroundColor: !typeFilter ? 'var(--color-primary)' : 'var(--parchment-surface)',
+              color: !typeFilter ? '#ffffff' : 'var(--color-primary)',
             }}
           >
-            {dt.label}
+            All Documents
           </Link>
-        ))}
-      </div>
+          {docTypes.map((dt) => (
+            <Link
+              key={dt.key}
+              href={`/church-documents?type=${dt.key}`}
+              style={{
+                padding: '0.375rem 0.875rem',
+                borderRadius: '2px',
+                fontSize: '0.8125rem',
+                fontWeight: 600,
+                textDecoration: 'none',
+                fontFamily: 'var(--font-sans)',
+                border: '1px solid var(--parchment-border)',
+                backgroundColor: typeFilter === dt.key ? 'var(--color-primary)' : 'var(--parchment-surface)',
+                color: typeFilter === dt.key ? '#ffffff' : 'var(--color-primary)',
+              }}
+            >
+              {dt.label}
+            </Link>
+          ))}
+        </div>
 
-      {/* Documents List */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
-        {documents.map((doc) => (
-          <article
-            key={doc.id}
-            style={{
-              backgroundColor: 'var(--color-surface)',
-              border: '1px solid var(--color-border)',
-              borderRadius: 'var(--radius-md)',
-              padding: '1.5rem',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'space-between',
-            }}
-          >
-            <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
-                <span
-                  style={{
-                    fontSize: '0.75rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    padding: '0.2rem 0.5rem',
-                    borderRadius: 'var(--radius-sm)',
-                    backgroundColor: 'var(--color-primary)',
-                    color: '#ffffff',
-                  }}
-                >
-                  {doc.documentType.replace(/_/g, ' ')}
-                </span>
-                {doc.latinTitle && (
-                  <span style={{ fontSize: '0.8125rem', fontStyle: 'italic', color: 'var(--color-text-muted)' }}>
-                    {doc.latinTitle}
-                  </span>
-                )}
-              </div>
-
-              <h2
-                style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: '1.375rem',
-                  margin: '0 0 0.5rem',
-                  color: 'var(--color-primary)',
-                }}
-              >
-                <Link href={`/church-documents/${doc.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                  {doc.title}
-                </Link>
-              </h2>
-
-              <p style={{ fontSize: '0.8125rem', color: 'var(--color-secondary)', fontWeight: 600, marginBottom: '0.75rem' }}>
-                {doc.issuingAuthority}
-              </p>
-
-              <p
-                style={{
-                  fontSize: '0.9375rem',
-                  color: 'var(--color-text)',
-                  lineHeight: 1.6,
-                  marginBottom: '1rem',
-                  display: '-webkit-box',
-                  WebkitLineClamp: 3,
-                  WebkitBoxOrient: 'vertical',
-                  overflow: 'hidden',
-                }}
-              >
-                {doc.summary}
-              </p>
-            </div>
-
-            <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--color-border)' }}>
-              <Link
-                href={`/church-documents/${doc.slug}`}
-                style={{
-                  fontSize: '0.875rem',
-                  fontWeight: 600,
-                  color: 'var(--color-secondary)',
-                  textDecoration: 'none',
-                }}
-              >
-                Read Document Record →
-              </Link>
-            </div>
-          </article>
-        ))}
-      </div>
+        {/* Documents List */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
+          {documents.map((doc) => (
+            <DocumentCard
+              key={doc.id}
+              title={doc.title}
+              slug={doc.slug}
+              documentType={doc.documentType.replace(/_/g, ' ')}
+              author={doc.issuingAuthority || doc.latinTitle || undefined}
+              promulgatedDate={doc.promulgationDate ? new Date(doc.promulgationDate).getFullYear().toString() : undefined}
+              summary={doc.summary}
+            />
+          ))}
+        </div>
+      </Container>
     </div>
   );
 }
+

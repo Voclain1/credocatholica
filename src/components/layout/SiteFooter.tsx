@@ -82,6 +82,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/rosary" style={{ fontSize: '0.875rem', color: 'var(--color-background)', textDecoration: 'none', opacity: 0.9 }}>
+                  Holy Rosary Companion
+                </Link>
+              </li>
+              <li>
                 <Link href="/novenas" style={{ fontSize: '0.875rem', color: 'var(--color-background)', textDecoration: 'none', opacity: 0.9 }}>
                   9-Day Novenas Library
                 </Link>
