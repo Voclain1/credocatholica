@@ -86,16 +86,16 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
               position: 'fixed',
               top: 0,
               right: 0,
-              width: '80%',
-              maxWidth: '20rem',
+              width: '85%',
+              maxWidth: '22rem',
               height: '100vh',
-              backgroundColor: 'var(--color-surface)',
-              borderLeft: '1px solid var(--color-border)',
-              padding: '2rem 1.5rem',
+              backgroundColor: 'var(--parchment-base)',
+              borderLeft: '1px solid var(--parchment-border)',
+              padding: '1.75rem 1.25rem',
               zIndex: 999,
               display: 'flex',
               flexDirection: 'column',
-              boxShadow: '-4px 0 12px rgba(0, 0, 0, 0.05)',
+              boxShadow: '-4px 0 16px rgba(0, 0, 0, 0.1)',
             }}
           >
             <div
@@ -103,32 +103,40 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                paddingBottom: '1rem',
-                borderBottom: '1px solid var(--color-border)',
-                marginBottom: '1.5rem',
+                paddingBottom: '0.875rem',
+                borderBottom: '1px solid var(--parchment-border)',
+                marginBottom: '1.25rem',
               }}
             >
-              <span
-                style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: '1.25rem',
-                  fontWeight: 600,
-                  color: 'var(--color-primary)',
-                }}
-              >
-                CredoCatholica
-              </span>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <span style={{ color: 'var(--color-primary)', fontSize: '1.125rem' }}>☩</span>
+                <span
+                  style={{
+                    fontFamily: 'var(--font-serif)',
+                    fontSize: '1.25rem',
+                    fontWeight: 600,
+                    color: 'var(--color-primary)',
+                  }}
+                >
+                  CredoCatholica
+                </span>
+              </div>
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
                 aria-label="Close menu"
                 style={{
                   background: 'none',
-                  border: 'none',
-                  fontSize: '1.25rem',
+                  border: '1px solid var(--parchment-border)',
+                  borderRadius: '4px',
+                  width: '32px',
+                  height: '32px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '1rem',
                   color: 'var(--color-primary)',
                   cursor: 'pointer',
-                  padding: '0.25rem',
                 }}
               >
                 ✕
@@ -136,7 +144,7 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
             </div>
 
             <nav aria-label="Mobile Navigation">
-              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
                 {items.map((item) => (
                   <li key={item.href}>
                     <Link
@@ -144,12 +152,13 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
                       onClick={() => setIsOpen(false)}
                       style={{
                         display: 'block',
-                        padding: '0.5rem 0',
-                        fontSize: '1.0625rem',
+                        padding: '0.625rem 0.75rem',
+                        fontSize: '1rem',
                         fontWeight: 600,
                         color: 'var(--color-primary)',
                         textDecoration: 'none',
-                        borderBottom: '1px solid var(--color-border)',
+                        borderRadius: '4px',
+                        borderBottom: '1px solid var(--parchment-surface)',
                       }}
                     >
                       {item.label}
@@ -159,9 +168,9 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
               </ul>
             </nav>
 
-            <div style={{ marginTop: 'auto', paddingTop: '1.5rem', borderTop: '1px solid var(--color-border)' }}>
-              <p style={{ fontSize: '0.8125rem', color: 'var(--color-text-muted)', lineHeight: 1.4 }}>
-                Daily Liturgical Companion & Permanent Reference Library
+            <div style={{ marginTop: 'auto', paddingTop: '1.25rem', borderTop: '1px solid var(--parchment-border)' }}>
+              <p style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', lineHeight: 1.45, margin: 0 }}>
+                Daily Liturgical Companion & Permanent Catholic Reference Library
               </p>
             </div>
           </div>

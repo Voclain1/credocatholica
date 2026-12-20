@@ -390,6 +390,7 @@ export type SaintWhereInput = {
   prayers?: Prisma.SaintPrayerListRelationFilter
   novenas?: Prisma.SaintNovenaListRelationFilter
   novenaList?: Prisma.NovenaListRelationFilter
+  sacredMedia?: Prisma.SacredMediaListRelationFilter
   reflections?: Prisma.ReflectionListRelationFilter
   migrationRecords?: Prisma.MigrationRecordListRelationFilter
 }
@@ -426,6 +427,7 @@ export type SaintOrderByWithRelationInput = {
   prayers?: Prisma.SaintPrayerOrderByRelationAggregateInput
   novenas?: Prisma.SaintNovenaOrderByRelationAggregateInput
   novenaList?: Prisma.NovenaOrderByRelationAggregateInput
+  sacredMedia?: Prisma.SacredMediaOrderByRelationAggregateInput
   reflections?: Prisma.ReflectionOrderByRelationAggregateInput
   migrationRecords?: Prisma.MigrationRecordOrderByRelationAggregateInput
 }
@@ -465,6 +467,7 @@ export type SaintWhereUniqueInput = Prisma.AtLeast<{
   prayers?: Prisma.SaintPrayerListRelationFilter
   novenas?: Prisma.SaintNovenaListRelationFilter
   novenaList?: Prisma.NovenaListRelationFilter
+  sacredMedia?: Prisma.SacredMediaListRelationFilter
   reflections?: Prisma.ReflectionListRelationFilter
   migrationRecords?: Prisma.MigrationRecordListRelationFilter
 }, "id" | "slug">
@@ -565,6 +568,7 @@ export type SaintCreateInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -601,6 +605,7 @@ export type SaintUncheckedCreateInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -637,6 +642,7 @@ export type SaintUpdateInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -673,6 +679,7 @@ export type SaintUncheckedUpdateInput = {
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -895,6 +902,22 @@ export type EnumPublicationStatusFieldUpdateOperationsInput = {
   set?: $Enums.PublicationStatus
 }
 
+export type SaintCreateNestedOneWithoutSacredMediaInput = {
+  create?: Prisma.XOR<Prisma.SaintCreateWithoutSacredMediaInput, Prisma.SaintUncheckedCreateWithoutSacredMediaInput>
+  connectOrCreate?: Prisma.SaintCreateOrConnectWithoutSacredMediaInput
+  connect?: Prisma.SaintWhereUniqueInput
+}
+
+export type SaintUpdateOneWithoutSacredMediaNestedInput = {
+  create?: Prisma.XOR<Prisma.SaintCreateWithoutSacredMediaInput, Prisma.SaintUncheckedCreateWithoutSacredMediaInput>
+  connectOrCreate?: Prisma.SaintCreateOrConnectWithoutSacredMediaInput
+  upsert?: Prisma.SaintUpsertWithoutSacredMediaInput
+  disconnect?: Prisma.SaintWhereInput | boolean
+  delete?: Prisma.SaintWhereInput | boolean
+  connect?: Prisma.SaintWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.SaintUpdateToOneWithWhereWithoutSacredMediaInput, Prisma.SaintUpdateWithoutSacredMediaInput>, Prisma.SaintUncheckedUpdateWithoutSacredMediaInput>
+}
+
 export type SaintCreateNestedOneWithoutPatronagesInput = {
   create?: Prisma.XOR<Prisma.SaintCreateWithoutPatronagesInput, Prisma.SaintUncheckedCreateWithoutPatronagesInput>
   connectOrCreate?: Prisma.SaintCreateOrConnectWithoutPatronagesInput
@@ -1030,6 +1053,7 @@ export type SaintCreateWithoutCelebrationsInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1065,6 +1089,7 @@ export type SaintUncheckedCreateWithoutCelebrationsInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1116,6 +1141,7 @@ export type SaintUpdateWithoutCelebrationsInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1146,6 +1172,167 @@ export type SaintUncheckedUpdateWithoutCelebrationsInput = {
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  patronages?: Prisma.SaintPatronageUncheckedUpdateManyWithoutSaintNestedInput
+  vocations?: Prisma.SaintVocationUncheckedUpdateManyWithoutSaintNestedInput
+  prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
+  novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
+  novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
+  reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
+  migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
+}
+
+export type SaintCreateWithoutSacredMediaInput = {
+  id?: string
+  name: string
+  fullName?: string | null
+  slug: string
+  titleTeaser?: string | null
+  biography: string
+  birthYear?: string | null
+  deathYear?: string | null
+  century?: number | null
+  feastDateMonth?: number | null
+  feastDateDay?: number | null
+  ecclesialStatus: $Enums.EcclesialStatus
+  canonizationYear?: string | null
+  canonizedBy?: string | null
+  isDoctorOfTheChurch?: boolean
+  isMartyr?: boolean
+  religiousOrder?: string | null
+  historicalConfidence: $Enums.HistoricalConfidence
+  regionSpecificStatus?: string | null
+  primaryImageUrl?: string | null
+  relicImageUrl?: string | null
+  publicationStatus?: $Enums.PublicationStatus
+  publishedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  celebrations?: Prisma.CelebrationCreateNestedManyWithoutSaintInput
+  patronages?: Prisma.SaintPatronageCreateNestedManyWithoutSaintInput
+  vocations?: Prisma.SaintVocationCreateNestedManyWithoutSaintInput
+  prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
+  novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
+  novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
+  migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
+}
+
+export type SaintUncheckedCreateWithoutSacredMediaInput = {
+  id?: string
+  name: string
+  fullName?: string | null
+  slug: string
+  titleTeaser?: string | null
+  biography: string
+  birthYear?: string | null
+  deathYear?: string | null
+  century?: number | null
+  feastDateMonth?: number | null
+  feastDateDay?: number | null
+  ecclesialStatus: $Enums.EcclesialStatus
+  canonizationYear?: string | null
+  canonizedBy?: string | null
+  isDoctorOfTheChurch?: boolean
+  isMartyr?: boolean
+  religiousOrder?: string | null
+  historicalConfidence: $Enums.HistoricalConfidence
+  regionSpecificStatus?: string | null
+  primaryImageUrl?: string | null
+  relicImageUrl?: string | null
+  publicationStatus?: $Enums.PublicationStatus
+  publishedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  celebrations?: Prisma.CelebrationUncheckedCreateNestedManyWithoutSaintInput
+  patronages?: Prisma.SaintPatronageUncheckedCreateNestedManyWithoutSaintInput
+  vocations?: Prisma.SaintVocationUncheckedCreateNestedManyWithoutSaintInput
+  prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
+  novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
+  novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
+  migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
+}
+
+export type SaintCreateOrConnectWithoutSacredMediaInput = {
+  where: Prisma.SaintWhereUniqueInput
+  create: Prisma.XOR<Prisma.SaintCreateWithoutSacredMediaInput, Prisma.SaintUncheckedCreateWithoutSacredMediaInput>
+}
+
+export type SaintUpsertWithoutSacredMediaInput = {
+  update: Prisma.XOR<Prisma.SaintUpdateWithoutSacredMediaInput, Prisma.SaintUncheckedUpdateWithoutSacredMediaInput>
+  create: Prisma.XOR<Prisma.SaintCreateWithoutSacredMediaInput, Prisma.SaintUncheckedCreateWithoutSacredMediaInput>
+  where?: Prisma.SaintWhereInput
+}
+
+export type SaintUpdateToOneWithWhereWithoutSacredMediaInput = {
+  where?: Prisma.SaintWhereInput
+  data: Prisma.XOR<Prisma.SaintUpdateWithoutSacredMediaInput, Prisma.SaintUncheckedUpdateWithoutSacredMediaInput>
+}
+
+export type SaintUpdateWithoutSacredMediaInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  fullName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  titleTeaser?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  biography?: Prisma.StringFieldUpdateOperationsInput | string
+  birthYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deathYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  century?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  feastDateMonth?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  feastDateDay?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ecclesialStatus?: Prisma.EnumEcclesialStatusFieldUpdateOperationsInput | $Enums.EcclesialStatus
+  canonizationYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  canonizedBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isDoctorOfTheChurch?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isMartyr?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  religiousOrder?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  historicalConfidence?: Prisma.EnumHistoricalConfidenceFieldUpdateOperationsInput | $Enums.HistoricalConfidence
+  regionSpecificStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  primaryImageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  relicImageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  publicationStatus?: Prisma.EnumPublicationStatusFieldUpdateOperationsInput | $Enums.PublicationStatus
+  publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  celebrations?: Prisma.CelebrationUpdateManyWithoutSaintNestedInput
+  patronages?: Prisma.SaintPatronageUpdateManyWithoutSaintNestedInput
+  vocations?: Prisma.SaintVocationUpdateManyWithoutSaintNestedInput
+  prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
+  novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
+  novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
+  migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
+}
+
+export type SaintUncheckedUpdateWithoutSacredMediaInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  fullName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  titleTeaser?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  biography?: Prisma.StringFieldUpdateOperationsInput | string
+  birthYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deathYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  century?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  feastDateMonth?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  feastDateDay?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ecclesialStatus?: Prisma.EnumEcclesialStatusFieldUpdateOperationsInput | $Enums.EcclesialStatus
+  canonizationYear?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  canonizedBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isDoctorOfTheChurch?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isMartyr?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  religiousOrder?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  historicalConfidence?: Prisma.EnumHistoricalConfidenceFieldUpdateOperationsInput | $Enums.HistoricalConfidence
+  regionSpecificStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  primaryImageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  relicImageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  publicationStatus?: Prisma.EnumPublicationStatusFieldUpdateOperationsInput | $Enums.PublicationStatus
+  publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  celebrations?: Prisma.CelebrationUncheckedUpdateManyWithoutSaintNestedInput
   patronages?: Prisma.SaintPatronageUncheckedUpdateManyWithoutSaintNestedInput
   vocations?: Prisma.SaintVocationUncheckedUpdateManyWithoutSaintNestedInput
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
@@ -1186,6 +1373,7 @@ export type SaintCreateWithoutPatronagesInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1221,6 +1409,7 @@ export type SaintUncheckedCreateWithoutPatronagesInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1272,6 +1461,7 @@ export type SaintUpdateWithoutPatronagesInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1307,6 +1497,7 @@ export type SaintUncheckedUpdateWithoutPatronagesInput = {
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -1342,6 +1533,7 @@ export type SaintCreateWithoutVocationsInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1377,6 +1569,7 @@ export type SaintUncheckedCreateWithoutVocationsInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1428,6 +1621,7 @@ export type SaintUpdateWithoutVocationsInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1463,6 +1657,7 @@ export type SaintUncheckedUpdateWithoutVocationsInput = {
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -1498,6 +1693,7 @@ export type SaintCreateWithoutPrayersInput = {
   vocations?: Prisma.SaintVocationCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1533,6 +1729,7 @@ export type SaintUncheckedCreateWithoutPrayersInput = {
   vocations?: Prisma.SaintVocationUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1584,6 +1781,7 @@ export type SaintUpdateWithoutPrayersInput = {
   vocations?: Prisma.SaintVocationUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1619,6 +1817,7 @@ export type SaintUncheckedUpdateWithoutPrayersInput = {
   vocations?: Prisma.SaintVocationUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -1654,6 +1853,7 @@ export type SaintCreateWithoutNovenaListInput = {
   vocations?: Prisma.SaintVocationCreateNestedManyWithoutSaintInput
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1689,6 +1889,7 @@ export type SaintUncheckedCreateWithoutNovenaListInput = {
   vocations?: Prisma.SaintVocationUncheckedCreateNestedManyWithoutSaintInput
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1740,6 +1941,7 @@ export type SaintUpdateWithoutNovenaListInput = {
   vocations?: Prisma.SaintVocationUpdateManyWithoutSaintNestedInput
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1775,6 +1977,7 @@ export type SaintUncheckedUpdateWithoutNovenaListInput = {
   vocations?: Prisma.SaintVocationUncheckedUpdateManyWithoutSaintNestedInput
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -1810,6 +2013,7 @@ export type SaintCreateWithoutNovenasInput = {
   vocations?: Prisma.SaintVocationCreateNestedManyWithoutSaintInput
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
@@ -1845,6 +2049,7 @@ export type SaintUncheckedCreateWithoutNovenasInput = {
   vocations?: Prisma.SaintVocationUncheckedCreateNestedManyWithoutSaintInput
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
@@ -1896,6 +2101,7 @@ export type SaintUpdateWithoutNovenasInput = {
   vocations?: Prisma.SaintVocationUpdateManyWithoutSaintNestedInput
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
@@ -1931,6 +2137,7 @@ export type SaintUncheckedUpdateWithoutNovenasInput = {
   vocations?: Prisma.SaintVocationUncheckedUpdateManyWithoutSaintNestedInput
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
@@ -1967,6 +2174,7 @@ export type SaintCreateWithoutReflectionsInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordCreateNestedManyWithoutSaintInput
 }
 
@@ -2002,6 +2210,7 @@ export type SaintUncheckedCreateWithoutReflectionsInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   migrationRecords?: Prisma.MigrationRecordUncheckedCreateNestedManyWithoutSaintInput
 }
 
@@ -2053,6 +2262,7 @@ export type SaintUpdateWithoutReflectionsInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUpdateManyWithoutSaintNestedInput
 }
 
@@ -2088,6 +2298,7 @@ export type SaintUncheckedUpdateWithoutReflectionsInput = {
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   migrationRecords?: Prisma.MigrationRecordUncheckedUpdateManyWithoutSaintNestedInput
 }
 
@@ -2123,6 +2334,7 @@ export type SaintCreateWithoutMigrationRecordsInput = {
   prayers?: Prisma.SaintPrayerCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionCreateNestedManyWithoutSaintInput
 }
 
@@ -2158,6 +2370,7 @@ export type SaintUncheckedCreateWithoutMigrationRecordsInput = {
   prayers?: Prisma.SaintPrayerUncheckedCreateNestedManyWithoutSaintInput
   novenas?: Prisma.SaintNovenaUncheckedCreateNestedManyWithoutSaintInput
   novenaList?: Prisma.NovenaUncheckedCreateNestedManyWithoutSaintInput
+  sacredMedia?: Prisma.SacredMediaUncheckedCreateNestedManyWithoutSaintInput
   reflections?: Prisma.ReflectionUncheckedCreateNestedManyWithoutSaintInput
 }
 
@@ -2209,6 +2422,7 @@ export type SaintUpdateWithoutMigrationRecordsInput = {
   prayers?: Prisma.SaintPrayerUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUpdateManyWithoutSaintNestedInput
 }
 
@@ -2244,6 +2458,7 @@ export type SaintUncheckedUpdateWithoutMigrationRecordsInput = {
   prayers?: Prisma.SaintPrayerUncheckedUpdateManyWithoutSaintNestedInput
   novenas?: Prisma.SaintNovenaUncheckedUpdateManyWithoutSaintNestedInput
   novenaList?: Prisma.NovenaUncheckedUpdateManyWithoutSaintNestedInput
+  sacredMedia?: Prisma.SacredMediaUncheckedUpdateManyWithoutSaintNestedInput
   reflections?: Prisma.ReflectionUncheckedUpdateManyWithoutSaintNestedInput
 }
 
@@ -2259,6 +2474,7 @@ export type SaintCountOutputType = {
   prayers: number
   novenas: number
   novenaList: number
+  sacredMedia: number
   reflections: number
   migrationRecords: number
 }
@@ -2270,6 +2486,7 @@ export type SaintCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.
   prayers?: boolean | SaintCountOutputTypeCountPrayersArgs
   novenas?: boolean | SaintCountOutputTypeCountNovenasArgs
   novenaList?: boolean | SaintCountOutputTypeCountNovenaListArgs
+  sacredMedia?: boolean | SaintCountOutputTypeCountSacredMediaArgs
   reflections?: boolean | SaintCountOutputTypeCountReflectionsArgs
   migrationRecords?: boolean | SaintCountOutputTypeCountMigrationRecordsArgs
 }
@@ -2329,6 +2546,13 @@ export type SaintCountOutputTypeCountNovenaListArgs<ExtArgs extends runtime.Type
 /**
  * SaintCountOutputType without action
  */
+export type SaintCountOutputTypeCountSacredMediaArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.SacredMediaWhereInput
+}
+
+/**
+ * SaintCountOutputType without action
+ */
 export type SaintCountOutputTypeCountReflectionsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   where?: Prisma.ReflectionWhereInput
 }
@@ -2373,6 +2597,7 @@ export type SaintSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = 
   prayers?: boolean | Prisma.Saint$prayersArgs<ExtArgs>
   novenas?: boolean | Prisma.Saint$novenasArgs<ExtArgs>
   novenaList?: boolean | Prisma.Saint$novenaListArgs<ExtArgs>
+  sacredMedia?: boolean | Prisma.Saint$sacredMediaArgs<ExtArgs>
   reflections?: boolean | Prisma.Saint$reflectionsArgs<ExtArgs>
   migrationRecords?: boolean | Prisma.Saint$migrationRecordsArgs<ExtArgs>
   _count?: boolean | Prisma.SaintCountOutputTypeDefaultArgs<ExtArgs>
@@ -2470,6 +2695,7 @@ export type SaintInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   prayers?: boolean | Prisma.Saint$prayersArgs<ExtArgs>
   novenas?: boolean | Prisma.Saint$novenasArgs<ExtArgs>
   novenaList?: boolean | Prisma.Saint$novenaListArgs<ExtArgs>
+  sacredMedia?: boolean | Prisma.Saint$sacredMediaArgs<ExtArgs>
   reflections?: boolean | Prisma.Saint$reflectionsArgs<ExtArgs>
   migrationRecords?: boolean | Prisma.Saint$migrationRecordsArgs<ExtArgs>
   _count?: boolean | Prisma.SaintCountOutputTypeDefaultArgs<ExtArgs>
@@ -2486,6 +2712,7 @@ export type $SaintPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs 
     prayers: Prisma.$SaintPrayerPayload<ExtArgs>[]
     novenas: Prisma.$SaintNovenaPayload<ExtArgs>[]
     novenaList: Prisma.$NovenaPayload<ExtArgs>[]
+    sacredMedia: Prisma.$SacredMediaPayload<ExtArgs>[]
     reflections: Prisma.$ReflectionPayload<ExtArgs>[]
     migrationRecords: Prisma.$MigrationRecordPayload<ExtArgs>[]
   }
@@ -2915,6 +3142,7 @@ export interface Prisma__SaintClient<T, Null = never, ExtArgs extends runtime.Ty
   prayers<T extends Prisma.Saint$prayersArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$prayersArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$SaintPrayerPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   novenas<T extends Prisma.Saint$novenasArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$novenasArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$SaintNovenaPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   novenaList<T extends Prisma.Saint$novenaListArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$novenaListArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$NovenaPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  sacredMedia<T extends Prisma.Saint$sacredMediaArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$sacredMediaArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$SacredMediaPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   reflections<T extends Prisma.Saint$reflectionsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$reflectionsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ReflectionPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   migrationRecords<T extends Prisma.Saint$migrationRecordsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Saint$migrationRecordsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$MigrationRecordPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
@@ -3505,6 +3733,30 @@ export type Saint$novenaListArgs<ExtArgs extends runtime.Types.Extensions.Intern
   take?: number
   skip?: number
   distinct?: Prisma.NovenaScalarFieldEnum | Prisma.NovenaScalarFieldEnum[]
+}
+
+/**
+ * Saint.sacredMedia
+ */
+export type Saint$sacredMediaArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the SacredMedia
+   */
+  select?: Prisma.SacredMediaSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the SacredMedia
+   */
+  omit?: Prisma.SacredMediaOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.SacredMediaInclude<ExtArgs> | null
+  where?: Prisma.SacredMediaWhereInput
+  orderBy?: Prisma.SacredMediaOrderByWithRelationInput | Prisma.SacredMediaOrderByWithRelationInput[]
+  cursor?: Prisma.SacredMediaWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.SacredMediaScalarFieldEnum | Prisma.SacredMediaScalarFieldEnum[]
 }
 
 /**

@@ -4,87 +4,124 @@ export interface SearchResultItem {
   id: string;
   title: string;
   slug: string;
-  type: 'SAINT' | 'PRAYER' | 'NOVENA' | 'CATECHISM' | 'CHURCH_DOCUMENT' | 'FORMATION_PATHWAY';
+  type: 'SAINT' | 'PRAYER' | 'NOVENA' | 'CATECHISM' | 'CHURCH_DOCUMENT' | 'FORMATION_PATHWAY' | 'FORMATION_LESSON';
   typeLabel: string;
   snippet: string;
   href: string;
+  exactTitleMatch?: boolean;
 }
 
-export async function performGlobalSearch(query: string): Promise<SearchResultItem[]> {
+export async function performGlobalSearch(query: string, typeFilter?: string): Promise<SearchResultItem[]> {
   const q = query.trim();
   if (!q || q.length < 2) return [];
 
-  const results: SearchResultItem[] = [];
+  const rawResults: SearchResultItem[] = [];
 
-  const [saints, prayers, novenas, catechismEntries, churchDocuments, formationPathways] =
+  const [saints, prayers, novenas, catechismEntries, churchDocuments, formationPathways, formationLessons] =
     await Promise.all([
-      prisma.saint.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { name: { contains: q, mode: 'insensitive' } },
-            { fullName: { contains: q, mode: 'insensitive' } },
-            { biography: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
-      prisma.prayer.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { title: { contains: q, mode: 'insensitive' } },
-            { latinTitle: { contains: q, mode: 'insensitive' } },
-            { bodyText: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
-      prisma.novena.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { title: { contains: q, mode: 'insensitive' } },
-            { summary: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
-      prisma.catechismEntry.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { title: { contains: q, mode: 'insensitive' } },
-            { bodyText: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
-      prisma.churchDocument.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { title: { contains: q, mode: 'insensitive' } },
-            { latinTitle: { contains: q, mode: 'insensitive' } },
-            { summary: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
-      prisma.formationPathway.findMany({
-        where: {
-          publicationStatus: 'PUBLISHED',
-          OR: [
-            { title: { contains: q, mode: 'insensitive' } },
-            { summary: { contains: q, mode: 'insensitive' } },
-          ],
-        },
-        take: 5,
-      }),
+      (!typeFilter || typeFilter === 'SAINT')
+        ? prisma.saint.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { name: { contains: q, mode: 'insensitive' } },
+                { fullName: { contains: q, mode: 'insensitive' } },
+                { biography: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'PRAYER')
+        ? prisma.prayer.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { latinTitle: { contains: q, mode: 'insensitive' } },
+                { bodyText: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'NOVENA')
+        ? prisma.novena.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { summary: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'CATECHISM')
+        ? prisma.catechismEntry.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { bodyText: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'CHURCH_DOCUMENT')
+        ? prisma.churchDocument.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { latinTitle: { contains: q, mode: 'insensitive' } },
+                { summary: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'FORMATION_PATHWAY')
+        ? prisma.formationPathway.findMany({
+            where: {
+              publicationStatus: 'PUBLISHED',
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { summary: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
+      (!typeFilter || typeFilter === 'FORMATION_LESSON')
+        ? prisma.formationLesson.findMany({
+            where: {
+              module: {
+                pathway: {
+                  publicationStatus: 'PUBLISHED',
+                },
+              },
+              OR: [
+                { title: { contains: q, mode: 'insensitive' } },
+                { summary: { contains: q, mode: 'insensitive' } },
+                { bodyText: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            include: {
+              module: {
+                include: {
+                  pathway: true,
+                },
+              },
+            },
+            take: 10,
+          })
+        : Promise.resolve([]),
     ]);
 
   for (const s of saints) {
-    results.push({
+    rawResults.push({
       id: s.id,
       title: s.name,
       slug: s.slug,
@@ -96,7 +133,7 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
   }
 
   for (const p of prayers) {
-    results.push({
+    rawResults.push({
       id: p.id,
       title: p.title,
       slug: p.slug,
@@ -108,7 +145,7 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
   }
 
   for (const n of novenas) {
-    results.push({
+    rawResults.push({
       id: n.id,
       title: n.title,
       slug: n.slug,
@@ -120,7 +157,7 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
   }
 
   for (const c of catechismEntries) {
-    results.push({
+    rawResults.push({
       id: c.id,
       title: c.title,
       slug: c.slug,
@@ -132,7 +169,7 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
   }
 
   for (const doc of churchDocuments) {
-    results.push({
+    rawResults.push({
       id: doc.id,
       title: doc.title,
       slug: doc.slug,
@@ -144,7 +181,7 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
   }
 
   for (const fp of formationPathways) {
-    results.push({
+    rawResults.push({
       id: fp.id,
       title: fp.title,
       slug: fp.slug,
@@ -155,5 +192,39 @@ export async function performGlobalSearch(query: string): Promise<SearchResultIt
     });
   }
 
-  return results;
+  for (const fl of formationLessons) {
+    rawResults.push({
+      id: fl.id,
+      title: fl.title,
+      slug: fl.slug,
+      type: 'FORMATION_LESSON',
+      typeLabel: 'Formation Lesson',
+      snippet: fl.summary.slice(0, 140) + '...',
+      href: `/learn/${fl.module.pathway.slug}/${fl.module.slug}/${fl.slug}`,
+    });
+  }
+
+  // Rank results: Exact title matches first, then startsWith title matches, then contains
+  const lowerQ = q.toLowerCase();
+  return rawResults.sort((a, b) => {
+    const aTitle = a.title.toLowerCase();
+    const bTitle = b.title.toLowerCase();
+
+    const aExact = aTitle === lowerQ;
+    const bExact = bTitle === lowerQ;
+    if (aExact && !bExact) return -1;
+    if (!aExact && bExact) return 1;
+
+    const aStarts = aTitle.startsWith(lowerQ);
+    const bStarts = bTitle.startsWith(lowerQ);
+    if (aStarts && !bStarts) return -1;
+    if (!aStarts && bStarts) return 1;
+
+    const aTitleContains = aTitle.includes(lowerQ);
+    const bTitleContains = bTitle.includes(lowerQ);
+    if (aTitleContains && !bTitleContains) return -1;
+    if (!aTitleContains && bTitleContains) return 1;
+
+    return a.title.localeCompare(b.title);
+  });
 }

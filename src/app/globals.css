@@ -3,43 +3,56 @@
    ========================================== */
 
 :root {
-  /* Brand Identity Tokens */
-  --color-primary: #1a2744;          /* Deep Blue */
-  --color-background: #f5f0e8;       /* Sacred Cream */
-  --color-surface: #ffffff;          /* Surface Pure White */
-  --color-surface-elevated: #fdfbf7; /* Surface Sacred Off-White */
-  --color-accent: #6b1f2a;           /* Burgundy */
-  --color-sacred-gold: #9a7c3f;      /* Muted Gold */
-  --color-border: #e2dacd;           /* Soft Border Cream */
-  --color-border-gold: #c4a768;      /* Accent Gold Border */
-  --color-text: #1a2744;             /* Deep Blue Navy Text */
-  --color-text-muted: #5a6578;       /* Muted Slate Text */
-  --color-text-inverse: #f5f0e8;     /* Light Sacred Text */
+  /* Stitch Color Tokens */
+  --parchment-base: #FBF9F5;
+  --parchment-surface: #F5F1E9;
+  --parchment-border: #E6DEC8;
+  --solemn-crimson-deep: #5A111A;
+  --liturgical-gold-bright: #D4AF37;
+  
+  --color-primary: #6E1A24;          /* Cardinal Crimson */
+  --color-primary-deep: #5A111A;     /* Solemn Crimson Deep */
+  --color-secondary: #A17A38;        /* Sacred Gold */
+  --color-tertiary: #2D5A3F;         /* Liturgical Green */
+  --color-background: var(--parchment-base);
+  --color-surface: var(--parchment-surface);
+  --color-surface-white: #FFFFFF;
+  --color-border: var(--parchment-border);
+  --color-border-gold: rgba(212, 175, 55, 0.4);
+  --color-text: #181716;             /* Midnight Charcoal */
+  --color-text-muted: #554242;       /* Editorial Muted Text */
+  --color-text-inverse: #FBF9F5;
 
-  /* Liturgical Color Tokens (Restrained Accents) */
-  --color-liturgical-green: #2d6a4f;
-  --color-liturgical-violet: #5a3e85;
-  --color-liturgical-white: #d8e2dc;
-  --color-liturgical-red: #9e2a2b;
-  --color-liturgical-rose: #b56576;
-  --color-liturgical-black: #2b2d42;
+  /* Liturgical Accents */
+  --color-liturgical-green: #2D5A3F;
+  --color-liturgical-violet: #4A235A;
+  --color-liturgical-white: #D4AF37;
+  --color-liturgical-red: #6E1A24;
+  --color-liturgical-rose: #C05A74;
+  --color-liturgical-black: #181716;
 
-  /* Typography Variables (Bound via next/font in layout.tsx) */
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* Typography Variables */
+  --font-serif: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
+  --font-sans: var(--font-sans), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-  /* Spacing Grid */
-  --space-xs: 0.25rem;  /* 4px */
-  --space-sm: 0.5rem;   /* 8px */
+  /* Spacing Scale */
+  --space-2xs: 0.25rem; /* 4px */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 0.75rem;  /* 12px */
   --space-md: 1rem;     /* 16px */
   --space-lg: 1.5rem;   /* 24px */
-  --space-xl: 2.5rem;   /* 40px */
-  --space-2xl: 4rem;    /* 64px */
+  --space-xl: 2rem;     /* 32px */
+  --space-2xl: 3rem;    /* 48px */
+  --space-3xl: 4.5rem;  /* 72px */
 
   /* Layout Constraints */
-  --container-max-width: 72rem; /* 1152px */
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
+  --container-max-width: 75rem;     /* 1200px */
+  --reading-max-width: 42rem;       /* 672px */
+  
+  /* Corner Radii */
+  --radius-sm: 0.125rem; /* 2px */
+  --radius-md: 0.25rem; /* 4px */
+  --radius-lg: 0.5rem;  /* 8px */
 }
 
 /* Base Reset & Typography Setup */
@@ -192,6 +205,12 @@ h1, h2, h3, h4, h5, h6, .font-serif {
   .hero-section {
     padding-top: 2.5rem;
     padding-bottom: 2.5rem;
+  }
+}
+
+@media (min-width: 641px) {
+  .mobile-only-bottom-nav {
+    display: none !important;
   }
 }
 

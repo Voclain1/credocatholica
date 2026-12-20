@@ -3,6 +3,14 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { CatechismBodyRenderer } from '@/components/catechism/CatechismBodyRenderer';
+import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
+
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -13,9 +21,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = await prisma.churchDocument.findUnique({ where: { slug } });
   if (!doc) return { title: 'Document Not Found' };
 
+  const canonicalUrl = `https://credocatholica.com/church-documents/${doc.slug}`;
+  const title = `${doc.title} — Catholic Church Document`;
+  const description = doc.summary;
+
   return {
-    title: `${doc.title} — Catholic Church Document`,
-    description: doc.summary,
+    title,
+    description,
+    alternates: { canonical: canonicalUrl },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: 'CredoCatholica',
+      images: [{ url: '/og/og-document.png', width: 1200, height: 630, type: 'image/png', alt: title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og/og-document.png'],
+    },
   };
 }
 
@@ -102,25 +129,9 @@ export default async function ChurchDocumentDetailPage({ params }: Props) {
         </p>
       </section>
 
-      {/* Opening Excerpt */}
+      {/* Main Editorial Text Block — Open Flow on Parchment */}
       <section style={{ marginBottom: '2.5rem' }}>
-        <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', marginBottom: '1rem' }}>
-          Opening Proclamation (Incipit)
-        </h2>
-        <div
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontSize: '1.25rem',
-            lineHeight: 1.8,
-            color: 'var(--color-primary)',
-            padding: '1.5rem',
-            backgroundColor: 'var(--color-background)',
-            borderLeft: '4px solid var(--color-secondary)',
-            borderRadius: 'var(--radius-sm)',
-          }}
-        >
-          "{doc.bodyText}"
-        </div>
+        <EditorialContentRenderer content={doc.bodyText} />
       </section>
 
       {/* Official Vatican Link */}
@@ -184,6 +195,22 @@ export default async function ChurchDocumentDetailPage({ params }: Props) {
           </div>
         </section>
       )}
+
+      {/* Provenance Footer */}
+      <footer
+        style={{
+          padding: '1.25rem',
+          backgroundColor: 'var(--color-surface)',
+          border: '1px solid var(--color-border)',
+          borderRadius: 'var(--radius-md)',
+          fontSize: '0.875rem',
+          color: 'var(--color-text-muted)',
+          lineHeight: 1.6,
+        }}
+      >
+        <strong>Sources & Provenance:</strong> Issued by {doc.issuingAuthority}
+        {doc.promulgationDate && ` on ${new Date(doc.promulgationDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}`}. CredoCatholica Editorial Reference grounded in magisterial texts and official Holy See declarations.
+      </footer>
     </article>
   );
 }

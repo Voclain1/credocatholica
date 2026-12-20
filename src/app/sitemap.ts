@@ -1,23 +1,27 @@
 import { MetadataRoute } from 'next';
 import { prisma } from '@/lib/prisma';
+import { withBuildFallback } from '@/lib/build-fallback';
+
+export const revalidate = 86400;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://credocatholica.com';
 
-  const [saints, prayers, novenas, catechismEntries, churchDocuments, pathways] = await Promise.all([
+  const [saints, prayers, novenas, catechismEntries, churchDocuments, pathways] = await withBuildFallback(() => Promise.all([
     prisma.saint.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
     prisma.prayer.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
     prisma.novena.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
     prisma.catechismEntry.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
     prisma.churchDocument.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
     prisma.formationPathway.findMany({ select: { slug: true, updatedAt: true }, where: { publicationStatus: 'PUBLISHED' } }),
-  ]);
+  ]), [[], [], [], [], [], []]);
 
   const staticRoutes = [
     '',
     '/today',
     '/saints',
     '/prayers',
+    '/rosary',
     '/novenas',
     '/catechism',
     '/church-documents',

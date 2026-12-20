@@ -3,6 +3,14 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { CatechismBodyRenderer } from '@/components/catechism/CatechismBodyRenderer';
+
+
+export const revalidate = 86400;
+
+export function generateStaticParams() {
+  return [];
+}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -13,9 +21,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = await prisma.catechismEntry.findUnique({ where: { slug } });
   if (!cat) return { title: 'Catechism Entry Not Found' };
 
+  const canonicalUrl = `https://credocatholica.com/catechism/${cat.slug}`;
+  const title = `${cat.title} (CCC ${cat.paragraphStart}-${cat.paragraphEnd}) — CredoCatholica`;
+  const description = `Catechism of the Catholic Church paragraph ${cat.paragraphStart}-${cat.paragraphEnd}: ${cat.title}.`;
+
   return {
-    title: `${cat.title} (CCC ${cat.paragraphStart}-${cat.paragraphEnd}) — CredoCatholica`,
-    description: `Catechism of the Catholic Church paragraph ${cat.paragraphStart}-${cat.paragraphEnd}: ${cat.title}.`,
+    title,
+    description,
+    alternates: { canonical: canonicalUrl },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: 'CredoCatholica',
+      images: [{ url: '/og/og-catechism.png', width: 1200, height: 630, type: 'image/png', alt: title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og/og-catechism.png'],
+    },
   };
 }
 
@@ -78,27 +105,9 @@ export default async function CatechismDetailPage({ params }: Props) {
         </p>
       </header>
 
-      {/* Main Text Block */}
-      <section
-        style={{
-          backgroundColor: 'var(--color-surface)',
-          border: '1px solid var(--color-border)',
-          borderRadius: 'var(--radius-md)',
-          padding: '2rem',
-          marginBottom: '2.5rem',
-          boxShadow: 'var(--shadow-sm)',
-        }}
-      >
-        <div
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontSize: '1.25rem',
-            lineHeight: 1.8,
-            color: 'var(--color-primary)',
-          }}
-        >
-          {cat.bodyText}
-        </div>
+      {/* Main Text Block — Open Editorial Flow on Parchment */}
+      <section style={{ marginBottom: '2.5rem' }}>
+        <CatechismBodyRenderer content={cat.bodyText} />
       </section>
 
       {/* Magisterial & Council Citations */}

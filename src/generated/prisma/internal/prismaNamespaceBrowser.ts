@@ -58,6 +58,7 @@ export const ModelName = {
   ReadingSet: 'ReadingSet',
   Reading: 'Reading',
   Saint: 'Saint',
+  SacredMedia: 'SacredMedia',
   Patronage: 'Patronage',
   SaintPatronage: 'SaintPatronage',
   Vocation: 'Vocation',
@@ -225,6 +226,30 @@ export const SaintScalarFieldEnum = {
 } as const
 
 export type SaintScalarFieldEnum = (typeof SaintScalarFieldEnum)[keyof typeof SaintScalarFieldEnum]
+
+
+export const SacredMediaScalarFieldEnum = {
+  id: 'id',
+  saintId: 'saintId',
+  title: 'title',
+  subject: 'subject',
+  creator: 'creator',
+  dateCreated: 'dateCreated',
+  sourceUrl: 'sourceUrl',
+  imageUrl: 'imageUrl',
+  license: 'license',
+  licenseUrl: 'licenseUrl',
+  attribution: 'attribution',
+  mediaType: 'mediaType',
+  altText: 'altText',
+  isPrimary: 'isPrimary',
+  isRelic: 'isRelic',
+  publicationStatus: 'publicationStatus',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type SacredMediaScalarFieldEnum = (typeof SacredMediaScalarFieldEnum)[keyof typeof SacredMediaScalarFieldEnum]
 
 
 export const PatronageScalarFieldEnum = {

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FDF8F6" />
+  
+  <!-- Outer Decorative Border -->
+  <rect x="30" y="30" width="1140" height="570" fill="#F5F1E9" stroke="#6E1A24" stroke-width="6" rx="4" />
+  <rect x="42" y="42" width="1116" height="546" fill="none" stroke="#A17A38" stroke-width="2" stroke-dasharray="8,6" opacity="0.8" />
+  
+  <!-- Header Bar -->
+  <g transform="translate(70, 70) scale(0.18)">
+    <circle cx="256" cy="256" r="236" fill="#FDF8F6" stroke="#A17A38" stroke-width="14" />
+    <path d="M 230,160 C 170,160 140,200 140,256 C 140,312 170,352 230,352 C 250,352 265,344 275,334 L 260,310 C 252,318 242,324 230,324 C 190,324 172,295 172,256 C 172,217 190,188 230,188 C 242,188 252,194 260,202 L 275,178 C 265,168 250,160 230,160 Z" fill="#6E1A24" />
+    <path d="M 282,160 C 342,160 372,200 372,256 C 372,312 342,352 282,352 C 262,352 247,344 237,334 L 252,310 C 260,318 270,324 282,324 C 322,324 340,295 340,256 C 340,217 322,188 282,188 C 270,188 260,194 252,202 L 237,178 C 247,168 262,160 282,160 Z" fill="#A17A38" />
+    <path d="M 256,120 L 256,392" stroke="#6E1A24" stroke-width="16" />
+    <path d="M 180,210 L 332,210" stroke="#6E1A24" stroke-width="16" />
+  </g>
+
+  <text x="175" y="112" font-family="'EB Garamond', Georgia, serif" font-size="38" font-weight="700" letter-spacing="-0.02em" fill="#181716">
+    Credo<tspan fill="#6E1A24">Catholica</tspan>
+  </text>
+  <text x="176" y="136" font-family="'Inter', sans-serif" font-size="12" font-weight="700" letter-spacing="0.25em" fill="#A17A38">
+    FIDELITAS IN DOCTRINA
+  </text>
+
+  <!-- Category Badge -->
+  <rect x="70" y="210" width="auto" height="32" rx="4" fill="#6E1A24" opacity="0.9" />
+  <text x="86" y="232" font-family="'Inter', sans-serif" font-size="14" font-weight="700" letter-spacing="0.12em" fill="#FFFFFF" text-transform="uppercase">
+    FORMATION PATHWAYS
+  </text>
+
+  <!-- Main Title -->
+  <text x="70" y="320" font-family="'EB Garamond', Georgia, serif" font-size="54" font-weight="700" fill="#181716" width="1060">
+    Structured Catholic Formation Pathways
+  </text>
+
+  <!-- Footer Banner -->
+  <line x1="70" y1="510" x2="1130" y2="510" stroke="#E6DEC8" stroke-width="2" />
+  <text x="70" y="550" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#A17A38">
+    Faith Received. Truth Preserved. Life Formed.
+  </text>
+  <text x="1130" y="550" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#6E1A24" text-anchor="end">
+    credocatholica.com
+  </text>
+</svg>
