@@ -140,7 +140,7 @@ export default async function PrayerDetailPage({ params }: Props) {
                 color: 'var(--color-text-muted)',
               }}
             >
-              <Link href="/prayers" style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
+              <Link prefetch={false} href="/prayers" style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
                 ← Prayers Treasury
               </Link>
             </nav>
@@ -311,7 +311,7 @@ export default async function PrayerDetailPage({ params }: Props) {
               </h2>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
                 {prayer.saints.map((sp) => (
-                  <Link
+                  <Link prefetch={false}
                     key={sp.id}
                     href={`/saints/${sp.saint.slug}`}
                     style={{

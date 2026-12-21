@@ -185,7 +185,7 @@ export default async function HomePage() {
                   boxShadow: '0 3px 10px rgba(0,0,0,0.3)',
                 }}
               >
-                <Link
+                <Link prefetch={false}
                   href="/today"
                   style={{
                     display: 'inline-flex',
@@ -476,7 +476,7 @@ export default async function HomePage() {
 
               {/* Action bar */}
               <div style={{ paddingTop: '0.25rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <Link
+                <Link prefetch={false}
                   href="/today"
                   style={{
                     display: 'inline-flex',
@@ -531,7 +531,7 @@ export default async function HomePage() {
 
           <div className="bento-grid-container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.625rem' }}>
             {/* Holy Rosary */}
-            <Link
+            <Link prefetch={false}
               href="/rosary"
               style={{
                 backgroundColor: '#ffffff',
@@ -570,7 +570,7 @@ export default async function HomePage() {
             </Link>
 
             {/* Prayers Treasury */}
-            <Link
+            <Link prefetch={false}
               href="/prayers"
               style={{
                 backgroundColor: '#ffffff',
@@ -608,7 +608,7 @@ export default async function HomePage() {
             </Link>
 
             {/* Saints Library */}
-            <Link
+            <Link prefetch={false}
               href="/saints"
               style={{
                 backgroundColor: '#ffffff',
@@ -647,7 +647,7 @@ export default async function HomePage() {
             </Link>
 
             {/* Novenas Treasury */}
-            <Link
+            <Link prefetch={false}
               href="/novenas"
               style={{
                 backgroundColor: '#ffffff',
@@ -719,7 +719,7 @@ export default async function HomePage() {
               { id: 'IV', label: 'Present.' },
               { id: 'V', label: 'Finding' },
             ].map((bead) => (
-              <Link
+              <Link prefetch={false}
                 key={bead.id}
                 href="/rosary"
                 style={{
@@ -747,7 +747,7 @@ export default async function HomePage() {
 
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: '0.125rem', fontSize: '0.75rem', fontFamily: 'var(--font-sans)' }}>
             <span style={{ color: 'var(--color-text-muted)' }}>Fruit of the Mystery: Humility & Purity</span>
-            <Link href="/rosary" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'none' }}>
+            <Link prefetch={false} href="/rosary" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'none' }}>
               Begin Beads →
             </Link>
           </div>
@@ -770,7 +770,7 @@ export default async function HomePage() {
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.625rem' }}>
             {/* Catechism */}
-            <Link
+            <Link prefetch={false}
               href="/catechism"
               style={{
                 backgroundColor: '#ffffff',
@@ -808,7 +808,7 @@ export default async function HomePage() {
             </Link>
 
             {/* Church Documents */}
-            <Link
+            <Link prefetch={false}
               href="/church-documents"
               style={{
                 backgroundColor: '#ffffff',
@@ -846,7 +846,7 @@ export default async function HomePage() {
             </Link>
 
             {/* Formation Pathways */}
-            <Link
+            <Link prefetch={false}
               href="/learn"
               style={{
                 backgroundColor: '#ffffff',

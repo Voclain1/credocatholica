@@ -147,7 +147,7 @@ export function MobileNavigation({ items }: MobileNavigationProps) {
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
                 {items.map((item) => (
                   <li key={item.href}>
-                    <Link
+                    <Link prefetch={false}
                       href={item.href}
                       onClick={() => setIsOpen(false)}
                       style={{

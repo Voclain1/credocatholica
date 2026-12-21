@@ -1,12 +1,16 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Container } from '@/components/ui/Container';
 import { EditorialSectionHeader } from '@/components/ui/EditorialSectionHeader';
-import { PrayerCard } from '@/components/ui/PrayerCard';
-import { SacredBadge } from '@/components/ui/SacredBadge';
+import { PrayersListing, PrayersListingView } from '@/components/listing/PrayersListing';
 import { prisma } from '@/lib/prisma';
-import { PrayerType } from '@/generated/prisma/client';
+import { withBuildFallback } from '@/lib/build-fallback';
+
+// Static ISR listing: the full published list is prerendered and cached at
+// the CDN for 24h. ?type= filtering happens in the browser (PrayersListing)
+// instead of forcing a dynamic render per request.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Catholic Prayers Library — Traditional Prayers & Devotions',
@@ -14,40 +18,28 @@ export const metadata: Metadata = {
     'Browse traditional Catholic prayers, Marian devotions, creeds, litanies, and basic prayers with faithful traditional texts and documented provenance.',
 };
 
-export default async function PrayersIndexPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ type?: string }>;
-}) {
-  const params = await searchParams;
-  const typeFilter = params.type?.trim().toUpperCase() || '';
+export default async function PrayersIndexPage() {
+  const prayers = await withBuildFallback(
+    () =>
+      prisma.prayer.findMany({
+        where: { publicationStatus: 'PUBLISHED' },
+        include: {
+          saints: { include: { saint: true } },
+        },
+        orderBy: { title: 'asc' },
+      }),
+    [],
+  );
 
-  const whereClause: any = {
-    publicationStatus: 'PUBLISHED',
-  };
-
-  if (typeFilter && Object.values(PrayerType).includes(typeFilter as PrayerType)) {
-    whereClause.prayerType = typeFilter as PrayerType;
-  }
-
-  const prayers = await prisma.prayer.findMany({
-    where: whereClause,
-    include: {
-      saints: { include: { saint: true } },
-    },
-    orderBy: { title: 'asc' },
-  });
-
-  const prayerTypes: PrayerType[] = [
-    'BASIC',
-    'MARIAN',
-    'CREED',
-    'DEVOTIONAL',
-    'LITURGICAL',
-    'CHAPLET',
-    'LITANY',
-    'NOVENA_PRAYER',
-  ];
+  const prayerItems = prayers.map((prayer) => ({
+    id: prayer.id,
+    title: prayer.title,
+    latinTitle: prayer.latinTitle,
+    slug: prayer.slug,
+    prayerType: prayer.prayerType as string,
+    hasLatin: !!prayer.latinTitle || !!prayer.latinText,
+    excerpt: prayer.bodyText,
+  }));
 
   return (
     <div style={{ paddingTop: '2.5rem', paddingBottom: '4rem' }}>
@@ -87,6 +79,7 @@ export default async function PrayersIndexPage({
             </p>
           </div>
           <Link
+            prefetch={false}
             href="/rosary"
             style={{
               padding: '0.625rem 1.25rem',
@@ -104,69 +97,10 @@ export default async function PrayersIndexPage({
           </Link>
         </div>
 
-        {/* Filter Tabs */}
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: '0.5rem',
-            justifyContent: 'center',
-            marginBottom: '2.5rem',
-          }}
-        >
-          <Link
-            href="/prayers"
-            style={{
-              padding: '0.375rem 0.875rem',
-              borderRadius: '2px',
-              fontSize: '0.8125rem',
-              fontWeight: 600,
-              textDecoration: 'none',
-              fontFamily: 'var(--font-sans)',
-              border: '1px solid var(--parchment-border)',
-              backgroundColor: !typeFilter ? 'var(--color-primary)' : 'var(--parchment-surface)',
-              color: !typeFilter ? '#ffffff' : 'var(--color-primary)',
-            }}
-          >
-            All Prayers
-          </Link>
-          {prayerTypes.map((t) => (
-            <Link
-              key={t}
-              href={`/prayers?type=${t}`}
-              style={{
-                padding: '0.375rem 0.875rem',
-                borderRadius: '2px',
-                fontSize: '0.8125rem',
-                fontWeight: 600,
-                textDecoration: 'none',
-                fontFamily: 'var(--font-sans)',
-                border: '1px solid var(--parchment-border)',
-                backgroundColor: typeFilter === t ? 'var(--color-primary)' : 'var(--parchment-surface)',
-                color: typeFilter === t ? '#ffffff' : 'var(--color-primary)',
-              }}
-            >
-              {t.replace(/_/g, ' ')}
-            </Link>
-          ))}
-        </div>
-
-        {/* Prayers Grid */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '1.5rem' }}>
-          {prayers.map((prayer) => (
-            <PrayerCard
-              key={prayer.id}
-              title={prayer.title}
-              latinTitle={prayer.latinTitle}
-              slug={prayer.slug}
-              category={prayer.prayerType.replace(/_/g, ' ')}
-              hasLatin={!!prayer.latinTitle || !!prayer.latinText}
-              excerpt={prayer.bodyText}
-            />
-          ))}
-        </div>
+        <Suspense fallback={<PrayersListingView prayers={prayerItems} typeFilter="" />}>
+          <PrayersListing prayers={prayerItems} />
+        </Suspense>
       </Container>
     </div>
   );
 }
-

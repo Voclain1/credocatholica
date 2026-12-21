@@ -84,7 +84,7 @@ export function MobileBottomNav() {
       {navItems.map((item) => {
         const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
         return (
-          <Link
+          <Link prefetch={false}
             key={item.href}
             href={item.href}
             style={{

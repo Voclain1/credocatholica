@@ -53,7 +53,7 @@ export default function AboutPage() {
         </section>
 
         <div style={{ paddingTop: '1.5rem', borderTop: '1px solid var(--color-border)' }}>
-          <Link href="/editorial-standards" style={{ fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
+          <Link prefetch={false} href="/editorial-standards" style={{ fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}>
             Read Our Editorial & Doctrinal Standards →
           </Link>
         </div>

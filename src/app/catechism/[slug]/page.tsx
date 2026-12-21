@@ -66,7 +66,7 @@ export default async function CatechismDetailPage({ params }: Props) {
     <article className="container" style={{ padding: '2.5rem 1rem 4rem', maxWidth: '46rem' }}>
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.875rem' }}>
-        <Link href="/catechism" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
+        <Link prefetch={false} href="/catechism" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
           ← Catechism Index
         </Link>
       </nav>
@@ -158,11 +158,11 @@ export default async function CatechismDetailPage({ params }: Props) {
                   {l.module.pathway.title}
                 </span>
                 <h3 style={{ fontSize: '1.125rem', fontFamily: 'var(--font-serif)', margin: '0.25rem 0 0.5rem', color: 'var(--color-primary)' }}>
-                  <Link href={`/learn/${l.module.pathway.slug}/${l.module.slug}/${l.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={`/learn/${l.module.pathway.slug}/${l.module.slug}/${l.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                     {l.title}
                   </Link>
                 </h3>
-                <Link
+                <Link prefetch={false}
                   href={`/learn/${l.module.pathway.slug}/${l.module.slug}/${l.slug}`}
                   style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}
                 >

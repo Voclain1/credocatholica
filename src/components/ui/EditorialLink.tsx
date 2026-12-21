@@ -43,7 +43,7 @@ export function EditorialLink({ href, children, variant = 'primary', className =
   };
 
   return (
-    <Link href={href} style={{ ...baseStyle, ...variantStyles[variant] }} className={className}>
+    <Link prefetch={false} href={href} style={{ ...baseStyle, ...variantStyles[variant] }} className={className}>
       <span>{children}</span>
       <span aria-hidden="true" style={{ fontSize: '1em', lineHeight: 1 }}>
         &rarr;

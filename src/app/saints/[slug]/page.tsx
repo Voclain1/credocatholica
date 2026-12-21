@@ -142,7 +142,7 @@ export default async function SaintDetailPage({ params }: Props) {
     <article className="container" style={{ padding: '2.5rem 1rem 5rem', maxWidth: '54rem' }}>
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.875rem' }}>
-        <Link href="/saints" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
+        <Link prefetch={false} href="/saints" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
           ← Saints Library
         </Link>
       </nav>
@@ -381,14 +381,14 @@ export default async function SaintDetailPage({ params }: Props) {
                 }}
               >
                 <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.25rem', margin: '0 0 0.5rem', color: 'var(--color-primary)' }}>
-                  <Link href={`/prayers/${sp.prayer.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={`/prayers/${sp.prayer.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                     {sp.prayer.title}
                   </Link>
                 </h3>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', margin: '0 0 0.75rem', lineHeight: 1.6 }}>
                   {sp.prayer.bodyText.length > 180 ? `${sp.prayer.bodyText.slice(0, 180)}...` : sp.prayer.bodyText}
                 </p>
-                <Link
+                <Link prefetch={false}
                   href={`/prayers/${sp.prayer.slug}`}
                   style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}
                 >
@@ -419,14 +419,14 @@ export default async function SaintDetailPage({ params }: Props) {
                 }}
               >
                 <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.25rem', margin: '0 0 0.5rem', color: 'var(--color-primary)' }}>
-                  <Link href={`/novenas/${nov.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={`/novenas/${nov.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                     {nov.title}
                   </Link>
                 </h3>
                 <p style={{ fontSize: '0.9375rem', color: 'var(--color-text)', margin: '0 0 0.75rem', lineHeight: 1.6 }}>
                   {nov.summary}
                 </p>
-                <Link
+                <Link prefetch={false}
                   href={`/novenas/${nov.slug}`}
                   style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}
                 >

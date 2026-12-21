@@ -43,7 +43,7 @@ export function RelatedSaints({ saint }: RelatedSaintsProps) {
         ✦
       </span>
       <div>
-        <Link
+        <Link prefetch={false}
           href={`/saints/${saint.slug}`}
           style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-primary)', display: 'block', textDecoration: 'underline' }}
         >

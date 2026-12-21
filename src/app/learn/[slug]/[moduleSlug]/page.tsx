@@ -113,11 +113,11 @@ export default async function FormationModulePage({ params }: Props) {
                 flexWrap: 'wrap',
               }}
             >
-              <Link href="/learn" style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
+              <Link prefetch={false} href="/learn" style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
                 Pathways
               </Link>
               <span>/</span>
-              <Link href={`/learn/${slug}`} style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
+              <Link prefetch={false} href={`/learn/${slug}`} style={{ color: 'var(--color-sacred-gold)', textDecoration: 'none' }}>
                 {mod.pathway.title}
               </Link>
               <span>/</span>
@@ -224,7 +224,7 @@ export default async function FormationModulePage({ params }: Props) {
                       Lesson {lesson.lessonOrder}
                     </span>
                     <h3 style={{ fontSize: '1.25rem', fontFamily: 'var(--font-serif)', margin: '0.25rem 0 0.5rem', color: 'var(--color-primary)' }}>
-                      <Link href={`/learn/${slug}/${mod.slug}/${lesson.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                      <Link prefetch={false} href={`/learn/${slug}/${mod.slug}/${lesson.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                         {lesson.title}
                       </Link>
                     </h3>
@@ -244,7 +244,7 @@ export default async function FormationModulePage({ params }: Props) {
                         {lesson.churchDocument.latinTitle || lesson.churchDocument.title}
                       </span>
                     )}
-                    <Link
+                    <Link prefetch={false}
                       href={`/learn/${slug}/${mod.slug}/${lesson.slug}`}
                       style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none', marginLeft: 'auto' }}
                     >
@@ -267,7 +267,7 @@ export default async function FormationModulePage({ params }: Props) {
             }}
           >
             {prevModule ? (
-              <Link
+              <Link prefetch={false}
                 href={`/learn/${slug}/${prevModule.slug}`}
                 style={{
                   padding: '0.75rem 1.5rem',
@@ -283,7 +283,7 @@ export default async function FormationModulePage({ params }: Props) {
                 ← Module {prevModule.moduleOrder}
               </Link>
             ) : (
-              <Link
+              <Link prefetch={false}
                 href={`/learn/${slug}`}
                 style={{
                   padding: '0.75rem 1.5rem',
@@ -301,7 +301,7 @@ export default async function FormationModulePage({ params }: Props) {
             )}
 
             {nextModule ? (
-              <Link
+              <Link prefetch={false}
                 href={`/learn/${slug}/${nextModule.slug}`}
                 style={{
                   padding: '0.75rem 1.5rem',
@@ -316,7 +316,7 @@ export default async function FormationModulePage({ params }: Props) {
                 Module {nextModule.moduleOrder} →
               </Link>
             ) : (
-              <Link
+              <Link prefetch={false}
                 href={`/learn/${slug}`}
                 style={{
                   padding: '0.75rem 1.5rem',
