@@ -63,7 +63,7 @@ export default async function NovenaDetailPage({ params, searchParams }: Props) 
     <article className="container" style={{ padding: '2.5rem 1rem 4rem', maxWidth: '48rem' }}>
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.875rem' }}>
-        <Link href="/novenas" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
+        <Link prefetch={false} href="/novenas" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
           ← Novenas Library
         </Link>
       </nav>
@@ -104,7 +104,7 @@ export default async function NovenaDetailPage({ params, searchParams }: Props) 
         {novena.saint && (
           <p style={{ fontSize: '0.9375rem', color: 'var(--color-secondary)', fontWeight: 600, margin: 0 }}>
             Associated Saint:{' '}
-            <Link href={`/saints/${novena.saint.slug}`} style={{ color: 'inherit', textDecoration: 'underline' }}>
+            <Link prefetch={false} href={`/saints/${novena.saint.slug}`} style={{ color: 'inherit', textDecoration: 'underline' }}>
               {novena.saint.name}
             </Link>
           </p>
@@ -120,7 +120,7 @@ export default async function NovenaDetailPage({ params, searchParams }: Props) 
           {novena.days.map((day) => {
             const isSelected = day.dayNumber === activeDay.dayNumber;
             return (
-              <Link
+              <Link prefetch={false}
                 key={day.id}
                 href={`/novenas/${novena.slug}?day=${day.dayNumber}`}
                 style={{
@@ -236,7 +236,7 @@ export default async function NovenaDetailPage({ params, searchParams }: Props) 
       {/* Day Pagination Buttons */}
       <footer style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         {activeDay.dayNumber > 1 ? (
-          <Link
+          <Link prefetch={false}
             href={`/novenas/${novena.slug}?day=${activeDay.dayNumber - 1}`}
             style={{ padding: '0.625rem 1.25rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9375rem' }}
           >
@@ -245,7 +245,7 @@ export default async function NovenaDetailPage({ params, searchParams }: Props) 
         ) : <div />}
 
         {activeDay.dayNumber < 9 && (
-          <Link
+          <Link prefetch={false}
             href={`/novenas/${novena.slug}?day=${activeDay.dayNumber + 1}`}
             style={{ padding: '0.625rem 1.25rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-primary)', color: '#ffffff', fontWeight: 600, textDecoration: 'none', fontSize: '0.9375rem' }}
           >

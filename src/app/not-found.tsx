@@ -14,10 +14,10 @@ export default function NotFoundPage() {
         The requested page, saint profile, prayer, or reference document could not be located in the CredoCatholica repository.
       </p>
       <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-        <Link href="/" style={{ padding: '0.75rem 1.5rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-primary)', color: '#ffffff', fontWeight: 600, textDecoration: 'none' }}>
+        <Link prefetch={false} href="/" style={{ padding: '0.75rem 1.5rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-primary)', color: '#ffffff', fontWeight: 600, textDecoration: 'none' }}>
           Return Home
         </Link>
-        <Link href="/today" style={{ padding: '0.75rem 1.5rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'none' }}>
+        <Link prefetch={false} href="/today" style={{ padding: '0.75rem 1.5rem', borderRadius: 'var(--radius-sm)', backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-border)', color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'none' }}>
           Today&apos;s Liturgy
         </Link>
       </div>

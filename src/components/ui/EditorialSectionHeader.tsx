@@ -63,7 +63,7 @@ export function EditorialSectionHeader({
           {title}
         </h2>
         {actionHref && actionLabel && (
-          <Link
+          <Link prefetch={false}
             href={actionHref}
             style={{
               fontFamily: 'var(--font-sans)',

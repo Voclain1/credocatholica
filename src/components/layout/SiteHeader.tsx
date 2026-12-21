@@ -39,7 +39,7 @@ export function SiteHeader() {
         }}
       >
         {/* Left: Emblem + Brand Lockup */}
-        <Link
+        <Link prefetch={false}
           href="/"
           style={{
             display: 'flex',
@@ -98,7 +98,7 @@ export function SiteHeader() {
 
         {/* Right: Mobile navigation trigger & desktop utilities */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
-          <Link
+          <Link prefetch={false}
             href="/today"
             aria-label="Sacred Liturgical Calendar"
             title="Today's Liturgy"
@@ -122,7 +122,7 @@ export function SiteHeader() {
             </svg>
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href="/search"
             aria-label="Search Canon & Scriptures"
             title="Search"

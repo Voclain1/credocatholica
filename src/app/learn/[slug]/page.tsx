@@ -103,7 +103,7 @@ export default async function PathwayDetailPage({ params }: Props) {
     <article className="container" style={{ padding: '2.5rem 1rem 4rem', maxWidth: '48rem' }}>
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.875rem' }}>
-        <Link href="/learn" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
+        <Link prefetch={false} href="/learn" style={{ color: 'var(--color-secondary)', textDecoration: 'none', fontWeight: 500 }}>
           ← Formation Pathways
         </Link>
       </nav>
@@ -219,14 +219,14 @@ export default async function PathwayDetailPage({ params }: Props) {
                 Module {mod.moduleOrder}
               </span>
               <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-primary)', margin: '0.25rem 0 0.25rem' }}>
-                <Link href={`/learn/${pathway.slug}/${mod.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                <Link prefetch={false} href={`/learn/${pathway.slug}/${mod.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                   {mod.title}
                 </Link>
               </h3>
               <p style={{ fontSize: '0.9375rem', color: 'var(--color-text-muted)', margin: '0 0 0.5rem' }}>
                 {mod.summary.split('\n\n')[0].replace(/^##\s+[^\n]+\n/, '')}
               </p>
-              <Link
+              <Link prefetch={false}
                 href={`/learn/${pathway.slug}/${mod.slug}`}
                 style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none' }}
               >
@@ -251,7 +251,7 @@ export default async function PathwayDetailPage({ params }: Props) {
                 >
                   <div>
                     <h4 style={{ fontSize: '1.125rem', fontFamily: 'var(--font-serif)', margin: '0 0 0.25rem', color: 'var(--color-primary)' }}>
-                      <Link href={`/learn/${pathway.slug}/${mod.slug}/${lesson.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                      <Link prefetch={false} href={`/learn/${pathway.slug}/${mod.slug}/${lesson.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>
                         Lesson {lesson.lessonOrder}: {lesson.title}
                       </Link>
                     </h4>
@@ -271,7 +271,7 @@ export default async function PathwayDetailPage({ params }: Props) {
                         {lesson.churchDocument.latinTitle || lesson.churchDocument.title}
                       </span>
                     )}
-                    <Link
+                    <Link prefetch={false}
                       href={`/learn/${pathway.slug}/${mod.slug}/${lesson.slug}`}
                       style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-secondary)', textDecoration: 'none', marginLeft: 'auto' }}
                     >
