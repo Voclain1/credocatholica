@@ -6,7 +6,10 @@ export async function GET(request: NextRequest) {
   const q = searchParams.get('q') || '';
 
   if (!q || q.trim().length < 2) {
-    return NextResponse.json({ query: q, results: [] });
+    return NextResponse.json(
+      { query: q, results: [] },
+      { headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=3600' } },
+    );
   }
 
   try {

@@ -3,13 +3,24 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { enumerateStaticParams } from '@/lib/static-params';
 import { CatechismBodyRenderer } from '@/components/catechism/CatechismBodyRenderer';
 
 
 export const revalidate = 86400;
 
-export function generateStaticParams() {
-  return [];
+// Unknown slugs 404 at the edge with zero function/DB invocation.
+// See src/lib/static-params.ts for the fail-safe enumeration contract.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return enumerateStaticParams('catechism', async () => {
+    const rows = await prisma.catechismEntry.findMany({
+      where: { publicationStatus: 'PUBLISHED' },
+      select: { slug: true },
+    });
+    return rows.map((r) => ({ slug: r.slug }));
+  });
 }
 
 interface Props {

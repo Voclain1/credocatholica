@@ -3,14 +3,9 @@ import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { enumerateStaticParams } from '@/lib/static-params';
 import { SacredMediaGallery } from '@/components/saints/SacredMediaGallery';
 import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
-
-export const revalidate = 86400;
-
-export function generateStaticParams() {
-  return [];
-}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -38,6 +33,28 @@ const CANONICAL_SAINT_REDIRECTS: Record<string, string> = {
   'saint-ignatius-loyola': 'saint-ignatius-of-loyola',
   'saint-clare-assisi': 'saint-clare-of-assisi',
 };
+
+export const revalidate = 86400;
+
+// Unknown slugs 404 at the edge with zero function/DB invocation.
+// See src/lib/static-params.ts for the fail-safe enumeration contract.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return enumerateStaticParams('saints', async () => {
+    const rows = await prisma.saint.findMany({
+      where: { publicationStatus: 'PUBLISHED' },
+      select: { slug: true },
+    });
+    // Canonical-redirect slugs must be enumerated too, or
+    // dynamicParams=false would 404 those legacy URLs instead of redirecting.
+    const slugs = new Set([
+      ...rows.map((r) => r.slug),
+      ...Object.keys(CANONICAL_SAINT_REDIRECTS),
+    ]);
+    return [...slugs].map((slug) => ({ slug }));
+  });
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
