@@ -3,13 +3,31 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
+import { enumerateStaticParams } from '@/lib/static-params';
 import { Container } from '@/components/ui/Container';
 import { EditorialContentRenderer } from '@/components/ui/EditorialContentRenderer';
 
 export const revalidate = 86400;
 
-export function generateStaticParams() {
-  return [];
+// Unknown slugs 404 at the edge with zero function/DB invocation.
+// See src/lib/static-params.ts for the fail-safe enumeration contract.
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return enumerateStaticParams('learn lessons', async () => {
+    const rows = await prisma.formationLesson.findMany({
+      where: { module: { pathway: { publicationStatus: 'PUBLISHED' } } },
+      select: {
+        slug: true,
+        module: { select: { slug: true, pathway: { select: { slug: true } } } },
+      },
+    });
+    return rows.map((r) => ({
+      slug: r.module.pathway.slug,
+      moduleSlug: r.module.slug,
+      lessonSlug: r.slug,
+    }));
+  });
 }
 
 interface Props {
